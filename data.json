@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-11-29T08:14:50+00:00",
+        "CC NUMBER": "CC-0084026",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_\"Is Push Sequence\" function error_[NXTR-S]",
+        "Communication Content": "Dear Hamamoto san,\n\nThank you for your information.\n\nWe have installed version 2.DNc with the related patches. Testing of the “Is Push Sequence” function also did not produce any errors.\n\nThe customer is not currently producing any models that use this function, so I’m unable to close this CC yet. I’ll update you once we receive the customer’s official results.\n\nBR,\n\nFMV-DUC",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001JXMo0YAH"
+    },
+    {
         "DATE": "2026-11-29T06:57:15+00:00",
         "CC NUMBER": "CC-0079816",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
