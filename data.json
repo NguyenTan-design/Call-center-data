@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-11-29T08:55:27+00:00",
+        "CC NUMBER": "CC-0085134",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Urgent[BYD Electronics Vietnam Company Limited]_6709ffff error occurs when open the job_[NXTR-S]",
+        "Communication Content": "Dear Ka Ki san,\n\nThank you for your support.\n\nI have received them. However, I have a few questions:\n\n1. Since there is no manual provided for the three patches: 1763, 1764, 1833, so what are they used for? and which PCs should they be applied to?\n\n2. Regarding \"Patch 6038,\" which is used for database cleanup. So when should we run it?\n\nThank you,\n\nBest regards.",
+        "FMV PIC": "Nguyen Binh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001NWkegYAD"
+    },
+    {
         "DATE": "2026-11-29T08:14:50+00:00",
         "CC NUMBER": "CC-0084026",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
