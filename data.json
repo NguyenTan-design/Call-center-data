@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-11-30T07:36:46+00:00",
+        "CC NUMBER": "CC-0086202",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_When changeover, after transmit job, machine displayed 901B feeder part number mismatch_[NXTR-S]",
+        "Communication Content": "Dear Hamamoto-san\n\nSorry for jump in the conversation.\n\nIf we apply the app as you described, it will be hard for the factory technicians to figure out the error. Can we use it like before, sending the Job from Nexim without the machine reporting an error?\n\nThis error didn't happen in version 2.2 before, it only started happening since we upgraded to 2.Db...\n\nNormally, at the factory use method 1: send job from Nexim when changeover\n\nThank you\n\nTUng-FMV",
+        "FMV PIC": "Nguyen Tuan",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QhqWzYAJ"
+    },
+    {
         "DATE": "2026-11-30T07:13:04+00:00",
         "CC NUMBER": "CC-0085559",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
