@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-11-30T04:27:57+00:00",
+        "CC NUMBER": "CC-0079513",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Urgent[BYD Electronics Vietnam Company Limited]_Request for Investigation: NXTR Error 8F5A and Nozzle Allocation Issue._調査依頼：NXTRエラー8F5Aおよびノズル割り当ての問題。[NXTR-S]",
+        "Communication Content": "Dear Nguyen Anh San,\n\nSorry for the delayed response.\n\nWe have sent the fixed version InstallCD_V2.2Hw.zip via file transfer account.\n\nPlease use the download password below.\n\nDownload : \"24BjGnPu\"\n\nZIP :\"wSEKYbBu\"\n\nPlease install the provided fix version and update this case once the installation has been completed.\n\nThank you.\n\nBR,\n\nFUJI Ma",
+        "FMV PIC": "Nguyen Anh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK000016rGHGYA2"
+    },
+    {
+        "DATE": "2026-11-30T04:26:07+00:00",
+        "CC NUMBER": "CC-0082933",
+        "Customer": "GOERTEK TECHNOLOGY VINA CO.,LTD]",
+        "TOPIC": "Urgent[GOERTEK TECHNOLOGY VINA CO.,LTD]_Nexim show error \"Internal processing error\" when perform data check, but optimize completed without error_AVL Listに登録したパートナンバーが無いJOBで、NXTRのデータチェックをかけると内部処理異常になる[NXTR-S]",
+        "Communication Content": "Dear Hamamoto-san,\n\nThank you for your explanation.\n\nI will download and discuss the upgrade plan with the customer.\n\nI will update you on the situation as soon as the NXTR machine upgrade to V2.3Pzh is completed.\n\nThank you for your continued support.\n\nBest regards,\n\nFMV - Minh",
+        "FMV PIC": "Hoang Minh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GcJZOYA3"
+    },
+    {
         "DATE": "2026-11-30T04:05:20+00:00",
         "CC NUMBER": "CC-0085852",
         "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
