@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-11-30T01:33:14+00:00",
+        "CC NUMBER": "CC-0085566",
+        "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
+        "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Request for Analysis and Resolution — NXTR 2RV Mark Read Error_分析および解決の依頼 — NXTR 2RV のマーク読み取りエラー[NXTR-S]",
+        "Communication Content": "Dear Nguyen Thong san,\n\nSorry for the delayed response.\n\nThe issue was caused by a defect in the machine application software.\n\nThe feeder requires preparation processes such as setting the feed pitch and performing homing.\n\nThis issue occurs when a feeder is removed during the preparation process at a specific timing.\n\nWe are proceeding with the corrective action and plan to release the updated application software on December 4.\n\nThank you for your understanding and cooperation.\n\nBR,\n\nFUJI Ma",
+        "FMV PIC": "Nguyen Thong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001OlM3hYAF"
+    },
+    {
+        "DATE": "2026-11-30T01:23:19+00:00",
+        "CC NUMBER": "CC-0086282",
+        "Customer": "Amkor Technology Vietnam Limited Liability Company]",
+        "TOPIC": "Urgent[Amkor Technology Vietnam Limited Liability Company]_Inquiry Regarding Remote Board Skip Behavior on NXTRA_NXTRAにおけるリモート基板スキップ動作に関するお問い合わせ[NXTR-A]",
+        "Communication Content": "Dear Marie Terazawa-san,\n\nThank you for checking.\n\nIn this instance, it has been confirmed that the issue occurred because an old RBS file remained in the folder, and that data was used.\n\nAs a temporary measure, please delete any existing RBS files before proceeding with production using the same Panel ID.\n\n-->>> \\\\localhost\\skipinfofile\n\nDoes this mean I should delete the file at this path?\n\nIt appears that the file at this location has already been converted into the new, updated RBS file.\n\nCould you please let me know which folder contains the old RBS file?\n\nThank you.",
+        "FMV PIC": "Kil Nam. KIM",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QyPiQYAV"
+    },
+    {
         "DATE": "2026-11-30T01:02:26+00:00",
         "CC NUMBER": "CC-0082933",
         "Customer": "GOERTEK TECHNOLOGY VINA CO.,LTD]",
