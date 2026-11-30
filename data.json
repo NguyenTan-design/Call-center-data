@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-11-30T04:05:20+00:00",
+        "CC NUMBER": "CC-0085852",
+        "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
+        "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Request to Display Nozzle Name and Specification on Skip Holder Screen_スキップホルダー画面にノズル名と仕様を表示するよう依頼[NXTR-S]",
+        "Communication Content": "Dear Amano-san,\n\nWe have explained the current specifications and the reason why nozzle information is not loaded for nozzles that are not used in the job to the customer.\n\nHowever, the customer pointed out that when the nozzle name is not displayed on the monitor, it is inconvenient for operators to identify the nozzle during nozzle skip operations.\n\nTherefore, the customer hopes that this function can be improved in the future to allow the nozzle name to be displayed on the monitor, even for nozzles that are not used in the current job.\n\nBest regards,\n\nThoi Pham",
+        "FMV PIC": "Pham Thoi",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001PfNucYAF"
+    },
+    {
         "DATE": "2026-11-30T03:46:50+00:00",
         "CC NUMBER": "CC-0084026",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
