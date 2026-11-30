@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-11-30T01:02:26+00:00",
+        "CC NUMBER": "CC-0082933",
+        "Customer": "GOERTEK TECHNOLOGY VINA CO.,LTD]",
+        "TOPIC": "Urgent[GOERTEK TECHNOLOGY VINA CO.,LTD]_Nexim show error \"Internal processing error\" when perform data check, but optimize completed without error_AVL Listに登録したパートナンバーが無いJOBで、NXTRのデータチェックをかけると内部処理異常になる[NXTR-S]",
+        "Communication Content": "Dear Hamamoto-san,\n\nThere is one point I would like to clarify.\n\nThe “Internal processing error” occurs after performing Data Check in Nexim, but you sent me a download link for the NXTR machine software version V2.3Pzh.\n\nI think the issue was related to Nexim, rather than the NXTR machine software. Could you please explain why the NXTR software update is necessary to resolve this issue?\n\nThank you as always for your support.\n\nThanks & Best regards,\n\nFMV - Minh",
+        "FMV PIC": "Hoang Minh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GcJZOYA3"
+    },
+    {
         "DATE": "2026-11-29T23:45:04+00:00",
         "CC NUMBER": "CC-0084402",
         "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
