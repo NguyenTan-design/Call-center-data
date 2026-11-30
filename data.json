@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-11-30T08:04:20+00:00",
+        "CC NUMBER": "CC-0083672",
+        "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
+        "TOPIC": "Urgent[LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]_There is missing Part 2D code information in the Traceability output file_[NXTR-S]",
+        "Communication Content": "Mehdi san,\n\nAs you know, Luxshare Group uses a custom version, so please check whether this fix is included in the next version.\n\nIf it's already included, you can close this ticket.\n\nFMV Akira",
+        "FMV PIC": "Nguyen Van Thuong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001IehGOYAZ"
+    },
+    {
         "DATE": "2026-11-30T07:47:22+00:00",
         "CC NUMBER": "CC-0085826",
         "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
