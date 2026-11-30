@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-11-30T11:27:45+00:00",
+        "CC NUMBER": "CC-0084793",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Hana Micron_Misalignment IC mounted by head RH08_[NXTR-S]",
+        "Communication Content": "DearChien san\n\nI got a comments from designer team as below.\n\nCould you please check below and discuss with customer if they can agree that?\n\n--------------------------------------------\n\nThe values calculated are for reference only.\n\nBased on the calculated moment of inertia, the safety factor for this part’s moment of inertia is\n\n1.2 when handled with RH08, φ10, and TS30, leaving no margin relative to the upper limit.\n\nIn contrast, when handled with RH02, φ15, and TS30, the safety factor is 8.5, providing a significant margin.\n\nAlthough the calculations indicate it is acceptable, it is believed that errors in the actual environment may cause the values to exceed the allowable range.\n\n\\\\sysservice\\CaseInfo\\CC-0084793\\calculate.xlsx\n\nCould you please consult with the on-site team again to see if they can understand this?\n\nI also reviewed the AOI documentation; could you please verify the AOI inspection positions?\n\nIt appeared that even with RH02, there was a 0.2 deviation in the Y-axis.\n\nJudging from the marks stamped on the component and the PCB (top right and bottom left), there does not appear to be a significant misalignment,\n\nand since there are no issues with the image processing data or the placement position verification, it appears that the machine is placing the components in the correct positions.\n\n--------------------------------------------\n\nFUJI Toyama",
+        "FMV PIC": "Ngo Hoang",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001MSeAGYA1"
+    },
+    {
+        "DATE": "2026-11-30T11:26:22+00:00",
+        "CC NUMBER": "CC-0080867",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Normal[Luxshare Precision (Yi'an) Co.,Ltd]_Customer request a \"Lane pitch setting\" when create nexim job_お客様より、NeximでJOBを作成する際に「Lane Pitch設定」機能を追加してほしいとの要望がありました。[NXTR]",
+        "Communication Content": "Dear Terazawa Marie san,\n\nI have collected the trace data and job file as request. Please check the attach files and help us find a solution to this issue.\n\nThank you!\n\nFMV-DUC",
+        "FMV PIC": "Nguyen Tan",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001AvDbnYAF"
+    },
+    {
         "DATE": "2026-11-30T10:39:44+00:00",
         "CC NUMBER": "CC-0082866",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
