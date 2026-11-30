@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-11-30T15:37:50+00:00",
+        "CC NUMBER": "NEW:CC-0086788",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Urgent[BYD Electronics Vietnam Company Limited]_Skip Board Issue After Clearing Board Information on the First Module_[NXTR-S]",
+        "Communication Content": "Dear: Call Center\n\nAt BYD Vietnam, after upgrading the machine software version from 2.2Hh to 2.2Hv to resolve the issue where the icon for specifying skipping boards was sometimes still displayed even after the board skip settings had been cleared \"CC-0082807\"\n\nWe encountered the following issue after the customer performed board skipping on the first modules of both Lane 1 and Lane 2.After completing one sticky board for LCR measurement in Lane 1, the customer cleared all Skip Board information at the first module and resumed production. After that, the first board in Lane 2 was found to have missing components at some modules because board skipping was still applied to those modules. However, the Skip Board icons were not displayed on the module screens. This issue occurred only with the first board in Lane 2. All subsequent boards were processed normally without any issues.\n\nWe have collected the trace data at the module. We would appreciate the Call Center’s assistance in analyzing this issue.",
+        "FMV PIC": "Dinh Tu",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SVKl2YAH"
+    },
+    {
         "DATE": "2026-11-30T12:39:07+00:00",
         "CC NUMBER": "CC-0084793",
         "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
