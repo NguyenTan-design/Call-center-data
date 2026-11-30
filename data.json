@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-11-30T07:13:04+00:00",
+        "CC NUMBER": "CC-0085559",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_Automatic Nozzle Lowering and Nozzle Skip Issue_[NXTR-S]",
+        "Communication Content": "Dear Konda san,\n\nI understand, However, please be aware that it is extremely difficult to immediately acquire trace data the moment the nozzle returns to the nozzle station. As you know, this is because we cannot determine when the nozzle returned or what triggered the event.\n\nFirst, please provide us with information about the abnormal event that triggered this.\n\nBased on that information, we will try to acquire the trace data, but at the same time, I will submit a request to the VOC asking them to display the reason why that particular nozzle was flagged as NG.\n\nFMV Akira",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001OjhyYYAR"
+    },
+    {
+        "DATE": "2026-11-30T07:05:16+00:00",
+        "CC NUMBER": "CC-0086202",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_When changeover, after transmit job, machine displayed 901B feeder part number mismatch_[NXTR-S]",
+        "Communication Content": "Dear Tuan-san\n\nThere are two ways to switch jobs.\n\n1：Transfer jobs from Nexim or LCU.\n\n2：Select a job on the machine screen and download it.\n\nCase 1 refers to a scenario where no error occurs during the installation of the special application.\n\nHowever, your situation falls under Case 2.\n\nIn Case 2, a 901B error occurs even after the special application has been installed.\n\nOne difference is that, even in case ②, applying a special application ensures that the 901B error no longer occurs in any modules other than the first one.\n\nIn other words, the 901B error will occur only in the first module.\n\nI assume the operator is right there in front of the first module.\n\nSince the operator can address the issue on the spot, we hope you will understand that in this case, we have no choice but to allow the 901B error to occur.\n\nThis is a necessary measure to clearly identify the problem.\n\nPlease refer to the attached “Image (3).png.”\n\nWhen you switch to “Jobs with Dual-Lane Production Check Failures” from the machine screen, the first lane to switch to will show a check failure.\n\nWhen a 901B error occurs, it turns gray, as shown in the photo.\n\nIf you assign a job to the lane that has turned gray again in that state, it will switch over without any issues.\n\nPlease try downloading it again.\n\nーー\n\nThe above summarizes our position regarding the application of the special version.\n\nWhat do you think?「\n\nThank you\n\nRegards\n\nHamamoto",
+        "FMV PIC": "Nguyen Tuan",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QhqWzYAJ"
+    },
+    {
         "DATE": "2026-11-30T06:47:32+00:00",
         "CC NUMBER": "CC-0085752",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
