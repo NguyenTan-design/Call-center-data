@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-01T01:19:35+00:00",
+        "CC NUMBER": "CC-0081535",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Normal[Luxshare Precision (Yi'an) Co.,Ltd]_Question regarding OPCU/OCPU:_OPCU/OCPUに関する質問[NXTR-S]",
+        "Communication Content": "Dear FMV-DUC-san,\n\nI have collected trace data for both test cases. Please refer to the attach files.\n\n>> Is the above means that problem trace and no problem trace?\n\n       If yes, please let us know which is OK and which is NG.\n\n       Also, which slot had the problem? Or both trace is NG? And slotfd 5,23(SlotNo.5/23) and fd 20,59(SlotNo.20/59) had problem?\n\nTrace_OCPU(10.202.63.250)_20261127171603slot fd 20,59.zip\n\nTrace_OCPU(10.202.63.250)_20261127172043slotfd 5,23.zip\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Ha Son",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001CiDv3YAF"
+    },
+    {
         "DATE": "2026-12-01T01:09:06+00:00",
         "CC NUMBER": "CC-0085202",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
