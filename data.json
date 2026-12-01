@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-01T06:17:09+00:00",
+        "CC NUMBER": "CC-0082644",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Device Check for parts on the Stacked Tray using a PDA: After pressing the Complete button on the Stacked Tray, the machine did not respond._PDAを使用した積み重ねトレイ上の部品確認：積み重ねトレイの「完了」ボタンを押しても、機械が反応しません...",
+        "Communication Content": "Dear Marie Terazawa san,\n\nThank you for your continued support in investigating the cause of the error.\n\nWe are still monitoring the situation, and so far, the error has not occurred again.\n\nIf the error happens again, we will collect and send you the trace data for further investigation.\n\nThanks.\n\nFMV-Chien",
+        "FMV PIC": "Bui Chien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001FpuocYAB"
+    },
+    {
+        "DATE": "2026-12-01T06:03:00+00:00",
+        "CC NUMBER": "CC-0082644",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Device Check for parts on the Stacked Tray using a PDA: After pressing the Complete button on the Stacked Tray, the machine did not respond._PDAを使用した積み重ねトレイ上の部品確認：積み重ねトレイの「完了」ボタンを押しても、機械が反応しません...",
+        "Communication Content": "Dear FMV-Chien-san,\n\nThank you for the inquiry.\n\nAnd sorry for the delay of the reply.\n\nWe had investigate the machine trace and we confirmed that it seems that 8CC40000 was caused by a software issue.\n\nAlthough, the reported problem of still occurs even after pressing Comp, trace data is being recorded.\n\nHave the problem still occurring at the customer?\n\nIf yes, could you please collect a manual trace when the issue occurs?\n\nRight after when problem occurred and before the operation which 8CC40000 error show.\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Bui Chien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001FpuocYAB"
+    },
+    {
         "DATE": "2026-12-01T05:30:15+00:00",
         "CC NUMBER": "CC-0084783",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
