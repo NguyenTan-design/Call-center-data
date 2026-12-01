@@ -1,5 +1,41 @@
 [
     {
+        "DATE": "2026-12-01T07:21:30+00:00",
+        "CC NUMBER": "CC-0080867",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Normal[Luxshare Precision (Yi'an) Co.,Ltd]_Customer request a \"Lane pitch setting\" when create nexim job_お客様より、NeximでJOBを作成する際に「Lane Pitch設定」機能を追加してほしいとの要望がありました。[NXTR]",
+        "Communication Content": "Dear FMV-DUC-san,\n\nWhich time/date did the problem occur?\n\nAlso, have the trace acquired with that time/date preiod specify?\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Nguyen Tan",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001AvDbnYAF"
+    },
+    {
+        "DATE": "2026-12-01T07:20:56+00:00",
+        "CC NUMBER": "CC-0085752",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_The machine freezes after editing the job on the machine_機上編集した後、フリーズ[NXTR-S]",
+        "Communication Content": "Dear Ma-San\n\nSorry, the previous trace was incomplete. If the issue continues to occur, I will collect a new trace and send it again.\n\nThanks and best regards!\n\nFMV-Vu Thien",
+        "FMV PIC": "Vu Thien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001PNivxYAD"
+    },
+    {
+        "DATE": "2026-12-01T07:18:50+00:00",
+        "CC NUMBER": "CC-0070255",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Urgent[BYD Electronics Vietnam Company Limited]_The components are misaligned due to a chipped nozzle tip._ノズル先端の欠けにより、部品が位置ずれしています。[NXTR-S]",
+        "Communication Content": "Dear Moirya san,\n\nDo you have any update for this case?\n\nBest Regards.",
+        "FMV PIC": "Nguyen Binh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00000iZkEnYAK"
+    },
+    {
+        "DATE": "2026-12-01T07:07:20+00:00",
+        "CC NUMBER": "NEW:CC-0086830",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Retrieve backup PCB support pins to stocker when not in use._[NXTR-S]",
+        "Communication Content": "Dear Call Center,\n\nCurrently, at LITEON, when changing models, unused backup pins that do not affect the PCB stopping position are placed in the standby position (as shown in the attached image). However, the customer wants all unused backup pins to be returned to the stocker when changing models. Could we change this function in the next version?\n\n- Software version currently in use:\n\n1. Machine version: V2.DBc/V2.DBe\n\n2. LCU version: V2.35\n\n3. Nexim ver: 3.2.110\n\nThanks and best regards!\n\nFMV-Vu Thien",
+        "FMV PIC": "Vu Thien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SelsPYAR"
+    },
+    {
         "DATE": "2026-12-01T06:32:19+00:00",
         "CC NUMBER": "NEW:CC-0086828",
         "Customer": "JABIL VIETNAM CO., LTD.]",
