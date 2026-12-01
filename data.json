@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-01T06:32:19+00:00",
+        "CC NUMBER": "NEW:CC-0086828",
+        "Customer": "JABIL VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[JABIL VIETNAM CO., LTD.]_The conveyance direction does not match that for lines in the system._[NXTII]",
+        "Communication Content": "Dear Call Center,\n\nContinue CC-0080185,\n\nYesterday, the customer already faced the issue relating the conveyance direction does not match for the lines in the System during job transmission again, the issue was solved after using synchronize button.\n\nI checked job file before and after synchronizing, the conveyance direction is same (left -> right) and same as System layout also.\n\nAs feedback from customer, there is not any trigger when issue occur, and the job files are still using as normal until issue occur.\n\n- Time of problem occurred: 30/Nov/2026 around 9:33 AM\n\n- Line of problem occurred: B2-Line16\n\nI attached some data for investigation: - version.txt from problem PC.\n\n                                                                                      - job file before and after synchronizing.\n\n                                                                                      - System layout.\n\n                                                                                      - Nexim error during job transmission.\n\nPlease help to check and advise.\n\nThank you!\n\nBest Regards,\n\nFMV-SON",
+        "FMV PIC": "Nguyen Son",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SeA9jYAF"
+    },
+    {
         "DATE": "2026-12-01T06:17:09+00:00",
         "CC NUMBER": "CC-0082644",
         "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
