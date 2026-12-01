@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-01T01:39:27+00:00",
+        "CC NUMBER": "CC-0081535",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Normal[Luxshare Precision (Yi'an) Co.,Ltd]_Question regarding OPCU/OCPU:_OPCU/OCPUに関する質問[NXTR-S]",
+        "Communication Content": "Dear Marie Terazawa san,\n\nI apologize for the unclear information in my previous update.\n\nAfter upgrade to version 2.3Aa, I tested two MFUs, and the \"Feeder with red LED\" issue occurred on both. The details are as follows:\n\n- Trace_OCPU(10.202.63.250)_20261127171603slot fd 20,59.zip: The issue occurred at feeder positions 20 and 59.\n\n- Trace_OCPU(10.202.63.250)_20261127172043slotfd 5,23.zip: The issue occurred at feeder positions 5 and 23.\n\nThank you!\n\nFMV-DUC",
+        "FMV PIC": "Ha Son",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001CiDv3YAF"
+    },
+    {
         "DATE": "2026-12-01T01:19:35+00:00",
         "CC NUMBER": "CC-0081535",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
