@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-01T07:36:02+00:00",
+        "CC NUMBER": "CC-0079513",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Urgent[BYD Electronics Vietnam Company Limited]_Request for Investigation: NXTR Error 8F5A and Nozzle Allocation Issue._調査依頼：NXTRエラー8F5Aおよびノズル割り当ての問題。[NXTR-S]",
+        "Communication Content": "Dear Ma-san,\n\nThank you for your support. I have received the notification regarding the patch update for this case. However, I could not find your attached file. Could you please provide detailed instructions?\n\nThanks.\n\nBest regards,\n\nFMV Nguyen Anh",
+        "FMV PIC": "Nguyen Anh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK000016rGHGYA2"
+    },
+    {
+        "DATE": "2026-12-01T07:22:36+00:00",
+        "CC NUMBER": "CC-0085134",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Urgent[BYD Electronics Vietnam Company Limited]_6709ffff error occurs when open the job_[NXTR-S]",
+        "Communication Content": "Dear Ka Ki-san\n\nThank you for your information.\n\nWe will inform customer to apply these patchs.\n\nPlease close this case.\n\nBest regards.",
+        "FMV PIC": "Nguyen Binh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001NWkegYAD"
+    },
+    {
         "DATE": "2026-12-01T07:21:30+00:00",
         "CC NUMBER": "CC-0080867",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
