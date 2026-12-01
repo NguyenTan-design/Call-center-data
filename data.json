@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-01T11:10:20+00:00",
+        "CC NUMBER": "CC-0086828",
+        "Customer": "JABIL VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[JABIL VIETNAM CO., LTD.]_The conveyance direction does not match that for lines in the system._[NXTII]",
+        "Communication Content": "Dear Son san\n\nThank you very much for the inquiry.\n\nI saw that previous ticket was investigated from JOB data and DB but nothin found the issue.\n\nCould you provide Nexim trace folder when the issue happen?\n\nIf this issue is happened recently please kindly copy the trace folder from the PC which is issue happened and share it to us as soon as possible.\n\nI would like to see from log as well.\n\nPlease kindly check.\n\nFUJI Toyama",
+        "FMV PIC": "Nguyen Son",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SeA9jYAF"
+    },
+    {
         "DATE": "2026-12-01T10:20:22+00:00",
         "CC NUMBER": "CC-0082883",
         "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
