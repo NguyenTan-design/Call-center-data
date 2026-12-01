@@ -1,5 +1,32 @@
 [
     {
+        "DATE": "2026-12-01T10:20:22+00:00",
+        "CC NUMBER": "CC-0082883",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_When moving the stack tray down to lower the tray of components and moving into the machine, there is an issue where component on the tray pop out of their positions._スタックトレイを下げて部品トレイの位置を下げ、機械内...",
+        "Communication Content": "Dear Chien san\n\nPlease perform the following checks:\n\nLoosen the bolts indicated in “Position of the bolts.png.”\n\nMeasure the conveyor width and adjust it until the width is at least 136.2 mm.\n\nTighten the bolts in this condition.\n\nMeasure the conveyor width again and confirm that tightening the bolts does not change the adjusted width.\n\nAs a first step, please perform this procedure and confirm whether the machine can be restored to normal operation.\n\nFurther details will be provided later.\n\nBR.\n\nMoriya",
+        "FMV PIC": "Pham Doanh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GSFaHYAX"
+    },
+    {
+        "DATE": "2026-12-01T10:09:10+00:00",
+        "CC NUMBER": "CC-0086685",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Feeder Becomes Unavailable After Editing Part Data in On-Machine Edit_[NXTR-S]",
+        "Communication Content": "Dear Manh Cuong-san\n\nI apologize—this issue was caused by a bug in the NXTR app.\n\n【Detail】\n\nPrior to the problem occurring, the “Start, Stop, Restart” operations had been performed in on-machine editing mode.\n\nAfter that, the system returned to normal production mode, but the NXTR app remained in a status indicating “On-Machine Edit in progress.”\n\nThe system determined that “since on-machine editing is in progress, there are no feeders available for production” and set the feeder display to grayed-out.\n\nWe are currently exploring ways to fix the application. We will let you know if there are any updates.\n\nThank you\n\nRegards\n\nHamamoto",
+        "FMV PIC": "Nguyen Manh Cuong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001S4M1MYAV"
+    },
+    {
+        "DATE": "2026-12-01T10:07:27+00:00",
+        "CC NUMBER": "CC-0083008",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Feeder W08T auto reverse pitch while change over_[NXTR-S]",
+        "Communication Content": "Dear Tung san,\n\nThank you for the video. We have confirmed that there is no issue with the kitting procedure.\n\nWe apologize for the inconvenience, but could you please continue with the following checks as well?\n\nPerform kitting (reel setup and component lead positioning) for the feeder that exhibited the issue on the kitting stand, then insert it into the machine and confirm whether the feeder returns to its home position normally.\n\nIf there are multiple kitting stands, please perform the above check on each stand.\n\nRun production on the NXTR machine using the feeder that exhibited the issue. After some time, remove and reinsert the feeder, or restart the machine, and confirm whether the feeder returns to its home position normally.\n\nBR\n\nChi/Fuji",
+        "FMV PIC": "Tran The",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GrDmzYAF"
+    },
+    {
         "DATE": "2026-12-01T09:01:34+00:00",
         "CC NUMBER": "CC-0084783",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
