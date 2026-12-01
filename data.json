@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-01T15:19:22+00:00",
+        "CC NUMBER": "CC-0080867",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Normal[Luxshare Precision (Yi'an) Co.,Ltd]_Customer request a \"Lane pitch setting\" when create nexim job_お客様より、NeximでJOBを作成する際に「Lane Pitch設定」機能を追加してほしいとの要望がありました。[NXTR]",
+        "Communication Content": "Dear Marie Terazawa san,\n\nThe issue occurred at 5:41:03 PM on November 30, 2026.\n\nI collected the trace data immediately after the issue occurred by holding the Cycle Stop button for 10 seconds and then collect the trace data.\n\nThank you!\n\nFMV-DUC",
+        "FMV PIC": "Nguyen Tan",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001AvDbnYAF"
+    },
+    {
         "DATE": "2026-12-01T13:00:39+00:00",
         "CC NUMBER": "CC-0070255",
         "Customer": "BYD Electronics Vietnam Company Limited]",
