@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-01T04:59:59+00:00",
+        "CC NUMBER": "CC-0086584",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Nexim Fuji Open Web API – FeederSetup returns HTTP 500 (67620034)_Nexim Fuji Open Web API - FeederSetupでHTTP 500エラー（67620034）が発生[NXTR-S]",
+        "Communication Content": "Dear FMV-Chien-san,\n\nThank you for the inquiry.\n\nWhen executing the following API in Fuji Open Web API Version 1.6.5, an error may occur:\n\nGET /FujiOpenWebApi/api/v1/program/jobs/{jobId}/setups/{setupId}/feederSetup\n\nThis issue has already been addressed in Fuji Open Web API Version 1.7.4.\n\nPlease update to Version 1.7.4 or, preferably, upgrade to the latest available version of Fuji Open Web API.\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Bui Chien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001RlD9sYAF"
+    },
+    {
+        "DATE": "2026-12-01T04:55:33+00:00",
+        "CC NUMBER": "CC-0086788",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Urgent[BYD Electronics Vietnam Company Limited]_Skip Board Issue After Clearing Board Information on the First Module_[NXTR-S]",
+        "Communication Content": "Dear Tu san,\n\nThe MC folder within the trace was empty.\n\nPlease obtain the correct trace again and send it over.\n\nBR\n\nChi/Fuji",
+        "FMV PIC": "Dinh Tu",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SVKl2YAH"
+    },
+    {
         "DATE": "2026-12-01T04:18:24+00:00",
         "CC NUMBER": "CC-0084962",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
