@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-01T02:21:20+00:00",
+        "CC NUMBER": "NEW:CC-0086805",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_Board can not move to module 1_[NXTR-S]",
+        "Communication Content": "Dear call center\n\nAt Mitac customer, after upgrade version to 2.3pzh we meet issue: some time board can not move form conveyor to NXTR module 1. M2M report no errors, NXTR report no error, so no one know and machine always waiting board. When they know, they only push cycle stop button and push start at NXTR machine. After that board can move to NXTR module 1.\n\nI have take trace data at line 3, please help me investigate for solved this issue, at 08:00:20 AM.\n\nThanks\n\nDung FMV",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SZzUfYAL"
+    },
+    {
         "DATE": "2026-12-01T01:41:26+00:00",
         "CC NUMBER": "CC-0086708",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
