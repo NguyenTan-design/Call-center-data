@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-01T00:29:19+00:00",
+        "CC NUMBER": "CC-0083882",
+        "Customer": "MERRY & LUXSHARE (VIET NAM) CO.,LTD]",
+        "TOPIC": "Urgent[MERRY & LUXSHARE (VIET NAM) CO.,LTD]_There is no data in the Nexim Report_[Nexim]",
+        "Communication Content": "Dear FMV-DUC,\n\nDear Customer,\n\nAfter investigating the provided DB and logs, we found that unnecessary data had remained in the FIDB even before the patch was applied, preventing some data from being written to the FIDB.\n\nBy removing the unnecessary data, we can restore normal data writing. We are also planning to develop a patch to address the root cause. We will inform you once the release schedule is determined.\n\nCould you please confirm whether you agree to proceed with the following recovery procedure?\n\n■Data to be deleted\n\n- Two unnecessary LINE records and their associated unnecessary data.\n\n- Production result data will not be deleted.\n\n- A FIDB backup will be automatically created before the deletion.\n\n■Target PC\n\nNexim System Server (the PC running FICS).\n\n■Procedure\n\n1. Place the following two attached files in the same folder (e.g., Desktop).\n\n   - Repair-EmptyLine.ps1\n\n   - Run-Repair.bat\n\n2. Double-click Run-Repair.bat.\n\n3. If a confirmation message appears asking whether to allow the application to make changes to your device, click \"Yes\".\n\n4. Wait until \"Done\" appears in the command window. No input is required.\n\n5. Send us the generated Repair-EmptyLine_*.log file located in the same folder.\n\n6. Restart the PC.\n\n7. After restarting the PC, resume production and check whether the daily report is displayed after one hour of production.\n\n■Points\n\n- Please execute the procedure using an account with administrator privileges.\n\n- Data missing from the affected period cannot be recovered through this procedure.\n\n- Data aggregation will temporarily stop during the PC restart. Please perform this procedure while production is stopped.\n\n- Although the possibility is low, the same issue may recur before the permanent patch is applied. If it recurs, please provide us with the logs and DB again for further investigation.\n\nSorry for the inconvenience and appreciate your cooperation.\n\nPlease let us know whether you can proceed with the above procedure and inform us of the results afterward.\n\nBest regards,\n\nFUJI\n\n柯麒(Ka Ki)",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001JDBqIYAX"
+    },
+    {
+        "DATE": "2026-12-01T00:27:12+00:00",
+        "CC NUMBER": "CC-0083207",
+        "Customer": "JABIL VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[JABIL VIETNAM CO., LTD.]_Auto backup tool run incompleted cause missing data_自動バックアップツールが正常に完了せず、データ欠損が発生した[Nexim]",
+        "Communication Content": "Dear FMV-SON-sam,\n\nOK, we will close the case.\n\nFor this case, if the customer strongly requests for the function, it will be special request for customer.\n\nIf so, please contact the salesperson in charge for development request.\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Nguyen Son",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001HG0D7YAL"
+    },
+    {
         "DATE": "2026-11-30T15:37:50+00:00",
         "CC NUMBER": "NEW:CC-0086788",
         "Customer": "BYD Electronics Vietnam Company Limited]",
