@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-01T04:05:27+00:00",
+        "CC NUMBER": "CC-0083008",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Feeder W08T auto reverse pitch while change over_[NXTR-S]",
+        "Communication Content": "Dear Chi-san,\n\nI have uploaded another video showing the material-loading process for the 8T feeder in the factory’s kitting room. Could you please take a look?\n\nThank you.",
+        "FMV PIC": "Tran The",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GrDmzYAF"
+    },
+    {
+        "DATE": "2026-12-01T03:57:13+00:00",
+        "CC NUMBER": "CC-0085134",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Urgent[BYD Electronics Vietnam Company Limited]_6709ffff error occurs when open the job_[NXTR-S]",
+        "Communication Content": "Dear Nguyen Binh,\n\nPlease find my answers below.\n\n1. Patches 1763, 1764, and 1833 are used to expand database storage capacity. All patches should be applied to the same Nexim DB environment.\n\n2. Patch 6038 is used to clear work tables in the USER2 tablespace. When the USER2 tablespace usage becomes high, you can either expand its capacity using the corresponding expansion patch or use Patch 6038 to clear the work tables.\n\nWe also recommend monitoring database space usage through Zabbix and applying the appropriate patches when the usage exceeds a certain threshold.\n\nThank you for your cooperation.\n\nBest regards,\n\nFUJI\n\n柯麒(Ka Ki)",
+        "FMV PIC": "Nguyen Binh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001NWkegYAD"
+    },
+    {
         "DATE": "2026-12-01T02:43:34+00:00",
         "CC NUMBER": "CC-0084818",
         "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
