@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-02T00:35:20+00:00",
+        "CC NUMBER": "CC-0086710",
+        "Customer": "RQ TECHNOLOGY ELECTRONICS VIETNAM COMPANY LIMITED]",
+        "TOPIC": "Urgent[RQ TECHNOLOGY ELECTRONICS VIETNAM COMPANY LIMITED]_Machine hang-up during production and no report any error_[NXTR-S]",
+        "Communication Content": "Dear Nguyen san\n\nThank you very much for the inquiry.\n\nWe investigated trace data and found that there is possibility that the module communication board has some issue.\n\nCould you please replace communication board and see if the issue will gone?\n\nIf the issue will gone we would like to investigate problematic board, so please kindly keep it in you hand.\n\nPlease kindly check.\n\nFUJI Toyama",
+        "FMV PIC": "Nguyen Quynh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SC6sIYAT"
+    },
+    {
         "DATE": "2026-12-02T00:24:45+00:00",
         "CC NUMBER": "CC-0084564",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
