@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-02T06:46:23+00:00",
+        "CC NUMBER": "CC-0086584",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Nexim Fuji Open Web API – FeederSetup returns HTTP 500 (67620034)_Nexim Fuji Open Web API - FeederSetupでHTTP 500エラー（67620034）が発生[NXTR-S]",
+        "Communication Content": "Dear Terazawa Marie\n\nAfter upgrading Fuji Open Web API to Version 1.7.4, the HTTP 500 error (67620034) has been resolved.\n\nI can now successfully retrieve data using the following API:\n\nGET /FujiOpenWebApi/api/v1/program/jobs//setups//feederSetup\n\nThank you for your support.\n\nPlease close this ticket.\n\nThanks!\n\nFMV-Chien",
+        "FMV PIC": "Bui Chien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001RlD9sYAF"
+    },
+    {
         "DATE": "2026-12-02T06:40:00+00:00",
         "CC NUMBER": "CC-0079513",
         "Customer": "BYD Electronics Vietnam Company Limited]",
