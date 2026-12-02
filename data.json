@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-02T04:17:57+00:00",
+        "CC NUMBER": "CC-0086612",
+        "Customer": "YASKAWA Vietnam Mechatronics system Co., Ltd.]",
+        "TOPIC": "Normal[YASKAWA Vietnam Mechatronics system Co., Ltd.]_Regarding Communication with the AP (NWA110AX)_AP(NWA110AX)の通信に関して[Nexim]",
+        "Communication Content": "FMV 高津様\n\nお世話になっております。\n\n本件、状況からアクセサスポイントの設定やAP事態に何かしらの問題があるのではないかとのことです。\n\nAP付属のマニュアルなどを見て頂き、調整いただく事になるかと思われます。\n\nネットで調べた限り、「NWA110AX」の無線通信速度は、5GHz帯で最大1200Mbps、\n\n2.4GHz帯で最大575Mbps（合計AX1800 / 1775Mbpsクラス）とのことでした。\n\n設定について2.4GHzも5GHzも試したとのことですが、5GHzのほうが最大値が大きいです。\n\nまた、ネットで調べると下記点が挙げられました。\n\n1. 接続している周波数帯の確認（最重要）\n\n・2.4GHz帯で接続されていると、周辺の電波干渉や帯域幅の狭さから、実測値は50〜80Mbps前後で頭打ちになります。\n\n5GHz帯へ切り替える. 端末側のWi-Fi設定で5GHzのSSIDに接続されているか確認してください。\n\nバンドステアリング機能により自動で2.4GHzに振り分けられている場合は、5GHz専用のSSIDを作成してテストするのが確実です。\n\n• チャネル幅を80MHzに設定する. 管理画面（Nebula または ローカルWeb UI）の無線設定にて、\n\n5GHz帯のチャネル幅（Channel Width）がデフォルトの「20MHz」や「40MHz」になっている場合は「80MHz」に変更します。\n\n2. 有線LAN・PoE給電のボトルネック確認\n\n無線区間の速度が出ていても、NWA110AXに繋がる有線側が100Mbpsでリンクしていると、実測値は最大でも70〜90Mbps程度になります。\n\n• LANケーブルの規格を確認する. アクセスポイントとスイッチ（またはPoEインジェクター・ルーター）を繋ぐケーブルが「CAT5」だと100Mbps制限がかかります。\n\nCAT5e または CAT6以上を使用してください。\n\n• スイッチ・PoEのリンク速度を確認する. 接続先のスイッチやルーターのポートが1Gbps（1000BASE-T）に対応しているか、\n\nまた管理画面上でNWA110AXのアップリンク速度が「1000M / Full」になっているか確認してください（ケーブルの接触不良や劣化でも100Mに落ちることがあります）。\n\n3. 上位回線・ルーター側の要因\n\n• インターネット回線自体の速度. NWA110AXを外し、同じLANケーブルをPCに直接繋いで速度計測を行ってください。\n\n有線直結でも50〜70Mbpsしか出ない場合は、プロバイダやルーター（IPv4 PPPoE接続による混雑など）が原因です。\n\nお手数ですが、問題ない現地APの環境含めて、AP(NWA110AX)の環境のご確認をお願いいたします。\n\n以上、宜しくお願い致します。\n\nカスタマーサービス部\n\nカスタマーサポート課\n\n寺澤　真梨恵",
+        "FMV PIC": "Takatsu Toyotaka",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001RpuRXYAZ"
+    },
+    {
         "DATE": "2026-12-02T03:59:46+00:00",
         "CC NUMBER": "CC-0085559",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
