@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-02T18:36:43+00:00",
+        "CC NUMBER": "CC-0086153",
+        "Customer": "LUXSHARE - ICT (NGHE AN) LIMITED]",
+        "TOPIC": "Urgent[LUXSHARE - ICT (NGHE AN) LIMITED]_Machine Still Requests Tray Material After Changing the Supply Method from Tray to Feeder_給紙方法を「トレイ」から「フィーダー」に変更した後も、マシンがトレイの用紙を要求し続ける[NXTR-S]",
+        "Communication Content": "Dear Marie Terazawa,\n\n  Thank you for your support.\n\n  Currently, this customer is also experiencing several issues described in CC-0082866 and CC-0084026, for which we have received different software versions as follows:\n\n    CC-0082866: The machine hangs when adjusting the conveyor sensor. → V2.DMm\n\n     CC-0084026: \"Is Push Sequence\" function error. → V2.DNc\n\nTherefore, could you please confirm whether both versions, V2.DMm and V2.DNc, can be integrated into the software release scheduled for next week?\n\nThank you for your consideration and support.\n\nBest regards,\n\nFMV-KHA",
+        "FMV PIC": "Hoang Kha",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QboRNYAZ"
+    },
+    {
         "DATE": "2026-12-02T18:16:52+00:00",
         "CC NUMBER": "CC-0082866",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
