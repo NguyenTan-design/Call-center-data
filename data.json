@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-02T00:24:45+00:00",
+        "CC NUMBER": "CC-0084564",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_Clogged syringe_[NXTR-S]",
+        "Communication Content": "Dear Vu Thien san,\n\nThank you for your inquiry and sorry for the delayed response.\n\nWe are currently preparing a countermeasure for foreign material contamination.\n\nWe also plan to announce the maintenance interval together with the release of this countermeasure; however, the schedule has not yet been finalized, so we are unable to provide a date at this time.\n\nPlease bear with us a little longer.\n\nThank you for your understanding and cooperation.\n\nBR,\n\nFUJI Ma",
+        "FMV PIC": "Vu Thien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Lr0QJYAZ"
+    },
+    {
+        "DATE": "2026-12-02T00:15:14+00:00",
+        "CC NUMBER": "CC-0086613",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_Module 1R lane 2 can not load job_[NXTR-S]",
+        "Communication Content": "Dear Vu Tung,\n\nThe fix for this issue is included in the already released V2.DBe. Therefore, we recommend upgrading to V2.DBe.\n\nAlternatively, since the next version is scheduled to be released on December 9, you may wait and upgrade directly to the latest version at that time.\n\nThank you for your cooperation.\n\nBest regards,\n\nFUJI\n\n柯麒(Ka Ki)",
+        "FMV PIC": "Vu Tung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001RrQUCYA3"
+    },
+    {
         "DATE": "2026-12-01T16:34:51+00:00",
         "CC NUMBER": "CC-0086788",
         "Customer": "BYD Electronics Vietnam Company Limited]",
