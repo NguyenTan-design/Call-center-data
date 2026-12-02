@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-02T05:35:26+00:00",
+        "CC NUMBER": "CC-0079816",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_When \"Sidelight2\" is selected for the [Lighting Pattern for Panel ID] to read the panel ID, no image is displayed on the monitor_[NXTR-S]",
+        "Communication Content": "Dear DUC san,\n\nThe mark camera control board may be a board that does not support SideLight2.\n\nPlease refer to the attached document and determine whether the board is a SideLight2 non-compatible board.\n\nIf it is determined to be a SideLight2 non-compatible board, please submit a warranty claim and replace it with the 2AHEGL0020** board.\n\nBR\n\nChi/Fuji",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK000017d9uxYAA"
+    },
+    {
         "DATE": "2026-12-02T04:17:57+00:00",
         "CC NUMBER": "CC-0086612",
         "Customer": "YASKAWA Vietnam Mechatronics system Co., Ltd.]",
