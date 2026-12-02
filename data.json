@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-02T14:08:48+00:00",
+        "CC NUMBER": "CC-0085852",
+        "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
+        "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Request to Display Nozzle Name and Specification on Skip Holder Screen_スキップホルダー画面にノズル名と仕様を表示するよう依頼[NXTR-S]",
+        "Communication Content": "Dear Terazawa-san,\n\nThank you for your explanation.\n\nWe would like to share the customer's request for your kind consideration.\n\nThe customer would like the system to display both the Nozzle Name and Nozzle Unit Diameter when performing the Skip Nozzle operation, similar to the current operation in MEdit for NXT machines.\n\nAs you mentioned in the previous CC correspondence, the reason for the current limitation is that the system is embedded and has memory limitations. Therefore, the customer hopes that this function can be developed and incorporated into the OnMcEdit_etool application for NXTR Version 2.35 or later.\n\nWe sincerely appreciate your kind consideration and continued support.\n\nBest Regards,\n\nThoi Pham",
+        "FMV PIC": "Pham Thoi",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001PfNucYAF"
+    },
+    {
         "DATE": "2026-12-02T10:24:28+00:00",
         "CC NUMBER": "CC-0082959",
         "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
