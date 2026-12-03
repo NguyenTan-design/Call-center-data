@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-03T09:22:14+00:00",
+        "CC NUMBER": "CC-0086282",
+        "Customer": "Amkor Technology Vietnam Limited Liability Company]",
+        "TOPIC": "Urgent[Amkor Technology Vietnam Limited Liability Company]_Inquiry Regarding Remote Board Skip Behavior on NXTRA_NXTRAにおけるリモート基板スキップ動作に関するお問い合わせ[NXTR-A]",
+        "Communication Content": "Dear Marie Terazawa-san,\n\nThank you for your response.\n\nBased on your answer, removing the panel and ensuring that the old RBS file is deleted before regenerating a new one should prevent this issue from occurring.\n\nI will discuss this with the customer.\n\nCould you please prioritize the development of this feature?\n\n(Note that this is already supported on the NXTIII.)\n\nThe absence of this functionality can lead to a significant number of product defects on the machine.\n\nThank you.",
+        "FMV PIC": "Kil Nam. KIM",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QyPiQYAV"
+    },
+    {
         "DATE": "2026-12-03T06:11:07+00:00",
         "CC NUMBER": "CC-0086282",
         "Customer": "Amkor Technology Vietnam Limited Liability Company]",
