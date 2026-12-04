@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-04T08:57:23+00:00",
+        "CC NUMBER": "CC-0082959",
+        "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
+        "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Small Images on monitoring_NXTRの操作画面にて、画像モニターに切り替えると表示が左上の方へ縮小されている時がある[NXTR-S]",
+        "Communication Content": "Dear Pham Thoi-san\n\nCould you please also provide the machine traces for the following time periods?\n\nDecember 2, 2026, 8:00 a.m. – 3:00 p.m.\n\nSpeculation\n\nWe have determined that the application is unable to instruct the system to update the image size.\n\nWe believe there is an issue with the screen initialization process that should be performed, causing the display size of the image to no longer be updated.\n\nTo examine this part in detail, I'd like to look at traces over a slightly longer period.\n\nThank you\n\nRegards\n\nHamamoto",
+        "FMV PIC": "Doan Nhon",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Ge02oYAB"
+    },
+    {
         "DATE": "2026-12-04T08:08:39+00:00",
         "CC NUMBER": "CC-0081535",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
