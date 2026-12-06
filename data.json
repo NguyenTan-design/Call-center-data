@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-06T01:52:59+00:00",
+        "CC NUMBER": "CC-0083882",
+        "Customer": "MERRY & LUXSHARE (VIET NAM) CO.,LTD]",
+        "TOPIC": "Urgent[MERRY & LUXSHARE (VIET NAM) CO.,LTD]_There is no data in the Nexim Report_[Nexim]",
+        "Communication Content": "Dear Ka Ki san,\n\nAfter following your instructions to restore the data, Nexim reports are now showing data for all lines.\n\nAs requested, I’m sending you “Repair-EmptyLine_20261204_114412.log.” We will continue monitoring the issue and collect trace data if it occurs again.\n\nThank you!\n\nFMV-DUC",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001JDBqIYAX"
+    },
+    {
         "DATE": "2026-12-05T05:54:25+00:00",
         "CC NUMBER": "CC-0082959",
         "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
