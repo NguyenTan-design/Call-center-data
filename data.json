@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-06T16:26:08+00:00",
+        "CC NUMBER": "NEW:CC-0087086",
+        "Customer": "MERRY & LUXSHARE (VIET NAM) CO.,LTD]",
+        "TOPIC": "Urgent[MERRY & LUXSHARE (VIET NAM) CO.,LTD]_Change History Notification function in Nexim_[Nexim]",
+        "Communication Content": "Dear Call Center,\n\nOur customer Merry and Luxshare, would like to use the \"Change history notification function.” I followed the instructions in \"OPE-NEXIM-024E0\", but no emails have been sent.\n\nThe IT factory confirmed that the system server PC is connected to the Mail server PC (IP address: 10.12.53.71) and uses port: 587.\n\nI have a few questions:\n\n- How should the system be configured to automatically send an email whenever a job is changed? (How are the emails sent, and where does the email data come from in NeximDB?)\n\n- Does the IT factory need to configure a rule for the email address used to send messages? If so, how should it be configured?\n\nI have also attached the Nexim layout. Could you please advise us on how to set up this function?\n\nThank you!\n\nFMV-DUC",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001TUc8IYAT"
+    },
+    {
         "DATE": "2026-12-06T05:31:33+00:00",
         "CC NUMBER": "CC-0086828",
         "Customer": "JABIL VIETNAM CO., LTD.]",
