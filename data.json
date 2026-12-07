@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-07T12:30:24+00:00",
+        "CC NUMBER": "CC-0086111",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_CFX line6: No complete matching fault found for the downtime interval_[NXTIII]",
+        "Communication Content": "Dear Dung san\n\nSorry for keep you waiting.\n\nI got an update from designer team as below comments.\n\nActually our designer visited to Mitac Taiwan and already explained this to responsible person at Taiwan.\n\n-------------------------------------------\n\nThese are the specifications for FUJI. Since the timing of device status reports and error reports differs, they do not match exactly.\n\nIf you want to calculate the device’s downtime,\n\nplease calculate the time from the error report time (FaultOccurred) to the time the device began production (StageStateChanged.CurrentStatus = PRD).\n\nThis has already been explained to user IT Lin at Mitac Taiwan.\n\n------------------------------------------\n\nPlease kindly check.\n\nFUJI Toyama",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QXNftYAH"
+    },
+    {
         "DATE": "2026-12-07T12:10:37+00:00",
         "CC NUMBER": "CC-0085566",
         "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
