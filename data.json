@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-07T11:58:04+00:00",
+        "CC NUMBER": "CC-0086008",
+        "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
+        "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Urgent Support Request — RH01 Head Drops Oversized Components After Vision Error_[NXTR-S]",
+        "Communication Content": "Dear Ka Ki-san,\n\nThank you for the update.\n\nAs mentioned previously, the issue has been resolved for the time being. Please close the ticket.\n\nI will wait for the updated version, which is scheduled for release in Q3 or Q4 of 2027.\n\nThank you for your support.\n\nBest regards,\n\nThong Nguyen",
+        "FMV PIC": "Nguyen Thong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QFq22YAD"
+    },
+    {
+        "DATE": "2026-12-07T11:46:40+00:00",
+        "CC NUMBER": "CC-0086708",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Feeder Becomes Unavailable After Scanning Tape ID and Reinstalling into the Machine_[NXTR-S]",
+        "Communication Content": "Dear Cuong san\n\nSorry for keep you waiting.\n\nWe checked log file and found there was missing data in side the DB T_Loc table.\n\nAfter restart the machine, the data which is supposed to be there was recreated and the production was resumed.\n\nAccording to central server log, there is no record to delete this data on the T_Loc table around that time.\n\nSo there is possibility that some of customer's system edited this data and delte it.\n\nCould you confirm if there is possibility of that?\n\nThank you very much in advance.\n\nFUJI Toyama",
+        "FMV PIC": "Nguyen Manh Cuong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SBTviYAH"
+    },
+    {
         "DATE": "2026-12-07T11:23:02+00:00",
         "CC NUMBER": "CC-0086691",
         "Customer": "Luxvisions Innovation Technology (Yian) Co., Ltd.]",
