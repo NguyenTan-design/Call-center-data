@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-07T11:23:02+00:00",
+        "CC NUMBER": "CC-0086691",
+        "Customer": "Luxvisions Innovation Technology (Yian) Co., Ltd.]",
+        "TOPIC": "Urgent[Luxvisions Innovation Technology (Yian) Co., Ltd.]_SECS/GEM LoadComponent Issue_[NXTR-S]",
+        "Communication Content": "Dear Viet san\n\nSorry for keep you waiting.\n\nI got an update from our designer team.\n\nPlease kindly check below and take action from customer's system side.\n\n*Designer investigation result\n\nAccording to the analysis by the SECS/GEM team, the feeder recognition failure was likely caused by a delay in processing RESPONSELOAD during job transfer, resulting in a PcbLoadComp timeout.\n\nRESPONSELOAD is the response command for the LoadComponent (PcbLoadComp) notification. If the response is not processed before the timeout period expires, the machine cannot complete the component loading sequence and feeder recognition fails.\n\nIn the analyzed log, consecutive GET_JOBDATA commands were issued and required a long processing time. Since remote commands cannot be processed simultaneously, the RESPONSELOAD commands could not be executed until GET_JOBDATA processing was completed, causing the PcbLoadComp timeout.\n\nAs a countermeasure, remote commands other than RESPONSELOAD (including GET_JOBDATA) should be avoided during job transfer until RESPONSELOAD processing has been completed for all modules.\n\nBelow is the actual processing at 14:32 on 27.Nov.\n\n14:31:55.382 - The host sent remote command \"GET_JOBDATA\".\n\n14:31:55.382 - The host sent another \"GET_JOBDATA\" remote command.\n\n14:31:55.383 - Execution of the first \"GET_JOBDATA\" started.\n\n14:31:56.377 - The Profiler reported \"PcbLoadComp\" to the host.\n\n14:31:56.428 - The host sent \"RESPONSELOAD\" as a response to step 4.\n\n14:31:56.816 - The Profiler reported another \"PcbLoadComp\" event to the host.\n\n14:31:56.870 - The host sent \"RESPONSELOAD\" as a response to step 6.\n\n14:32:26.447 - Execution of the first \"GET_JOBDATA\" completed, and execution of the second \"GET_JOBDATA\" started.\n\n14:32:26.440 - The PcbLoadComp reported in step 4 timed out.\n\n14:32:26.820 - The PcbLoadComp reported in step 6 timed out.\n\nPlease kindly check.\n\nFUJI Toyama",
+        "FMV PIC": "Tran Viet",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001S4MJ6YAN"
+    },
+    {
         "DATE": "2026-12-07T10:57:43+00:00",
         "CC NUMBER": "CC-0083179",
         "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
