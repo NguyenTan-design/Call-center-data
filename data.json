@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-07T02:41:53+00:00",
+        "CC NUMBER": "CC-0087086",
+        "Customer": "MERRY & LUXSHARE (VIET NAM) CO.,LTD]",
+        "TOPIC": "Urgent[MERRY & LUXSHARE (VIET NAM) CO.,LTD]_Change History Notification function in Nexim_Neximの変更履歴通知機能[Nexim]",
+        "Communication Content": "Dear FMV-DUC-san,\n\nThank you for the inquiry.\n\nIs this inquiry about the approval of Part data change function which explained in #4.1.5 of Nexim Operation Manual?\n\nIf yes, as mentioned in the manual, this function is possible to use when customer environment is Line Library mode.\n\nFrom the SystemLayout, the customer uses the Job library so it could not use this function.\n\nIf there is misunderstanding, please explain more details of which function problem is occurring at customer.\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001TUc8IYAT"
+    },
+    {
         "DATE": "2026-12-07T01:54:19+00:00",
         "CC NUMBER": "CC-0085566",
         "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
