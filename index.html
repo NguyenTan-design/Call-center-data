@@ -2268,12 +2268,32 @@
         alert("No records to export in the current Detail view.");
         return;
       }
-      const columns = buildDetailExportColumns(detailRecordsAll);
+
+      // Làm giàu dữ liệu: thêm Current Status, Priority, Open day từ statusMap & computeOpenDay
+      const enrichedDetailData = detailRecordsAll.map(r => {
+        const ccKey = Object.keys(r).find(k => /^cc\s*number$/i.test(k));
+        const cc = ccKey ? normalizeCc(r[ccKey]) : "";
+        const entry = getStatusEntry(cc);
+
+        let openDay = entry[FIELD_OPEN_DAY];
+        if (openDay == null || openDay === "" || isNaN(Number(openDay))) {
+          openDay = computeOpenDay(r["DATE"]);
+        }
+
+        return {
+          ...r,
+          "Current Status": entry[FIELD_CURRENT_STATUS] || "",
+          "Priority": entry[FIELD_PRIORITY] || "",
+          "Open day": (openDay == null || isNaN(Number(openDay))) ? "" : String(openDay)
+        };
+      });
+
+      const columns = buildDetailExportColumns(enrichedDetailData);
       if (columns.length === 0) {
         alert("Current Detail records have no exportable columns.");
         return;
       }
-      _downloadExcel(detailRecordsAll, columns, "Detail_Export");
+      _downloadExcel(enrichedDetailData, columns, "Detail_Export");
       return;
     }
 
