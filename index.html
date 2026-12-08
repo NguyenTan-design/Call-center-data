@@ -2137,6 +2137,161 @@
   const otherBtn = document.getElementById("filter-other");
   const clearBtn = document.getElementById("clear-filters");
 
+
+      // ============================================================
+  // EXPORT FEATURE (MASTER only)
+  // Xuất toàn bộ dữ liệu đã lọc (tất cả các trang) ra Excel.
+  // ============================================================
+  const exportBtn = document.getElementById("export-btn");
+
+  function hasActiveFilters() {
+    const ccVal      = ccInput      && ccInput.value      ? ccInput.value.trim()      : "";
+    const topicVal   = topicInput   && topicInput.value   ? topicInput.value.trim()   : "";
+    const contentVal = contentInput && contentInput.value ? contentInput.value.trim() : "";
+    const newActive   = !!(newBtn   && newBtn.classList.contains("active"));
+    const natActive   = !!(natBtn   && natBtn.classList.contains("active"));
+    const otherActive = !!(otherBtn && otherBtn.classList.contains("active"));
+    const ccGroupActive = !!(filters.ccGroup && String(filters.ccGroup).trim());
+    return !!(ccVal || topicVal || contentVal || newActive || natActive || otherActive || ccGroupActive);
+  }
+
+  function updateExportButtonState() {
+    if (!exportBtn) return;
+    if (!isMasterUser()) {
+      exportBtn.style.display = "none";
+      return;
+    }
+    exportBtn.style.display = "";
+    const active = hasActiveFilters();
+    exportBtn.disabled = !active;
+    exportBtn.title = active
+      ? "Export current filtered data (all pages)"
+      : "Apply at least one filter to enable export";
+  }
+
+  function _escapeForExcel(s) {
+    return String(s ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+  }
+
+  function _getExportFieldValue(record, fieldLabel) {
+    if (!record || typeof record !== "object") return "";
+    const target = String(fieldLabel).toLowerCase().trim();
+    for (const key of Object.keys(record)) {
+      if (key.startsWith("__")) continue;
+      if (key.toLowerCase().trim() === target) {
+        const v = record[key];
+        return v == null ? "" : v;
+      }
+    }
+    if (/cc\s*number/i.test(fieldLabel)) {
+      return _getFieldValue(record, [/^cc\s*number$/i, /cc\s*number/i, /cc.*num/i]);
+    }
+    if (/^date$/i.test(fieldLabel)) {
+      return _getFieldValue(record, [/^date$/i, /date/i]);
+    }
+    if (/^customer$/i.test(fieldLabel)) {
+      return _getFieldValue(record, [/^customer$/i, /customer/i]);
+    }
+    if (/^topic$/i.test(fieldLabel)) {
+      return _getFieldValue(record, [/^topic$/i, /topic/i]);
+    }
+    if (/communication\s*content/i.test(fieldLabel)) {
+      return _getFieldValue(record, [/communication\s*content/i, /^content$/i]);
+    }
+    if (/fmv\s*pic/i.test(fieldLabel)) {
+      return _getFieldValue(record, [/fmv\s*pic/i]);
+    }
+    return "";
+  }
+
+  function exportFilteredData() {
+    if (!isMasterUser()) {
+      alert("Only MASTER account can use this feature.");
+      return;
+    }
+    if (!hasActiveFilters()) {
+      alert("Please apply at least one filter before exporting.");
+      return;
+    }
+    if (!Array.isArray(filteredData) || filteredData.length === 0) {
+      alert("No data to export with the current filters.");
+      return;
+    }
+
+    const headers = COLUMNS.map(c => c.label);
+    let html = '<table border="1" cellspacing="0" cellpadding="4"><thead><tr>';
+    headers.forEach(h => {
+      html += `<th style="background:#2563eb;color:#fff;font-weight:bold;text-align:left;">${_escapeForExcel(h)}</th>`;
+    });
+    html += '</tr></thead><tbody>';
+
+    // filteredData chứa TOÀN BỘ record đã lọc (không chỉ trang hiện tại),
+    // nên vòng lặp dưới đây xuất đủ tất cả các trang.
+    filteredData.forEach(record => {
+      html += '<tr>';
+      COLUMNS.forEach(col => {
+        const raw = _getExportFieldValue(record, col.field);
+        const val = _escapeForExcel(raw);
+        html += `<td style="mso-number-format:'\\@';vertical-align:top;white-space:pre-wrap;">${val}</td>`;
+      });
+      html += '</tr>';
+    });
+    html += '</tbody></table>';
+
+    const fullHtml =
+      '<html xmlns:o="urn:schemas-microsoft-com:office:office" ' +
+      'xmlns:x="urn:schemas-microsoft-com:office:excel" ' +
+      'xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="utf-8">' +
+      '<!--[if gte mso 9]><xml><x:ExcelWorkbook><x:ExcelWorksheets>' +
+      '<x:ExcelWorksheet><x:Name>CC Data</x:Name><x:WorksheetOptions>' +
+      '<x:DisplayGridlines/></x:WorksheetOptions></x:ExcelWorksheet>' +
+      '</x:ExcelWorksheets></x:ExcelWorkbook></xml><![endif]-->' +
+      '</head><body>' + html + '</body></html>';
+
+    const blob = new Blob(["\ufeff" + fullHtml], {
+      type: "application/vnd.ms-excel;charset=utf-8"
+    });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+
+    const now = new Date();
+    const dateStr =
+      now.getFullYear().toString() +
+      String(now.getMonth() + 1).padStart(2, "0") +
+      String(now.getDate()).padStart(2, "0");
+    const timeStr =
+      String(now.getHours()).padStart(2, "0") +
+      String(now.getMinutes()).padStart(2, "0") +
+      String(now.getSeconds()).padStart(2, "0");
+    a.download = `CC_Export_${dateStr}_${timeStr}.xls`;
+    a.style.display = "none";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+  }
+
+  if (exportBtn) {
+    exportBtn.addEventListener("click", exportFilteredData);
+
+    // Cập nhật trạng thái nút khi các filter thay đổi.
+    [ccInput, topicInput, contentInput].forEach(el => {
+      if (el) el.addEventListener("input", updateExportButtonState);
+    });
+    [newBtn, natBtn, otherBtn, clearBtn].forEach(el => {
+      if (el) el.addEventListener("click", () => setTimeout(updateExportButtonState, 0));
+    });
+
+    // Fallback: bắt các thay đổi filter không phát sinh event
+    // (ví dụ nút lọc nhanh theo CC NUMBER trong cột ACTION).
+    setInterval(updateExportButtonState, 400);
+  }
+
+
   const contentModal = document.getElementById("content-modal");
   const modalTitle = document.getElementById("modal-title");
   const modalBody = document.getElementById("modal-body");
@@ -3070,159 +3225,6 @@ clearStoredUserInfo();
       alert("No report can be generated because the selected records do not contain a valid CC NUMBER.");
       return;
     }
-      // ============================================================
-  // EXPORT FEATURE (MASTER only)
-  // Xuất toàn bộ dữ liệu đã lọc (tất cả các trang) ra Excel.
-  // ============================================================
-  const exportBtn = document.getElementById("export-btn");
-
-  function hasActiveFilters() {
-    const ccVal      = ccInput      && ccInput.value      ? ccInput.value.trim()      : "";
-    const topicVal   = topicInput   && topicInput.value   ? topicInput.value.trim()   : "";
-    const contentVal = contentInput && contentInput.value ? contentInput.value.trim() : "";
-    const newActive   = !!(newBtn   && newBtn.classList.contains("active"));
-    const natActive   = !!(natBtn   && natBtn.classList.contains("active"));
-    const otherActive = !!(otherBtn && otherBtn.classList.contains("active"));
-    const ccGroupActive = !!(filters.ccGroup && String(filters.ccGroup).trim());
-    return !!(ccVal || topicVal || contentVal || newActive || natActive || otherActive || ccGroupActive);
-  }
-
-  function updateExportButtonState() {
-    if (!exportBtn) return;
-    if (!isMasterUser()) {
-      exportBtn.style.display = "none";
-      return;
-    }
-    exportBtn.style.display = "";
-    const active = hasActiveFilters();
-    exportBtn.disabled = !active;
-    exportBtn.title = active
-      ? "Export current filtered data (all pages)"
-      : "Apply at least one filter to enable export";
-  }
-
-  function _escapeForExcel(s) {
-    return String(s ?? "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;");
-  }
-
-  function _getExportFieldValue(record, fieldLabel) {
-    if (!record || typeof record !== "object") return "";
-    const target = String(fieldLabel).toLowerCase().trim();
-    for (const key of Object.keys(record)) {
-      if (key.startsWith("__")) continue;
-      if (key.toLowerCase().trim() === target) {
-        const v = record[key];
-        return v == null ? "" : v;
-      }
-    }
-    if (/cc\s*number/i.test(fieldLabel)) {
-      return _getFieldValue(record, [/^cc\s*number$/i, /cc\s*number/i, /cc.*num/i]);
-    }
-    if (/^date$/i.test(fieldLabel)) {
-      return _getFieldValue(record, [/^date$/i, /date/i]);
-    }
-    if (/^customer$/i.test(fieldLabel)) {
-      return _getFieldValue(record, [/^customer$/i, /customer/i]);
-    }
-    if (/^topic$/i.test(fieldLabel)) {
-      return _getFieldValue(record, [/^topic$/i, /topic/i]);
-    }
-    if (/communication\s*content/i.test(fieldLabel)) {
-      return _getFieldValue(record, [/communication\s*content/i, /^content$/i]);
-    }
-    if (/fmv\s*pic/i.test(fieldLabel)) {
-      return _getFieldValue(record, [/fmv\s*pic/i]);
-    }
-    return "";
-  }
-
-  function exportFilteredData() {
-    if (!isMasterUser()) {
-      alert("Only MASTER account can use this feature.");
-      return;
-    }
-    if (!hasActiveFilters()) {
-      alert("Please apply at least one filter before exporting.");
-      return;
-    }
-    if (!Array.isArray(filteredData) || filteredData.length === 0) {
-      alert("No data to export with the current filters.");
-      return;
-    }
-
-    const headers = COLUMNS.map(c => c.label);
-    let html = '<table border="1" cellspacing="0" cellpadding="4"><thead><tr>';
-    headers.forEach(h => {
-      html += `<th style="background:#2563eb;color:#fff;font-weight:bold;text-align:left;">${_escapeForExcel(h)}</th>`;
-    });
-    html += '</tr></thead><tbody>';
-
-    // filteredData chứa TOÀN BỘ record đã lọc (không chỉ trang hiện tại),
-    // nên vòng lặp dưới đây xuất đủ tất cả các trang.
-    filteredData.forEach(record => {
-      html += '<tr>';
-      COLUMNS.forEach(col => {
-        const raw = _getExportFieldValue(record, col.field);
-        const val = _escapeForExcel(raw);
-        html += `<td style="mso-number-format:'\\@';vertical-align:top;white-space:pre-wrap;">${val}</td>`;
-      });
-      html += '</tr>';
-    });
-    html += '</tbody></table>';
-
-    const fullHtml =
-      '<html xmlns:o="urn:schemas-microsoft-com:office:office" ' +
-      'xmlns:x="urn:schemas-microsoft-com:office:excel" ' +
-      'xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="utf-8">' +
-      '<!--[if gte mso 9]><xml><x:ExcelWorkbook><x:ExcelWorksheets>' +
-      '<x:ExcelWorksheet><x:Name>CC Data</x:Name><x:WorksheetOptions>' +
-      '<x:DisplayGridlines/></x:WorksheetOptions></x:ExcelWorksheet>' +
-      '</x:ExcelWorksheets></x:ExcelWorkbook></xml><![endif]-->' +
-      '</head><body>' + html + '</body></html>';
-
-    const blob = new Blob(["\ufeff" + fullHtml], {
-      type: "application/vnd.ms-excel;charset=utf-8"
-    });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-
-    const now = new Date();
-    const dateStr =
-      now.getFullYear().toString() +
-      String(now.getMonth() + 1).padStart(2, "0") +
-      String(now.getDate()).padStart(2, "0");
-    const timeStr =
-      String(now.getHours()).padStart(2, "0") +
-      String(now.getMinutes()).padStart(2, "0") +
-      String(now.getSeconds()).padStart(2, "0");
-    a.download = `CC_Export_${dateStr}_${timeStr}.xls`;
-    a.style.display = "none";
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 60000);
-  }
-
-  if (exportBtn) {
-    exportBtn.addEventListener("click", exportFilteredData);
-
-    // Cập nhật trạng thái nút khi các filter thay đổi.
-    [ccInput, topicInput, contentInput].forEach(el => {
-      if (el) el.addEventListener("input", updateExportButtonState);
-    });
-    [newBtn, natBtn, otherBtn, clearBtn].forEach(el => {
-      if (el) el.addEventListener("click", () => setTimeout(updateExportButtonState, 0));
-    });
-
-    // Fallback: bắt các thay đổi filter không phát sinh event
-    // (ví dụ nút lọc nhanh theo CC NUMBER trong cột ACTION).
-    setInterval(updateExportButtonState, 400);
-  }
-
     const consolidatedRecords = selectedRecords.length - skippedMissingCC - entries.length;
     const confirmationLines = [
       `${selectedRecords.length} record(s) selected.`,
