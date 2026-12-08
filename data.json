@@ -1,5 +1,158 @@
 [
     {
+        "DATE": "2026-12-08T21:38:49+00:00",
+        "CC NUMBER": "CC-0082959",
+        "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
+        "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Small Images on monitoring_NXTRの操作画面にて、画像モニターに切り替えると表示が左上の方へ縮小されている時がある[NXTR-S]",
+        "Communication Content": "Dear Pham Thoi-san, Doan Nhon-san\n\nCC-0082959　LUXSHARE TECHNOLOGIES (VIETNAM)　NXTR V2.DMn　\n\nI have sent the revised version via our file transfer account.\n\nThe new password is as follows:\n\nDownload\t: \"KkxzEePX\"\n\nZIP\t: \"EHBadhTQ\"\n\nRegards\n\nHamamoto",
+        "FMV PIC": "Doan Nhon",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Ge02oYAB"
+    },
+    {
+        "DATE": "2026-12-08T16:19:23+00:00",
+        "CC NUMBER": "CC-0086058",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_CFX Line 5 :Fault duration: no matching end message observed in the existing data_[NXT]",
+        "Communication Content": "Dear Call Center,\n\nFirst of all, I sincerely apologize for the long delay in getting back to you.\n\nRegarding this case, the CC was raised based on the customer's feedback, and we forwarded the information for further investigation.\n\nI have followed up with the customer to check for any updates. However, so far, the customer has not reported any further issues or provided additional information regarding this case.\n\nThank you for your understanding.\n\nBest regards,\n\nFMV Vu Phuoc",
+        "FMV PIC": "Vu Phuoc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QMwsKYAT"
+    },
+    {
+        "DATE": "2026-12-08T13:18:24+00:00",
+        "CC NUMBER": "CC-0086691",
+        "Customer": "Luxvisions Innovation Technology (Yian) Co., Ltd.]",
+        "TOPIC": "Urgent[Luxvisions Innovation Technology (Yian) Co., Ltd.]_SECS/GEM LoadComponent Issue_[NXTR-S]",
+        "Communication Content": "Dear Toyama-san\n\nThank you for your support.\n\nI will get back to the customer and check whether they can adjust the MES settings for the GET_JOBDATA command sending interval, as you advised.\n\nI will update you with the information as soon as possible.\n\nThank you and Best regards\n\nViet",
+        "FMV PIC": "Tran Viet",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001S4MJ6YAN"
+    },
+    {
+        "DATE": "2026-12-08T12:52:09+00:00",
+        "CC NUMBER": "CC-0086058",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_CFX Line 5 :Fault duration: no matching end message observed in the existing data_[NXT]",
+        "Communication Content": "Dear Vu san\n\nSorry for pushing you.\n\nDo you have any update for this case?\n\nFUJI Toyama",
+        "FMV PIC": "Vu Phuoc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QMwsKYAT"
+    },
+    {
+        "DATE": "2026-12-08T12:50:49+00:00",
+        "CC NUMBER": "CC-0086052",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_CFX line6: MessageBody.OldStateDuration of StationStateChanged is null; the previous state duration cannot be calculated_[NXTIII]",
+        "Communication Content": "Dear Dung san\n\nLet me close this case as we handling under checking based on CC-0085976.\n\nIf you have any concern, please update to CC-0085976.\n\nFUJI Toyama",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QLTytYAH"
+    },
+    {
+        "DATE": "2026-12-08T12:37:06+00:00",
+        "CC NUMBER": "CC-0084975",
+        "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
+        "TOPIC": "Urgent[LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]_Cannot use Rework function on the machine due to the machine alarm error code 8A510000 – Panel ID Reading Error_[NXTR-S]",
+        "Communication Content": "Dear VU san\n\nSorry for pushing you.\n\nDo you have any update for this case?\n\nIf there is no issue, I would like to close this case.\n\nFUJI Toyama",
+        "FMV PIC": "Duong Vu",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001N6F9uYAF"
+    },
+    {
+        "DATE": "2026-12-08T12:35:40+00:00",
+        "CC NUMBER": "CC-0085976",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_CFX line6: MessageBody.OldStateDuration of StageStateChanged is missing or null_[NXTIII]",
+        "Communication Content": "Dear Dung san\n\nSorry for pushing you.\n\nDo you have any update for this case?\n\nFUJI Toyama",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QA9YpYAL"
+    },
+    {
+        "DATE": "2026-12-08T12:34:00+00:00",
+        "CC NUMBER": "CC-0085380",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_CFX upload, but no production-related information_[NXTR-S]",
+        "Communication Content": "Dear Dung san\n\nSorry for pushing you.\n\nDo you have any update for this case?\n\nIf there is no update, I will close this case.\n\nFUJI Toyama",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001OBPOEYA5"
+    },
+    {
+        "DATE": "2026-12-08T12:33:06+00:00",
+        "CC NUMBER": "CC-0085945",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_CFX line 3: TimeStamp of Heartbeat and other messages does not have seven fractional digits_[NXTR-S]",
+        "Communication Content": "Dear Dung san\n\nSorry for pushing you.\n\nDo you have any update for this case?\n\nFUJI Toyama",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Q4dGFYAZ"
+    },
+    {
+        "DATE": "2026-12-08T12:27:20+00:00",
+        "CC NUMBER": "CC-0085911",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_CFX Line6: TimeStamp of StageStateChanged and other messages does not have seven fractional digits_[NXTIII]",
+        "Communication Content": "Dear Dung san\n\nSorry for pushing you.\n\nDo you have any update for this case?\n\nFUJI Toyama",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001PogWgYAJ"
+    },
+    {
+        "DATE": "2026-12-08T11:51:20+00:00",
+        "CC NUMBER": "CC-0086112",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_CFX line6: State data gaps during overall processing_[NXTIII]",
+        "Communication Content": "Dear Dung san\n\nSorry for keep you waiting.\n\nI received update from designer team.\n\nThis is software issue of our system side.\n\nSo we will release countermeasure patch on end of January.\n\nPlease kindly check below comments from designer.\n\n---------------------------------------------\n\nBackground: CFX includes event messages that report changes in device status,\n\n  at the module (Stage) level: StageStateChanged\n\n  and at the device (Station) level: StationStateChanged.\n\nThere are two types.\n\nIn this instance, a user reported that there were missing entries in the status (State) event history during a StationStateChanged status transition at the device level.\n\nCause: A bug in the FUJI CFX Interface. It was reporting the module (Stage) state as the device (Station) state.\n\nFrom the user’s perspective, the device’s state lacked consistency, making it impossible to track the device’s state transitions.\n\nCountermeasure: Manage the state at the device level and issue StationStateChanged events.\n\n---------------------------------------------\n\nFUJI Toyama",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QWwBmYAL"
+    },
+    {
+        "DATE": "2026-12-08T11:14:28+00:00",
+        "CC NUMBER": "CC-0085568",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_Using nexim transmit job, Module 5 didn't receive the job when changeover_[NXTR-S]",
+        "Communication Content": "Dear Tuan san\n\nSorry for keep you waiting.\n\nYou may heard from Takatsu san, we will release improved software version of NXTR on tomorrow.\n\nPlease kindly give some more time.\n\nFUJI Toyama",
+        "FMV PIC": "Nguyen Tuan",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001OmA0UYAV"
+    },
+    {
+        "DATE": "2026-12-08T11:02:01+00:00",
+        "CC NUMBER": "CC-0083179",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_Board can not move to module 1_[None]",
+        "Communication Content": "Dear Takatsu san, Dung san\n\nThank you very much for additional explanation.\n\nI investigated M2M log and found there is such a strange processing with \"0821-VQ47665\".\n\nSo I will check with designer team if there is some issue around this processing.\n\nOn the other hands, I have a once question.\n\nIs the conveyor in previous process on the NXTR produced by FUJI or other manufacture?\n\nIf it is other manufacture, could you please check how that conveyor checking busy signal from FUJI side and which timing.\n\nThank you very much in advance.\n\nFUJI Toyama",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001HC0JoYAL"
+    },
+    {
+        "DATE": "2026-12-08T09:07:19+00:00",
+        "CC NUMBER": "CC-0069438",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Normal[BYD Electronics Vietnam Company Limited]_Add a function to turn on/off the display of jobs on the Workorder list._リスト上のジョブの表示をオン/オフする機能を追加要求[NXTR-S]",
+        "Communication Content": "Dear Binh san\n\nLet me confirm that does customer agree to wait NXTR V2.40?\n\nIf yes, I would like to close this case.\n\nPlease kindly let me know.\n\nFUJI Toyama",
+        "FMV PIC": "Nguyen Binh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00000gRW24YAG"
+    },
+    {
+        "DATE": "2026-12-08T08:31:50+00:00",
+        "CC NUMBER": "CC-0083179",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_Board can not move to module 1_[None]",
+        "Communication Content": "外山さん\n\nCC-0086805がCloseされてしまっていますが、\n\nそっちの動画の方が説明しやすいので、CC-0086805の動画見て欲しいです。\n\n動画の36秒ぐらいで基板が入って、43秒ぐらいに生産完了でM1からM2に基板移動。\n\nその為、Busy信号は黒から白に変わり、コンベアから基板が取り込める状態。\n\nしかし52秒ぐらいに再度Busyが白から黒に変わって、すぐに白に分かる。\n\nNXTRに基板ないのに、Busy信号が黒に変わったことで、基板要求が来ていないとしてコンベアはNXTRに送らない？\n\nすぐに白になって基板要求しているがNXTRに送らない？\n\nここがおかしな動作になります。\n\nFMV 高津",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001HC0JoYAL"
+    },
+    {
+        "DATE": "2026-12-08T08:30:59+00:00",
+        "CC NUMBER": "CC-0081535",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Normal[Luxshare Precision (Yi'an) Co.,Ltd]_Question regarding OPCU/OCPU:_OPCU/OCPUに関する質問[NXTR-S]",
+        "Communication Content": "Dear FMV-DUC-san,\n\nWe heard that there is plan to release the V2.4Ea around end of next week or early week of December 21st.\n\nWe are planning to include the correction for this case together.\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Ha Son",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001CiDv3YAF"
+    },
+    {
+        "DATE": "2026-12-08T08:22:26+00:00",
+        "CC NUMBER": "CC-0079012",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_8D062C01 Nozzle Station Mark Read Error_8D062C01 ノズルステーションのマーク読み取りエラー[NXTIII]",
+        "Communication Content": "Dear Call  Center\n\n本件長い期間Close出来ておりませんが、\n\n本当に1.5Incカメラが通常のカメラより暗く映る事はないでしょうか？\n\n2025年8月納入の新しい機械で以前より、発生していたが、再スタートで読める為、気づかず。\n\nすべてのモジュールで発生するので、ステーションの個体差というよりも、1.5incカメラが影響しているのではと思われます。\n\nOK.mngをみても暗く映っていると感じます。\n\nエラー時の時のモニタ画面と比べてもあまり大差ない。\n\nまだ調べられてないですけど、通常カメラはぎ取ってと付けた場合特に設定なく確認できますかね？\n\nFMV機から通常カメラはぎ取って比べるぐらいしか出来る事ないかなと思いましたので。\n\n確認お願いいたします。\n\nFMV 高津",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK000015codAYAQ"
+    },
+    {
         "DATE": "2026-12-08T07:31:59+00:00",
         "CC NUMBER": "CC-0084783",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
