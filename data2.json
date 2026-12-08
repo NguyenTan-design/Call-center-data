@@ -6,7 +6,7 @@
         "TOPIC": "Urgent[MERRY & LUXSHARE (VIET NAM) CO.,LTD]_Change History Notification function in Nexim_[Nexim]",
         "Inquiry type": "10.Question",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001TUc8IYAT",
-        "CASE STATUS": ""
+        "CASE STATUS": "On Going"
     },
     {
         "DATE": "2026-12-01T07:07:20+00:00",
@@ -69,7 +69,7 @@
         "TOPIC": "Urgent[Luxvisions Innovation Technology (Yian) Co., Ltd.]_The locking mechanism of the nozzle station adapter on the Smart Nozzle Cleaner has shifted out of its original position and cannot be restored to its original position._[Smart N...",
         "Inquiry type": "11.Request",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SAWe0YAH",
-        "CASE STATUS": ""
+        "CASE STATUS": "On Going"
     },
     {
         "DATE": "2026-11-27T10:23:19+00:00",
@@ -78,7 +78,7 @@
         "TOPIC": "Urgent[Luxvisions Innovation Technology (Yian) Co., Ltd.]_SECS/GEM LoadComponent Issue_[NXTR-S]",
         "Inquiry type": "02.Application/Servo/Image processing/On-machine editing error",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001S4MJ6YAN",
-        "CASE STATUS": ""
+        "CASE STATUS": "On Going"
     },
     {
         "DATE": "2026-11-27T09:31:29+00:00",
@@ -132,7 +132,7 @@
         "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Conveyance problem_[NXTR-S]",
         "Inquiry type": "02.Application/Servo/Image processing/On-machine editing error",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001R6hQRYAZ",
-        "CASE STATUS": ""
+        "CASE STATUS": "On Going"
     },
     {
         "DATE": "2026-11-21T11:06:47+00:00",
@@ -195,7 +195,7 @@
         "TOPIC": "Urgent[LUXSHARE - ICT (NGHE AN) LIMITED]_Machine Still Requests Tray Material After Changing the Supply Method from Tray to Feeder_[NXTR-S]",
         "Inquiry type": "02.Application/Servo/Image processing/On-machine editing error",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QboRNYAZ",
-        "CASE STATUS": ""
+        "CASE STATUS": "On Going"
     },
     {
         "DATE": "2026-11-18T07:10:37+00:00",
@@ -294,7 +294,7 @@
         "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Urgent Support Request — RH01 Head Drops Oversized Components After Vision Error_[NXTR-S]",
         "Inquiry type": "10.Question",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QFq22YAD",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-11-16T15:48:00+00:00",
@@ -366,7 +366,7 @@
         "TOPIC": "Normal[MERRY & LUXSHARE (VIET NAM) CO.,LTD]_Inquiry About Error 8000B035 During Job Transmission_[NXTR-S]",
         "Inquiry type": "10.Question",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Pv4uUYAR",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-11-12T10:32:14+00:00",
@@ -411,7 +411,7 @@
         "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_Nexim V3.2.100 – Vision Test Part Outline Issue_[NXTR]",
         "Inquiry type": "01.Host error Nexim/Flexa/Trax/Accessory",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001PUVXMYA5",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-11-11T03:29:24+00:00",
@@ -438,7 +438,7 @@
         "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Skip Mark Recognition Failure on NXTRC_[NXTR-S]",
         "Inquiry type": "10.Question",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001PBwt2YAD",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-11-09T21:54:16+00:00",
@@ -483,7 +483,7 @@
         "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Request for Analysis and Resolution — NXTR 2RV Mark Read Error_[NXTR-S]",
         "Inquiry type": "01.Host error Nexim/Flexa/Trax/Accessory",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001OlM3hYAF",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-11-06T15:43:27+00:00",
@@ -600,7 +600,7 @@
         "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_Module M1 Right module cannot read the Skip Mark_[NXTR-S]",
         "Inquiry type": "02.Application/Servo/Image processing/On-machine editing error",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001NhQSwYAN",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-10-30T14:44:41+00:00",
@@ -618,7 +618,7 @@
         "TOPIC": "Urgent[Luxvisions Innovation Technology (Yian) Co., Ltd.]_Placement Pressure Calibration Unit Compatibility with Tray RM_[NXTR-S]",
         "Inquiry type": "11.Request",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001NgkALYAZ",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-10-30T00:11:56+00:00",
@@ -708,7 +708,7 @@
         "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Cycle Time in the Job Does Not Match the Actual Cycle Time_[NXTR-S]",
         "Inquiry type": "02.Application/Servo/Image processing/On-machine editing error",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001MbMh7YAF",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-10-23T11:30:52+00:00",
@@ -924,7 +924,7 @@
         "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_\"Is Push Sequence\" function error_[NXTR-S]",
         "Inquiry type": "10.Question",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001JXMo0YAH",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-10-08T09:42:38+00:00",
@@ -987,7 +987,7 @@
         "TOPIC": "Urgent[Luxvisions Innovation Technology (Yian) Co., Ltd.]_SECSGEM S2F41 CYCLESTOP Command Issue_[NXTR-S]",
         "Inquiry type": "02.Application/Servo/Image processing/On-machine editing error",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Ise7JYAR",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-10-05T09:42:33+00:00",
@@ -1095,7 +1095,7 @@
         "TOPIC": "Normal[Luxshare Precision (Yi'an) Co.,Ltd]_The cover of the W08T feeder was damaged_[NXTR-S]",
         "Inquiry type": "10.Question",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001HrO6oYAF",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-09-28T15:20:20+00:00",
@@ -1149,7 +1149,7 @@
         "TOPIC": "Urgent[Luxvisions Innovation Technology (Yian) Co., Ltd.]_Line 2 – Panel does not exit immediately after production is completed_[NXTR-S]",
         "Inquiry type": "11.Request",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001HUsvIYAT",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-09-26T03:13:53+00:00",
@@ -1212,7 +1212,7 @@
         "TOPIC": "Normal[Luxshare Precision (Yi'an) Co.,Ltd]_The cover fixing screws were found to be loose or had fallen out on many feeders, especially the 8T, 12, 16, and 24 types._[NXTR-S]",
         "Inquiry type": "11.Request",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001HAjCyYAL",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-09-23T02:08:12+00:00",
@@ -1419,7 +1419,7 @@
         "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_Lagging/freezing issue when editing the job on the machine._[NXTR-S]",
         "Inquiry type": "02.Application/Servo/Image processing/On-machine editing error",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001G6O7cYAF",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-09-15T10:23:09+00:00",
@@ -1608,7 +1608,7 @@
         "TOPIC": "Urgent[LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]_Question about part bottom 2D code check function_[NXTR]",
         "Inquiry type": "10.Question",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001CcBHhYAN",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-08-23T05:54:48+00:00",
@@ -1644,7 +1644,7 @@
         "TOPIC": "Normal[Luxshare Precision (Yi'an) Co.,Ltd]_Feeder collision prevention function to prevent the feeder from colliding with the placing head when the feeder tip is raised due to an operator error_[NXTR-S]",
         "Inquiry type": "10.Question",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001C9Z0kYAF",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-08-21T04:52:00+00:00",
@@ -1752,7 +1752,7 @@
         "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_NXTR Nozzle Detection Error Caused by Background Reflection_[NXTR-S]",
         "Inquiry type": "02.Application/Servo/Image processing/On-machine editing error",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001B4Q8OYAV",
-        "CASE STATUS": "On Going"
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-08-14T07:41:38+00:00",
@@ -4452,7 +4452,7 @@
         "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_After the emergency stop button was released, the machine still did not respond_[NXTR]",
         "Inquiry type": "03.Damage to mechanical parts / electrical components and malfunction",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00000i1xPjYAI",
-        "CASE STATUS": ""
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-01-21T09:06:36+00:00",
@@ -4524,7 +4524,7 @@
         "TOPIC": "Urgent[GOERTEK MICROELECTRONICS VINA CO., LTD.]_M2M cannot transmit board skip information to the LCU._[NXTR-S]",
         "Inquiry type": "02.Application/Servo/Image processing/On-machine editing error",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00000hcC94YAE",
-        "CASE STATUS": ""
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-01-17T09:06:36+00:00",
@@ -4659,7 +4659,7 @@
         "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_Patch to solve error 6709ffff happened when open Nexim job_[NXTR]",
         "Inquiry type": "11.Request",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00000gDvhqYAC",
-        "CASE STATUS": ""
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2026-01-06T07:57:51+00:00",
@@ -4740,7 +4740,7 @@
         "TOPIC": "Normal[GOERTEK MICROELECTRONICS VINA CO., LTD.]_Question about NXTR floor conditions for machine installation_[NXTR]",
         "Inquiry type": "10.Question",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00000evAeoYAE",
-        "CASE STATUS": ""
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2025-12-20T04:42:49+00:00",
@@ -5010,7 +5010,7 @@
         "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_HOSTIF issue -Machine didn't stop after receive STOPEQUIP command from upper host_[NXTR]",
         "Inquiry type": "01.Host error Nexim/Flexa/Trax/Accessory",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00000agIa7YAE",
-        "CASE STATUS": ""
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2025-11-18T03:11:36+00:00",
@@ -5154,7 +5154,7 @@
         "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_Panel can not transfer between 2 modules_[NXTR-S]",
         "Inquiry type": "08.Board transfer error",
         "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00000ZaL53YAF",
-        "CASE STATUS": ""
+        "CASE STATUS": "Closed"
     },
     {
         "DATE": "2025-11-07T14:59:40+00:00",
