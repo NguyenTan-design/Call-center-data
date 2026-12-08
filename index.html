@@ -2076,14 +2076,19 @@
   // ============================================================
   // EXPORT FEATURE (MASTER only)
   // - Basic Mode: xuất filteredData (data.json) như cũ.
-  // - Graph Mode: xuất graphData (data2.json) — dữ liệu đang hiển thị
-  //   trong biểu đồ — thay vì data.json đã load lúc mở web.
+  // - Detail view (mở từ Graph Mode chart click):
+  //     xuất detailRecordsAll — dữ liệu của bảng Detail đang xem.
+  // - Graph Mode charts (chưa click chart):
+  //     nút EXPORT bị disable — phải click chart để view data trước.
   // ============================================================
   const exportBtn = document.getElementById("export-btn");
 
-  // Xác định đang ở Graph Mode hay không (dựa vào trạng thái hiển thị view).
   function isGraphMode() {
     return graphView && graphView.style.display === "block";
+  }
+
+  function isDetailViewActive() {
+    return detailView && detailView.style.display === "block";
   }
 
   function hasActiveFilters() {
@@ -2105,21 +2110,31 @@
     }
     exportBtn.style.display = "";
 
-    if (isGraphMode()) {
-      // Graph Mode: enable khi graphData đã load và có dữ liệu.
-      const hasGraphData = Array.isArray(graphData) && graphData.length > 0;
-      exportBtn.disabled = !hasGraphData;
-      exportBtn.title = hasGraphData
-        ? "Export graph data (data2.json, all records)"
-        : "Graph data has not been loaded yet";
-    } else {
-      // Basic Mode: giữ nguyên hành vi cũ.
-      const active = hasActiveFilters();
-      exportBtn.disabled = !active;
-      exportBtn.title = active
-        ? "Export current filtered data (all pages)"
-        : "Apply at least one filter to enable export";
+    // Ưu tiên 1: Detail view (mở từ chart của Graph Mode) → enable export
+    // với dữ liệu của bảng Detail đang xem.
+    if (isDetailViewActive()) {
+      const hasRecords = Array.isArray(detailRecordsAll) && detailRecordsAll.length > 0;
+      exportBtn.disabled = !hasRecords;
+      exportBtn.title = hasRecords
+        ? `Export ${detailRecordsAll.length} record(s) currently viewed in Detail`
+        : "No records to export in the current Detail view";
+      return;
     }
+
+    // Ưu tiên 2: Graph Mode (chỉ đang xem biểu đồ, chưa click chart)
+    // → disable, yêu cầu người dùng click chart trước.
+    if (isGraphMode()) {
+      exportBtn.disabled = true;
+      exportBtn.title = "Click a chart slice/bar to view records, then Export";
+      return;
+    }
+
+    // Ưu tiên 3: Basic Mode → giữ nguyên hành vi cũ.
+    const active = hasActiveFilters();
+    exportBtn.disabled = !active;
+    exportBtn.title = active
+      ? "Export current filtered data (all pages)"
+      : "Apply at least one filter to enable export";
   }
 
   function _escapeForExcel(s) {
@@ -2215,8 +2230,8 @@
     setTimeout(() => URL.revokeObjectURL(url), 60000);
   }
 
-  // Tạo danh sách cột động từ chính các key của graphData (data2.json).
-  function buildGraphExportColumns(records) {
+  // Tạo danh sách cột động từ chính các key của records (dùng cho Detail export).
+  function buildDetailExportColumns(records) {
     const keySet = new Set();
     records.forEach(r => {
       Object.keys(r).forEach(k => {
@@ -2224,9 +2239,12 @@
       });
     });
     const keys = [...keySet];
-    // Ưu tiên các cột quen thuộc lên trước (nếu tồn tại).
-    const priority = ["DATE", "CC NUMBER", "Customer", "TOPIC",
-                      "Communication Content", "FMV PIC", "CASE STATUS", "Inquiry type", "GO TO WEB"];
+    const priority = [
+      "DATE", "CC NUMBER", "Customer", "TOPIC",
+      "Communication Content", "FMV PIC", "CASE STATUS",
+      "Inquiry type", "Current Status", "Priority", "Open day",
+      "GO TO WEB"
+    ];
     keys.sort((a, b) => {
       const ia = priority.findIndex(p => p.toLowerCase() === a.toLowerCase());
       const ib = priority.findIndex(p => p.toLowerCase() === b.toLowerCase());
@@ -2244,22 +2262,28 @@
       return;
     }
 
-    // -------- Graph Mode: xuất graphData (data2.json) --------
-    if (isGraphMode()) {
-      if (!Array.isArray(graphData) || graphData.length === 0) {
-        alert("Graph data has not been loaded yet. Please open Graph Mode first.");
+    // ---- Detail view: xuất detailRecordsAll (bảng Detail đang xem) ----
+    if (isDetailViewActive()) {
+      if (!Array.isArray(detailRecordsAll) || detailRecordsAll.length === 0) {
+        alert("No records to export in the current Detail view.");
         return;
       }
-      const columns = buildGraphExportColumns(graphData);
+      const columns = buildDetailExportColumns(detailRecordsAll);
       if (columns.length === 0) {
-        alert("Graph data has no exportable columns.");
+        alert("Current Detail records have no exportable columns.");
         return;
       }
-      _downloadExcel(graphData, columns, "Graph_Export");
+      _downloadExcel(detailRecordsAll, columns, "Detail_Export");
       return;
     }
 
-    // -------- Basic Mode: giữ nguyên hành vi cũ --------
+    // ---- Graph Mode charts: phải click chart để view data trước ----
+    if (isGraphMode()) {
+      alert("Please click a chart slice/bar to view records first, then Export.");
+      return;
+    }
+
+    // ---- Basic Mode: giữ nguyên hành vi cũ ----
     if (!hasActiveFilters()) {
       alert("Please apply at least one filter before exporting.");
       return;
@@ -2268,7 +2292,6 @@
       alert("No data to export with the current filters.");
       return;
     }
-
     const columns = COLUMNS.map(c => ({ field: c.field, label: c.label }));
     _downloadExcel(filteredData, columns, "CC_Export");
   }
@@ -3739,6 +3762,7 @@
       detailView.style.display = "block";
       pageTitle.textContent = TITLE_DETAIL;
       updateHeaderOffset();
+      updateExportButtonState();
 
       requestAnimationFrame(() => {
         window.scrollTo(0, prev.scrollY || 0);
@@ -3752,7 +3776,6 @@
     basicModeBtn.style.display = "";
     pageTitle.textContent = TITLE_GRAPH;
     updateHeaderOffset();
-    // Cập nhật trạng thái EXPORT theo mode hiện tại.
     updateExportButtonState();
     window.scrollTo(0, savedGraphScrollY);
   });
@@ -3771,7 +3794,6 @@
     pageTitle.textContent = TITLE_BASIC;
     resetSliceInteraction();
     updateHeaderOffset();
-    // Cập nhật trạng thái EXPORT theo mode hiện tại.
     updateExportButtonState();
   }
 
@@ -3783,13 +3805,11 @@
     basicModeBtn.style.display = "";
     pageTitle.textContent = TITLE_GRAPH;
     updateHeaderOffset();
-    // Cập nhật trạng thái EXPORT theo mode hiện tại (Graph Mode).
     updateExportButtonState();
 
     try {
       await ensureGraphData();
       renderAllCharts();
-      // Sau khi graphData đã load xong, cập nhật lại trạng thái nút EXPORT.
       updateExportButtonState();
     } catch (err) {
       console.error(err);
@@ -4413,6 +4433,7 @@
     detailView.style.display = "block";
     pageTitle.textContent = TITLE_DETAIL;
     updateHeaderOffset();
+    updateExportButtonState();
 
     window.scrollTo(0, 0);
   }
