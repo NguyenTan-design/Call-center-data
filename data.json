@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-08T01:31:57+00:00",
+        "CC NUMBER": "CC-0079816",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_When \"Sidelight2\" is selected for the [Lighting Pattern for Panel ID] to read the panel ID, no image is displayed on the monitor_[NXTR-S]",
+        "Communication Content": "Dear Chi san,\n\nI checked the customer’s equipment and confirmed that Module S/N: NXTR-1R(S)0001187 is using a mark camera control board that supports Sidelight 2.\n\nDue to the plant’s production schedule, we are currently unable to swap the board for testing. I will update you once the customer approves the board swap.\n\nThank you!\n\nFMV-DUC",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK000017d9uxYAA"
+    },
+    {
         "DATE": "2026-12-08T00:29:51+00:00",
         "CC NUMBER": "CC-0083672",
         "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
