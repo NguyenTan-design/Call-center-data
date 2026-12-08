@@ -29,7 +29,7 @@
     margin: 0;
     padding: 0;
     max-width: 100vw;
-    overflow-x: hidden; /* Chống tràn màn hình ngang */
+    overflow-x: hidden;
   }
 
   body {
@@ -42,9 +42,6 @@
     min-height: 100vh;
   }
 
-  /* ============================================================
-     Sticky header
-     ============================================================ */
   .sticky-header {
     position: sticky;
     top: 0;
@@ -73,9 +70,6 @@
 
   .sticky-header .mode-btn { flex: 0 0 auto; }
 
-  /* ============================================================
-     Toolbar
-     ============================================================ */
   .toolbar {
     display: flex;
     flex-wrap: wrap;
@@ -151,9 +145,6 @@
     text-align: center;
   }
 
-  /* ============================================================
-     Table wrapper & table
-     ============================================================ */
   .table-wrapper {
     background: #1e293b;
     border-radius: 12px;
@@ -190,9 +181,6 @@
   tbody tr:nth-child(even) { background: var(--row-alt); }
   tbody tr:hover { background: var(--row-hover); transition: background .12s ease; }
 
-  /* ============================================================
-     Bảng Basic (load từ data.json)
-     ============================================================ */
   #basic-view table { width: 100%; }
 
   #basic-view th:nth-child(1), #basic-view td:nth-child(1) { width: 10%; }
@@ -203,9 +191,6 @@
   #basic-view th:nth-child(6), #basic-view td:nth-child(6) { width: 10%; }
   #basic-view th:nth-child(7), #basic-view td:nth-child(7) { width: 10%; text-align: center; }
 
-  /* ============================================================
-     Header column hide/show toggle button (Detail)
-     ============================================================ */
   #detail-view thead th {
     overflow: hidden;
     padding-right: 22px;
@@ -279,7 +264,6 @@
     text-overflow: ellipsis;
   }
 
-  /* Nút lọc CC NUMBER đặt trong cột ACTION, ngay dưới nút Open. */
   .action-cell-content {
     display: flex;
     flex-direction: column;
@@ -399,9 +383,6 @@
     padding: 24px;
   }
 
-  /* ============================================================
-     Pagination
-     ============================================================ */
   #pagination {
     display: flex;
     justify-content: flex-end;
@@ -427,9 +408,6 @@
   #pagination button:disabled { cursor: not-allowed; opacity: .45; }
   #pagination strong { color: var(--text-soft); font-size: 13px; }
 
-  /* ============================================================
-     Modal
-     ============================================================ */
   .modal-overlay {
     display: none;
     position: fixed;
@@ -489,16 +467,13 @@
     padding: 16px 18px;
     overflow-y: auto;
     white-space: pre-wrap;
-    overflow-wrap: anywhere; /* Fix: Ngắt dòng kể cả khi không có khoảng trắng */
+    overflow-wrap: anywhere;
     word-break: break-word;
     font-size: 14px;
     line-height: 1.55;
     color: var(--text);
   }
 
-  /* ============================================================
-     Mode / Back buttons
-     ============================================================ */
   .mode-btn {
     flex: 0 0 auto;
     padding: 10px 16px;
@@ -531,9 +506,6 @@
   }
   .back-btn:hover { background: #334155; border-color: #94a3b8; }
 
-  /* ============================================================
-     Graph view
-     ============================================================ */
   #graph-view { display: none; }
 
   #graph-status {
@@ -814,9 +786,6 @@
     display: inline-block;
   }
 
-  /* ============================================================
-     Detail view
-     ============================================================ */
   #detail-view { display: none; }
 
   #detail-view .detail-toolbar {
@@ -896,7 +865,6 @@
     font-weight: 600;
   }
 
-  /* TOPIC */
   #detail-view th[data-col-type="topic"],
   #detail-view td[data-col-type="topic"] {
     white-space: normal !important;
@@ -907,14 +875,12 @@
     vertical-align: top;
   }
 
-  /* GO TO WEB */
   #detail-view th[data-col-type="link"],
   #detail-view td[data-col-type="link"] {
     text-align: center;
     padding: 4px;
   }
 
-  /* Current Status */
   #detail-view th[data-col-type="status"],
   #detail-view td[data-col-type="status"] {
     white-space: normal !important;
@@ -924,7 +890,6 @@
     text-align: left;
   }
 
-  /* Priority */
   #detail-view th[data-col-type="priority"],
   #detail-view td[data-col-type="priority"] {
     white-space: normal !important;
@@ -934,7 +899,6 @@
     text-align: left;
   }
 
-  /* Open day */
   #detail-view th[data-col-type="openday"],
   #detail-view td[data-col-type="openday"] {
     text-align: center;
@@ -942,7 +906,6 @@
     white-space: normal !important;
   }
 
-  /* CC NUMBER: sticky left + chữ đỏ */
   #detail-view th[data-col-type="ccnumber"],
   #detail-view td[data-col-type="ccnumber"] {
     position: sticky;
@@ -996,17 +959,11 @@
     transform: translateY(-1px);
   }
 
-  /* ============================================================
-     Cột ẩn
-     ============================================================ */
   #detail-view th.col-hidden,
   #detail-view td.col-hidden {
     display: none !important;
   }
 
-  /* ============================================================
-     Detail charts
-     ============================================================ */
   #detail-charts {
     display: none;
     margin-bottom: 15px;
@@ -1076,9 +1033,6 @@
   }
   #toggle-detail-charts.visible { display: inline-block; }
 
-  /* ============================================================
-     Status cell
-     ============================================================ */
   .status-cell {
     position: relative;
     display: block;
@@ -1177,9 +1131,6 @@
   .priority-badge[data-priority^="C:"] { background: #16a34a; }
   .priority-badge[data-priority^="D:"] { background: #64748b; }
 
-  /* ============================================================
-     Status menu
-     ============================================================ */
   .status-menu {
     position: fixed;
     z-index: 1500;
@@ -1231,9 +1182,6 @@
     color: #93c5fd;
   }
 
-  /* ============================================================
-     AUTH / LOGIN
-     ============================================================ */
   body:not(.authenticated) .sticky-header,
   body:not(.authenticated) #basic-view,
   body:not(.authenticated) #graph-view,
@@ -1348,9 +1296,6 @@
     box-shadow: 0 2px 8px rgba(220, 38, 38, .18);
   }
 
-  /* ============================================================
-     Scrollbar tinh tế
-     ============================================================ */
   .table-wrapper::-webkit-scrollbar,
   .bar-chart-list::-webkit-scrollbar,
   .na-rank-list::-webkit-scrollbar,
@@ -1382,9 +1327,6 @@
     background: transparent;
   }
 
-  /* ============================================================
-     REPORT (MASTER only)
-     ============================================================ */
   .report-btn {
     flex: 0 0 auto;
     padding: 10px 16px;
@@ -1596,14 +1538,11 @@
   }
   .report-pagination button:disabled { opacity: .45; cursor: not-allowed; }
 
-  /* ============================================================
-     Responsive
-     ============================================================ */
   @media (max-width: 768px) {
     body { padding: 8px; }
 
     .sticky-header {
-      flex-wrap: wrap; /* Cho phép xuống dòng khi không đủ chỗ */
+      flex-wrap: wrap;
       justify-content: center;
       padding: 10px 12px;
       margin-bottom: 10px;
@@ -1618,7 +1557,7 @@
     }
     .sticky-header .mode-btn,
     .sticky-header .logout-btn {
-      flex: 1 1 40%; /* Chia đều nút trên mobile */
+      flex: 1 1 40%;
       font-size: 13px;
       padding: 8px 10px;
       text-align: center;
@@ -1643,7 +1582,6 @@
     th, td { font-size: 9px; padding: 3px; }
     th { font-size: 10px; }
 
-    /* Fix lỗi Popup tràn màn hình trên điện thoại */
     .modal-overlay { padding: 10px; }
     .modal-box { 
       max-height: 90vh; 
@@ -1694,7 +1632,6 @@
     #basic-view .action-cell-content { gap: 3px; }
     #basic-view .action-cell-content .action-btn { min-width: 0; }
     #basic-view .action-cc-filter { width: 16px; height: 16px; flex-basis: 16px; font-size: 11px; }
-    /* Trên mobile, xếp nút ▣ ngay bên dưới nút ⌕. */
     #basic-view .action-quick-tools {
       flex-direction: column;
       align-items: center;
@@ -1752,7 +1689,6 @@
       max-height: 100vh;
       border-radius: 0;
     }
-    /* Keep REPORT search fields inside the phone viewport. */
     .report-modal-body {
       width: 100%;
       min-width: 0;
@@ -1949,7 +1885,6 @@
 (() => {
   "use strict";
 
-  // Inline PDF preview modal (created once; only opened for MASTER users).
   const pdfPreviewModal = document.createElement("div");
   pdfPreviewModal.id = "cc-pdf-preview-modal";
   pdfPreviewModal.className = "modal-overlay";
@@ -2118,7 +2053,7 @@
 
   const filters = {
     cc: "",
-    ccGroup: "", // lọc tất cả record có cùng CC NUMBER đã chuẩn hóa (MASTER quick filter)
+    ccGroup: "",
     topic: "",
     content: "",
     newOnly: false,
@@ -2138,11 +2073,18 @@
   const clearBtn = document.getElementById("clear-filters");
 
 
-      // ============================================================
+  // ============================================================
   // EXPORT FEATURE (MASTER only)
-  // Xuất toàn bộ dữ liệu đã lọc (tất cả các trang) ra Excel.
+  // - Basic Mode: xuất filteredData (data.json) như cũ.
+  // - Graph Mode: xuất graphData (data2.json) — dữ liệu đang hiển thị
+  //   trong biểu đồ — thay vì data.json đã load lúc mở web.
   // ============================================================
   const exportBtn = document.getElementById("export-btn");
+
+  // Xác định đang ở Graph Mode hay không (dựa vào trạng thái hiển thị view).
+  function isGraphMode() {
+    return graphView && graphView.style.display === "block";
+  }
 
   function hasActiveFilters() {
     const ccVal      = ccInput      && ccInput.value      ? ccInput.value.trim()      : "";
@@ -2162,11 +2104,22 @@
       return;
     }
     exportBtn.style.display = "";
-    const active = hasActiveFilters();
-    exportBtn.disabled = !active;
-    exportBtn.title = active
-      ? "Export current filtered data (all pages)"
-      : "Apply at least one filter to enable export";
+
+    if (isGraphMode()) {
+      // Graph Mode: enable khi graphData đã load và có dữ liệu.
+      const hasGraphData = Array.isArray(graphData) && graphData.length > 0;
+      exportBtn.disabled = !hasGraphData;
+      exportBtn.title = hasGraphData
+        ? "Export graph data (data2.json, all records)"
+        : "Graph data has not been loaded yet";
+    } else {
+      // Basic Mode: giữ nguyên hành vi cũ.
+      const active = hasActiveFilters();
+      exportBtn.disabled = !active;
+      exportBtn.title = active
+        ? "Export current filtered data (all pages)"
+        : "Apply at least one filter to enable export";
+    }
   }
 
   function _escapeForExcel(s) {
@@ -2207,33 +2160,20 @@
     return "";
   }
 
-  function exportFilteredData() {
-    if (!isMasterUser()) {
-      alert("Only MASTER account can use this feature.");
-      return;
-    }
-    if (!hasActiveFilters()) {
-      alert("Please apply at least one filter before exporting.");
-      return;
-    }
-    if (!Array.isArray(filteredData) || filteredData.length === 0) {
-      alert("No data to export with the current filters.");
-      return;
-    }
-
-    const headers = COLUMNS.map(c => c.label);
+  // Xuất một mảng record ra file Excel với danh sách cột cho trước.
+  function _downloadExcel(records, columnDefs, filenamePrefix) {
     let html = '<table border="1" cellspacing="0" cellpadding="4"><thead><tr>';
-    headers.forEach(h => {
-      html += `<th style="background:#2563eb;color:#fff;font-weight:bold;text-align:left;">${_escapeForExcel(h)}</th>`;
+    columnDefs.forEach(col => {
+      html += `<th style="background:#2563eb;color:#fff;font-weight:bold;text-align:left;">${_escapeForExcel(col.label)}</th>`;
     });
     html += '</tr></thead><tbody>';
 
-    // filteredData chứa TOÀN BỘ record đã lọc (không chỉ trang hiện tại),
-    // nên vòng lặp dưới đây xuất đủ tất cả các trang.
-    filteredData.forEach(record => {
+    records.forEach(record => {
       html += '<tr>';
-      COLUMNS.forEach(col => {
-        const raw = _getExportFieldValue(record, col.field);
+      columnDefs.forEach(col => {
+        const raw = typeof col.get === "function"
+          ? col.get(record)
+          : _getExportFieldValue(record, col.field);
         const val = _escapeForExcel(raw);
         html += `<td style="mso-number-format:'\\@';vertical-align:top;white-space:pre-wrap;">${val}</td>`;
       });
@@ -2267,7 +2207,7 @@
       String(now.getHours()).padStart(2, "0") +
       String(now.getMinutes()).padStart(2, "0") +
       String(now.getSeconds()).padStart(2, "0");
-    a.download = `CC_Export_${dateStr}_${timeStr}.xls`;
+    a.download = `${filenamePrefix}_${dateStr}_${timeStr}.xls`;
     a.style.display = "none";
     document.body.appendChild(a);
     a.click();
@@ -2275,10 +2215,67 @@
     setTimeout(() => URL.revokeObjectURL(url), 60000);
   }
 
+  // Tạo danh sách cột động từ chính các key của graphData (data2.json).
+  function buildGraphExportColumns(records) {
+    const keySet = new Set();
+    records.forEach(r => {
+      Object.keys(r).forEach(k => {
+        if (!k.startsWith("__")) keySet.add(k);
+      });
+    });
+    const keys = [...keySet];
+    // Ưu tiên các cột quen thuộc lên trước (nếu tồn tại).
+    const priority = ["DATE", "CC NUMBER", "Customer", "TOPIC",
+                      "Communication Content", "FMV PIC", "CASE STATUS", "Inquiry type", "GO TO WEB"];
+    keys.sort((a, b) => {
+      const ia = priority.findIndex(p => p.toLowerCase() === a.toLowerCase());
+      const ib = priority.findIndex(p => p.toLowerCase() === b.toLowerCase());
+      if (ia === -1 && ib === -1) return a.localeCompare(b);
+      if (ia === -1) return 1;
+      if (ib === -1) return -1;
+      return ia - ib;
+    });
+    return keys.map(k => ({ field: k, label: k }));
+  }
+
+  function exportFilteredData() {
+    if (!isMasterUser()) {
+      alert("Only MASTER account can use this feature.");
+      return;
+    }
+
+    // -------- Graph Mode: xuất graphData (data2.json) --------
+    if (isGraphMode()) {
+      if (!Array.isArray(graphData) || graphData.length === 0) {
+        alert("Graph data has not been loaded yet. Please open Graph Mode first.");
+        return;
+      }
+      const columns = buildGraphExportColumns(graphData);
+      if (columns.length === 0) {
+        alert("Graph data has no exportable columns.");
+        return;
+      }
+      _downloadExcel(graphData, columns, "Graph_Export");
+      return;
+    }
+
+    // -------- Basic Mode: giữ nguyên hành vi cũ --------
+    if (!hasActiveFilters()) {
+      alert("Please apply at least one filter before exporting.");
+      return;
+    }
+    if (!Array.isArray(filteredData) || filteredData.length === 0) {
+      alert("No data to export with the current filters.");
+      return;
+    }
+
+    const columns = COLUMNS.map(c => ({ field: c.field, label: c.label }));
+    _downloadExcel(filteredData, columns, "CC_Export");
+  }
+
   if (exportBtn) {
     exportBtn.addEventListener("click", exportFilteredData);
 
-    // Cập nhật trạng thái nút khi các filter thay đổi.
     [ccInput, topicInput, contentInput].forEach(el => {
       if (el) el.addEventListener("input", updateExportButtonState);
     });
@@ -2286,8 +2283,6 @@
       if (el) el.addEventListener("click", () => setTimeout(updateExportButtonState, 0));
     });
 
-    // Fallback: bắt các thay đổi filter không phát sinh event
-    // (ví dụ nút lọc nhanh theo CC NUMBER trong cột ACTION).
     setInterval(updateExportButtonState, 400);
   }
 
@@ -2342,7 +2337,7 @@
   // ============================================================
   // AUTH
   // ============================================================
-    const AUTH_TOKEN_KEY = "cc_auth_token";
+  const AUTH_TOKEN_KEY = "cc_auth_token";
   const AUTH_USER_KEY  = "cc_auth_user";
   const AUTH_ROLE_KEY  = "cc_auth_role";
 
@@ -2421,11 +2416,12 @@
   }
 
   function updateReportButtonVisibility() {
-  const btn = document.getElementById("report-btn");
-  if (!btn) return;
-  btn.style.display = isMasterUser() ? "" : "none";
-  updateExportButtonState();
-}
+    const btn = document.getElementById("report-btn");
+    if (!btn) return;
+    btn.style.display = isMasterUser() ? "" : "none";
+    updateExportButtonState();
+  }
+
   async function authFetch(url, options = {}) {
     const opts = { ...options, headers: { ...(options.headers || {}) } };
     if (authToken) opts.headers["Authorization"] = `Bearer ${authToken}`;
@@ -2458,7 +2454,7 @@
     }, 50);
   }
 
-    function hideLoginScreen() {
+  function hideLoginScreen() {
     loginScreen.classList.add("hidden");
     document.body.classList.add("authenticated");
     updateReportButtonVisibility();
@@ -2486,7 +2482,7 @@
     return data;
   }
 
-    async function verifyExistingToken() {
+  async function verifyExistingToken() {
     if (!authToken) return false;
     try {
       const res = await fetch(`${STATUS_API_BASE}/me`, {
@@ -2549,7 +2545,7 @@
     if (!confirm("Bạn có chắc muốn đăng xuất?")) return;
     authToken = "";
     clearStoredToken();
-clearStoredUserInfo();
+    clearStoredUserInfo();
     location.reload();
   });
 
@@ -2570,16 +2566,15 @@ clearStoredUserInfo();
 
   const REPORT_PAGE_SIZE = 100;
 
-  let reportData     = null;   // danh sách record chọn từ data2.json
-  let reportCommunicationByCC = new Map(); // nội dung lấy từ data.json, khóa theo CC NUMBER đã chuẩn hóa
-  let reportFiltered = [];     // sau khi filter
-  let reportSelected = new Set(); // Set<__reportId>
+  let reportData     = null;
+  let reportCommunicationByCC = new Map();
+  let reportFiltered = [];
+  let reportSelected = new Set();
   let reportAnchorIdx = -1;
   let reportAnchorState = false;
   let reportPageNum = 1;
   let reportLoading = null;
 
-  // --- helpers ---------------------------------------------------
   function _findFieldKey(record, regexes) {
     const keys = Object.keys(record).filter(k => !k.startsWith("__"));
     for (const re of regexes) {
@@ -2604,24 +2599,19 @@ clearStoredUserInfo();
       .trim() || "report";
   }
 
-  // Chuẩn hóa CC NUMBER thống nhất cho data.json, data2.json và bộ lọc nhanh.
-  // NEW:CC-0086303 -> CC-0086303; bỏ NEW: rồi chỉ so khớp 10 ký tự cuối.
   function normalizeReportCC(cc) {
     const source = String(cc ?? "").trim();
     const withoutNewPrefix = source.replace(/^NEW:\s*/i, "").trim();
     return withoutNewPrefix.slice(-10).trim().toUpperCase();
   }
 
-  // Chuyển ngày về timestamp để sắp xếp từ cũ đến mới.
-  // Ưu tiên ISO (YYYY-MM-DD); định dạng có dấu / hoặc - theo DD/MM/YYYY,
-  // ngoại trừ trường hợp phần đầu rõ ràng là tháng (phần thứ hai > 12).
   function parseDateForSort(dateValue) {
     if (dateValue === null || dateValue === undefined || dateValue === "") return 0;
 
     if (typeof dateValue === "number" && Number.isFinite(dateValue)) {
-      if (dateValue > 1e12) return dateValue;                 // milliseconds
-      if (dateValue > 1e9) return dateValue * 1000;          // Unix seconds
-      if (dateValue > 20000 && dateValue < 100000) {         // Excel serial date
+      if (dateValue > 1e12) return dateValue;
+      if (dateValue > 1e9) return dateValue * 1000;
+      if (dateValue > 20000 && dateValue < 100000) {
         return new Date(Date.UTC(1899, 11, 30) + dateValue * 86400000).getTime();
       }
     }
@@ -2629,7 +2619,6 @@ clearStoredUserInfo();
     const s = String(dateValue).trim();
     if (!s) return 0;
 
-    // Một số file JSON xuất ngày Excel dưới dạng chuỗi số.
     if (/^\d+(?:\.\d+)?$/.test(s)) {
       const numericDate = Number(s);
       if (numericDate > 1e12) return numericDate;
@@ -2673,7 +2662,6 @@ clearStoredUserInfo();
     return Number.isNaN(parsed) ? 0 : parsed;
   }
 
-  // --- load report list from data2.json and communication contents from data.json ---
   async function loadReportData() {
     if (reportData) return reportData;
     if (reportLoading) return reportLoading;
@@ -2703,7 +2691,6 @@ clearStoredUserInfo();
         throw new Error("data.json must contain a JSON array.");
       }
 
-      // Chỉ lấy COMMUNICATION CONTENT từ data.json và gom theo CC NUMBER.
       const communicationMap = new Map();
       contentRaw.forEach((item, idx) => {
         const ccRaw = _getFieldValue(item, [/^cc\s*number$/i, /cc\s*number/i, /cc.*num/i]);
@@ -2728,7 +2715,6 @@ clearStoredUserInfo();
         });
       });
 
-      // Sắp xếp nội dung liên lạc theo thời gian tăng dần (cũ -> mới).
       for (const records of communicationMap.values()) {
         records.sort((a, b) => {
           const diff = parseDateForSort(a.__date) - parseDateForSort(b.__date);
@@ -2737,8 +2723,6 @@ clearStoredUserInfo();
       }
       reportCommunicationByCC = communicationMap;
 
-      // data2.json chỉ cung cấp danh sách record để MASTER chọn và metadata.
-      // Không đọc Communication Content từ data2.json.
       reportData = listRaw.map((item, idx) => {
         const ccRaw       = _getFieldValue(item, [/^cc\s*number$/i, /cc\s*number/i, /cc.*num/i]);
         const dateRaw     = _getFieldValue(item, [/^date$/i, /date/i]);
@@ -2755,7 +2739,6 @@ clearStoredUserInfo();
           __date:     String(dateRaw ?? ""),
           __customer: String(customerRaw ?? ""),
           __topic:    String(topicRaw ?? ""),
-          // Chỉ dùng để hỗ trợ chức năng tìm kiếm nội dung trong danh sách REPORT.
           __content:  linkedContents.map(record => record.__content).join("\n")
         };
       });
@@ -2773,7 +2756,6 @@ clearStoredUserInfo();
     }
   }
 
-  // --- modal lifecycle -------------------------------------------
   function openReportModal() {
     if (!isMasterUser()) {
       alert("Only MASTER account can use this feature.");
@@ -2796,7 +2778,6 @@ clearStoredUserInfo();
     reportModal.classList.remove("show");
   }
 
-  // --- filter / render -------------------------------------------
   function applyReportFilters() {
     const topic   = reportSearchTopic.value.trim().toLowerCase();
     const cc      = reportSearchCc.value.trim().toLowerCase();
@@ -2897,7 +2878,6 @@ clearStoredUserInfo();
     reportPaginationEl.append(prev, info, next);
   }
 
-  // --- SHIFT-click multi-select (giống Excel) --------------------
   function handleReportRowClick(e, filteredIdx) {
     const r = reportFiltered[filteredIdx];
     if (!r) return;
@@ -2929,7 +2909,6 @@ clearStoredUserInfo();
     const filteredSelected = reportFiltered.reduce(
       (n, r) => n + (reportSelected.has(r.__reportId) ? 1 : 0), 0);
 
-    // Một PDF được tạo cho mỗi CC NUMBER duy nhất; các record trùng CC được gộp chung.
     const selectedCCs = new Set();
     let selectedWithoutCC = 0;
     if (reportData) {
@@ -2972,7 +2951,6 @@ clearStoredUserInfo();
     reportGenerateBtn.disabled = totalSelected === 0;
   }
 
-  // --- Generate report -----------------------------------------------------
   function buildReportElement(ccNumber, reportRecords, communicationRecords) {
     const sortedMetadata = reportRecords.slice().sort((a, b) => {
       const diff = parseDateForSort(a.__date) - parseDateForSort(b.__date);
@@ -2983,7 +2961,6 @@ clearStoredUserInfo();
       return diff || (a.__sourceOrder || 0) - (b.__sourceOrder || 0);
     });
 
-    // CUSTOMER và TOPIC lấy từ record trong data2.json có cùng CC NUMBER.
     const customer = (sortedMetadata.find(r => r.__customer) || {}).__customer || "(N/A)";
     const topic = (sortedMetadata.find(r => r.__topic) || {}).__topic || "(N/A)";
 
@@ -3003,7 +2980,6 @@ clearStoredUserInfo();
     h1.style.paddingBottom = '8px';
     wrap.appendChild(h1);
 
-    // Khối metadata nằm ở đầu tài liệu để luôn xuất hiện từ trang đầu tiên.
     const meta = document.createElement("div");
     meta.style.margin = '10px 0 16px 0';
     meta.style.pageBreakInside = 'avoid';
@@ -3031,7 +3007,6 @@ clearStoredUserInfo();
       return wrap;
     }
 
-    // Ghép toàn bộ COMMUNICATION CONTENT trong data.json theo thứ tự thời gian cũ -> mới.
     sortedCommunication.forEach((record, idx) => {
       const entry = document.createElement("div");
       entry.style.marginBottom = '10px';
@@ -3065,7 +3040,6 @@ clearStoredUserInfo();
   }
 
   async function saveBlobWithPicker(blob, filename) {
-    // Không mở hộp thoại Save As: tự tải xuống với tên CC NUMBER.pdf.
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
@@ -3074,7 +3048,6 @@ clearStoredUserInfo();
     document.body.appendChild(a);
     a.click();
     a.remove();
-    // Giữ object URL đủ lâu để trình duyệt bắt đầu tải file.
     setTimeout(() => URL.revokeObjectURL(url), 60000);
     await new Promise(resolve => setTimeout(resolve, 120));
     return true;
@@ -3113,8 +3086,6 @@ clearStoredUserInfo();
   async function openReportContentModalForCC(ccNumber) {
     if (!isMasterUser()) return;
 
-    // Dùng chung popup Communication Content, nhưng nội dung là báo cáo
-    // được tạo bởi cùng logic với nút Generate Report / xuất PDF.
     const requestCC = String(ccNumber || "").trim();
     if (!requestCC) return;
 
@@ -3126,7 +3097,6 @@ clearStoredUserInfo();
 
     try {
       const loadedRecords = await loadReportData();
-      // Không ghi đè popup nếu người dùng đã đóng hoặc mở báo cáo CC khác.
       if (!contentModal.classList.contains("show") || contentModal.dataset.reportCc !== requestCC) return;
 
       const records = loadedRecords.filter(r =>
@@ -3203,9 +3173,6 @@ clearStoredUserInfo();
   async function generateReport() {
     if (reportSelected.size === 0 || !Array.isArray(reportData)) return;
 
-    // Lấy trực tiếp toàn bộ record đã chọn, sau đó gom theo CC NUMBER chuẩn hóa.
-    // 702 record nhưng chỉ có 696 CC NUMBER duy nhất thì đúng là tạo 696 PDF,
-    // vì mỗi PDF chứa toàn bộ lịch sử COMMUNICATION CONTENT của một CC NUMBER.
     const selectedRecords = reportData.filter(r => reportSelected.has(r.__reportId));
     const groups = new Map();
     let skippedMissingCC = 0;
@@ -3266,7 +3233,6 @@ clearStoredUserInfo();
     }
   }
 
-  // --- Wire events -----------------------------------------------
   reportBtn.addEventListener("click", openReportModal);
   reportModalClose.addEventListener("click", closeReportModal);
   reportModal.addEventListener("click", (e) => {
@@ -3290,7 +3256,6 @@ clearStoredUserInfo();
 
   reportGenerateBtn.addEventListener("click", generateReport);
 
-  // Đảm bảo nút đúng trạng thái khi reload với token có sẵn
   document.addEventListener("DOMContentLoaded", updateReportButtonVisibility);
 
   bootstrap();
@@ -3787,6 +3752,8 @@ clearStoredUserInfo();
     basicModeBtn.style.display = "";
     pageTitle.textContent = TITLE_GRAPH;
     updateHeaderOffset();
+    // Cập nhật trạng thái EXPORT theo mode hiện tại.
+    updateExportButtonState();
     window.scrollTo(0, savedGraphScrollY);
   });
 
@@ -3804,6 +3771,8 @@ clearStoredUserInfo();
     pageTitle.textContent = TITLE_BASIC;
     resetSliceInteraction();
     updateHeaderOffset();
+    // Cập nhật trạng thái EXPORT theo mode hiện tại.
+    updateExportButtonState();
   }
 
   async function showGraphView() {
@@ -3814,10 +3783,14 @@ clearStoredUserInfo();
     basicModeBtn.style.display = "";
     pageTitle.textContent = TITLE_GRAPH;
     updateHeaderOffset();
+    // Cập nhật trạng thái EXPORT theo mode hiện tại (Graph Mode).
+    updateExportButtonState();
 
     try {
       await ensureGraphData();
       renderAllCharts();
+      // Sau khi graphData đã load xong, cập nhật lại trạng thái nút EXPORT.
+      updateExportButtonState();
     } catch (err) {
       console.error(err);
       graphStatus.textContent = "Failed to load data2.json or NAT.json.";
@@ -5127,7 +5100,6 @@ clearStoredUserInfo();
     const normalizedCC = normalizeReportCC(rawCC);
     if (!normalizedCC) return;
 
-    // Đây là bộ lọc nhóm độc lập: bỏ các điều kiện lọc cũ để hiện đủ record cùng CC.
     filters.cc = "";
     filters.ccGroup = normalizedCC;
     filters.topic = "";
@@ -5220,7 +5192,6 @@ clearStoredUserInfo();
     link.textContent = "Open";
     actionContent.appendChild(link);
 
-    // Nút lọc nhanh nằm ngay dưới Open và chỉ hiển thị với tài khoản MASTER.
     const normalizedCC = normalizeReportCC(item["CC NUMBER"]);
     if (isMasterUser() && normalizedCC) {
       const quickFilterBtn = document.createElement("button");
@@ -5238,7 +5209,6 @@ clearStoredUserInfo();
       quickTools.className = "action-quick-tools";
       quickTools.appendChild(quickFilterBtn);
 
-      // PDF preview is MASTER-only and uses the same CC NUMBER as this row.
       const previewBtn = document.createElement("button");
       previewBtn.type = "button";
       previewBtn.className = "action-pdf-preview";
@@ -5249,9 +5219,6 @@ clearStoredUserInfo();
         event.preventDefault();
         event.stopPropagation();
 
-        // Mobile: dùng kiểu popup Communication Content, hiển thị nội dung
-        // báo cáo giống phần nội dung được đưa vào PDF khi Generate Report.
-        // Desktop: giữ nguyên chức năng PDF Preview.
         if (window.matchMedia("(max-width: 768px)").matches) {
           openReportContentModalForCC(normalizedCC);
         } else {
