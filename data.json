@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-08T00:10:22+00:00",
+        "CC NUMBER": "CC-0085458",
+        "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
+        "TOPIC": "Urgent[LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]_There is missing  information in the Traceability output file_[NXTR-S]",
+        "Communication Content": "Dear Thuong san\n\nSorry for keep you waiting.\n\nUnfortunately, we cannot find the root cause from attached trace data.\n\nSo we prepared the NXTR software version which is implemented extend trace data for further investigation.\n\nPlease kindly download it from the link with below password.\n\nAfter upgrade the software on the machine please kindly take trace data with below situation.\n\n*Take a trace data with cycle stop long push after boot up the machine and showing machine display first time after upgrade the software.\n\n*After complete the produce first PCB, stop the machine by cycle stop button and take trace data with cycle time long push.(It is okay to take trace only on the module with tray)\n\n*Take a trace with time period same as before\n\nDownload password     : \"2YeH3dvc\"\n\nUnzip password   : \"AAupjn6M\"\n\nPlease kindly check.\n\nFUJI Toyama",
+        "FMV PIC": "Nguyen Van Thuong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001OOdIDYA1"
+    },
+    {
         "DATE": "2026-12-07T15:03:36+00:00",
         "CC NUMBER": "CC-0087086",
         "Customer": "MERRY & LUXSHARE (VIET NAM) CO.,LTD]",
