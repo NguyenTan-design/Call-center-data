@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-09T07:51:31+00:00",
+        "CC NUMBER": "CC-0086282",
+        "Customer": "Amkor Technology Vietnam Limited Liability Company]",
+        "TOPIC": "Urgent[Amkor Technology Vietnam Limited Liability Company]_Inquiry Regarding Remote Board Skip Behavior on NXTRA_NXTRAにおけるリモート基板スキップ動作に関するお問い合わせ[NXTR-A]",
+        "Communication Content": "Dear Kil Nam. KIM-san,\n\nWe understand that the customer SPI is creating the RBS file to the folder directly.\n\nAnd due to the Panel reached the machine before the SPI complete the creating the file, the problem occurred.\n\nIf so, is it no possible to improve the timing of creating the RBS file earlier?\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Kil Nam. KIM",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QyPiQYAV"
+    },
+    {
         "DATE": "2026-12-09T07:28:44+00:00",
         "CC NUMBER": "CC-0086612",
         "Customer": "YASKAWA Vietnam Mechatronics system Co., Ltd.]",
