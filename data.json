@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-09T06:12:47+00:00",
+        "CC NUMBER": "CC-0082249",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_During production, the machine Error 8D390000 The queue used for saving production results is full, 853A0000 Host service communication error_[NXTR-S]",
+        "Communication Content": "Dear FMV-Chien san,\n\nWe would like to follow up regarding this case.\n\nThank you.\n\nBest regards,\n\nMehdi",
+        "FMV PIC": "Bui Chien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001EngDdYAJ"
+    },
+    {
+        "DATE": "2026-12-09T06:02:02+00:00",
+        "CC NUMBER": "CC-0079513",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Urgent[BYD Electronics Vietnam Company Limited]_Request for Investigation: NXTR Error 8F5A and Nozzle Allocation Issue._調査依頼：NXTRエラー8F5Aおよびノズル割り当ての問題。[NXTR-S]",
+        "Communication Content": "Dear Ma san!\n\nSorry for my late reply.\n\nFollowing your instructions, I checked again and found the V2.2hw file you sent me.\n\nCurrently, due to the customer's tight production schedule, they have no plan to stop the line for the upgrade yet.\n\nThat's why I was planning to wait until the upgrade is completed and the results are available, then update you all at once instead of sending multiple updates.\n\nThank you very much for your kind support. I will inform you as soon as the upgrade is completed and the results are available.\n\nBest regards\n\nFMV Nguyen Anh",
+        "FMV PIC": "Nguyen Anh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK000016rGHGYA2"
+    },
+    {
         "DATE": "2026-12-09T05:10:50+00:00",
         "CC NUMBER": "CC-0069438",
         "Customer": "BYD Electronics Vietnam Company Limited]",
