@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-09T08:44:38+00:00",
+        "CC NUMBER": "CC-0082249",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_During production, the machine Error 8D390000 The queue used for saving production results is full, 853A0000 Host service communication error_[NXTR-S]",
+        "Communication Content": "Dear Moutawakkil Mehdi san\n\nThank you for your support.\n\nI installed the patch file you provided (1080_LCUPatch_SecsGem_RestartExceptionFix_forV2.20) on one production line on November 16. So far, no further errors have occurred.\n\nHowever, I would like to continue monitoring the situation. I will keep you updated on the results.\n\nThank you again for your support.\n\nFMV-Chien",
+        "FMV PIC": "Bui Chien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001EngDdYAJ"
+    },
+    {
         "DATE": "2026-12-09T07:51:31+00:00",
         "CC NUMBER": "CC-0086282",
         "Customer": "Amkor Technology Vietnam Limited Liability Company]",
