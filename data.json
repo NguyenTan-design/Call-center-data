@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-09T12:50:44+00:00",
+        "CC NUMBER": "CC-0087284",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_W08T Feeder Main Control Board Damage and Request for Improvement_W08Tフィーダー制御基板の損傷および改善要望[NXTR-S]",
+        "Communication Content": "Dear Call center\n\nTo clarify:\n\nThe Luxshare case is FH2510B0F (Type B: old), But all Lite-On case is FH2510C0F (Type C: new).\n\nAlso, the fuse has not blown. The main power turns on, but the feeder won't feed.\n\nI don't think this is the same as the Luxshare case, but could pulling the tape by hand cause this problem?\n\nFMV Takatsu",
+        "FMV PIC": "Nguyen Manh Cuong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001TzM8wYAF"
+    },
+    {
         "DATE": "2026-12-09T08:44:38+00:00",
         "CC NUMBER": "CC-0082249",
         "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
