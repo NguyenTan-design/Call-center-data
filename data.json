@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-09T06:32:39+00:00",
+        "CC NUMBER": "NEW:CC-0087284",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_W08T Feeder Main Control Board Damage and Request for Improvement_[NXTR-S]",
+        "Communication Content": "Dear Call Center,\n\nAs of today, LiteOn has reported 25 feeders with damaged main control boards.\n\nAccording to T24014, we have discussed this issue with the customer and informed them that improper removal of the waste tape may cause damage to the control board.\n\nHowever, after comparing the W08F and W08T feeders, the customer expressed significant concerns that the W08T feeder's main control board is much more susceptible to damage.\n\nThe customer is already familiar with the waste tape removal procedure for the W08F feeder. Changing their established operating method would be difficult and require considerable time and effort.\n\nFurthermore, the number of NG feeders continues to increase, raising the customer's concerns about further failures.\n\nCould you please advise whether there are any possible solutions or design improvements to prevent this issue from recurring, ideally without requiring the customer to significantly change their current operating procedure?\n\nThank you for your time and support.\n\nBest regards,\n\nManh Cuong",
+        "FMV PIC": "Nguyen Manh Cuong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001TzM8wYAF"
+    },
+    {
+        "DATE": "2026-12-09T06:22:17+00:00",
+        "CC NUMBER": "CC-0084821",
+        "Customer": "LIANYUE VIETNAM COMPANY LIMITED(TP-LINK Vietnam)]",
+        "TOPIC": "Urgent[LIANYUE VIETNAM COMPANY LIMITED(TP-LINK Vietnam)]_Unable to save job - Nexim SQL database hang up_[NXTR-S]",
+        "Communication Content": "Dear Dinh Duong-san,\n\nWe would like to follow up regarding this case.\n\nIf we do not receive any feedback or further questions within one week, we will close this case.\n\nPlease let us know if you require any additional information.\n\nThank you for your understanding.\n\nBest regards,\n\nMehdi",
+        "FMV PIC": "Dinh Duong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Me1xvYAB"
+    },
+    {
         "DATE": "2026-12-09T06:12:47+00:00",
         "CC NUMBER": "CC-0082249",
         "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
