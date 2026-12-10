@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-10T07:05:08+00:00",
+        "CC NUMBER": "CC-0085459",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_The NXTR machine displayed error 89910000 00EB0003 (Application Error)_[NXTR-S]",
+        "Communication Content": "Dear Ma san,\n\nWe have received the upgrade package. We will inform you as soon as the results are available.\n\nThank you very much for your continued support.\n\nThanks & Best Regards!\n\nCong (Mr.)",
+        "FMV PIC": "Tran Cong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001ONpwMYAT"
+    },
+    {
+        "DATE": "2026-12-10T07:01:46+00:00",
+        "CC NUMBER": "CC-0086708",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Feeder Becomes Unavailable After Scanning Tape ID and Reinstalling into the Machine_[NXTR-S]",
+        "Communication Content": "Dear Toyama-san,\n\nSorry for the late reply.\n\nI have checked with the customer and confirmed that, at the time the error occurred, they were using their own MES system to delete and re-register the part to change the part quantity.\n\nSince this issue was caused by the customer's operation, please help me close this ticket.\n\nThank you very much for your time and support.\n\nBest regards,\n\nManh Cuong",
+        "FMV PIC": "Nguyen Manh Cuong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SBTviYAH"
+    },
+    {
         "DATE": "2026-12-10T05:38:46+00:00",
         "CC NUMBER": "CC-0085568",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
