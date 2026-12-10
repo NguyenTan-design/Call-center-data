@@ -1,5 +1,32 @@
 [
     {
+        "DATE": "2026-12-10T01:07:39+00:00",
+        "CC NUMBER": "CC-0082945",
+        "Customer": "GOERTEK TECHNOLOGY VINA CO.,LTD]",
+        "TOPIC": "Normal[GOERTEK TECHNOLOGY VINA CO.,LTD]_Question about cassette feeder_[NXTR-A]",
+        "Communication Content": "Dear Li san\n\nSorry for keep you waiting.\n\nOur designer team still evaluating how much bending on the feeder is arrowed and possible to insert/pull out the feeder.\n\nPlease kindly give some time for us.\n\nFUJI Toyama",
+        "FMV PIC": "Victor",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GcNhrYAF"
+    },
+    {
+        "DATE": "2026-12-10T00:57:30+00:00",
+        "CC NUMBER": "CC-0084026",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_\"Is Push Sequence\" function error_[NXTR-S]",
+        "Communication Content": "Dear FMV-DUC-san\n\nPlease be aware of the following two situations.\n\n1：\"V2.DNc\" includes the fixes from all versions up to V2.DMk.\n\nIn a separate matter (CC-0082959), version V2.DMn has been released. (This includes a fix for the issue where the NXTR screen appears too small.)\n\n2：The LUXSHARE Group plans to release version V2.4Ea, which is based on V2.40, on December 18.\n\nNote1：The term “LUXSHARE Group” as used here refers to a different factory.\n\nNote2：V2.4Ea includes the “Push Sequence” feature. However, it does not include the fixes from V2.DMn.\n\nーー\n\nAbout “Luxshare Precision (Yi'an) Co., Ltd.”\n\nWhich of the following would you like to select?\n\n・Create a new version of V2.DNc that includes the changes made in V2.DMn (*for example, V2.DN*...)\n\n・Create a new version of V2.4Ea that includes the changes made in V2.DMn (*for example, V2.4E*...)\n\nThank you\n\nRegards\n\nHamamoto",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001JXMo0YAH"
+    },
+    {
+        "DATE": "2026-12-10T00:54:23+00:00",
+        "CC NUMBER": "CC-0083008",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Feeder W08T auto reverse pitch while change over_[NXTR-S]",
+        "Communication Content": "Dear Chi san,\n\nPlease wait the confirmation. It take time at customer site.\n\nThank you\n\nTung-FMV",
+        "FMV PIC": "Tran The",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GrDmzYAF"
+    },
+    {
         "DATE": "2026-12-09T23:59:57+00:00",
         "CC NUMBER": "CC-0083008",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
