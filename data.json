@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-09T23:59:57+00:00",
+        "CC NUMBER": "CC-0083008",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Feeder W08T auto reverse pitch while change over_[NXTR-S]",
+        "Communication Content": "Dear Tung san,\n\nPlease update this ticket.\n\nWe apologize for the inconvenience, but could you please continue with the following checks as well?\n\nPerform kitting (reel setup and component lead positioning) for the feeder that exhibited the issue on the kitting stand, then insert it into the machine and confirm whether the feeder returns to its home position normally.\n\nIf there are multiple kitting stands, please perform the above check on each stand.\n\nRun production on the NXTR machine using the feeder that exhibited the issue. After some time, remove and reinsert the feeder, or restart the machine, and confirm whether the feeder returns to its home position normally.\n\nBR\n\nChi/Fuji",
+        "FMV PIC": "Tran The",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GrDmzYAF"
+    },
+    {
         "DATE": "2026-12-09T14:21:08+00:00",
         "CC NUMBER": "CC-0084821",
         "Customer": "LIANYUE VIETNAM COMPANY LIMITED(TP-LINK Vietnam)]",
