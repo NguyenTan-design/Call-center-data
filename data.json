@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-11T09:36:28+00:00",
+        "CC NUMBER": "CC-0087086",
+        "Customer": "MERRY & LUXSHARE (VIET NAM) CO.,LTD]",
+        "TOPIC": "Urgent[MERRY & LUXSHARE (VIET NAM) CO.,LTD]_Change History Notification function in Nexim_Neximの変更履歴通知機能[Nexim]",
+        "Communication Content": "Dear FMV-DUC-san,\n\nThank you for the update.\n\nIf the system layout settings are correct, it is also possible that the mail server is restricting the sender and rejecting the connection based on the IP address. Please check the mail server logs.\n\nWhen the Change History Notification function is set to Yes, do you receive any error messages when modifying and saving a job?\n\nIf yes, maybe the problem is at the Editor side.\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001TUc8IYAT"
+    },
+    {
         "DATE": "2026-12-11T02:30:23+00:00",
         "CC NUMBER": "CC-0086685",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
