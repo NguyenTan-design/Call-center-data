@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-12T03:24:15+00:00",
+        "CC NUMBER": "NEW:CC-0087436",
+        "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
+        "TOPIC": "Urgent[LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]_Issue panel delay unclamp about 3sec after mounting is completed_[NXTR-S]",
+        "Communication Content": "Dear Call Center,\n\nWe are currently supporting the NXTR line at Luxshare Van Trung – H Building (T11 Project) and have encountered the following issue:\n\nIssue description:\n\n* After mounting is completed at M1-L, the machine waits approximately 3 seconds before unclamping the PCB and transferring it to M1-R.\n\n* The same delay also occurs when transferring PCBs between modules (e.g. M1 to M2).\n\n* This phenomenon occurs across all modules on the line.\n\nTrace information:\n\n* Stopped module M21 and pressed the Cycle Stop button for 10 seconds to collect machine trace data by specified module M21 and by specified period.\n\n* Trace collection time: 10:16 AM, Dec. 11, 2026.\n\n* Additional information is included in the attached ZIP file:\n\n“Trace of Issue panel delay unclamp about 3sec after mounting is completed.zip”\n\nCould you please analyze the trace data, identify the root cause, and advise how to resolve this issue?\n\nAs this delay directly affects the machine cycle time and is a major concern for the customer, we would greatly appreciate your highest priority support.\n\nSystem information:\n\n* Nexim version: V3.1.20\n\n* Database: Oracle\n\n* NXTR version: V2.2Bv\n\n* LCU version: V2.20\n\n* LCU patch: 0634, 0709\n\n* Nexim patch: 4726, 4803, 4922, 5058, 5805, 5806\n\nWe look forward to your feedback as soon as possible.\n\nThank you for your continued support.\n\nBest regards,\n\nFMV - Minh",
+        "FMV PIC": "Hoang Minh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001UVAivYAH"
+    },
+    {
         "DATE": "2026-12-11T13:49:59+00:00",
         "CC NUMBER": "CC-0085801",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
