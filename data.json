@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-13T04:38:22+00:00",
+        "CC NUMBER": "NEW:CC-0087446",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_Machine checking after performing On-machine edit_[NXTR-S]",
+        "Communication Content": "Dear Call Center,\n\nOn 2026-12-12, in LiteOn Factory 2 (HPG2), line S03, about 00:40, after performing On-machine job editing process on module 1, machine required to check backup pins when restart production instead of resuming operation normally. This phenomenon happened again on 2026-12-13, line S01, about 04:30 on module 1, machine required to change conveyor width after performing On-machine job editing process.\n\nThe version information is as follow: NXTR Machine version: V2.DBc / Nexim version: 3.2.110 / LCU version: 2.35\n\nPlease kindly refer to attached trace data for more detail and support us in providing advice for this case.\n\nThank you.\n\nBest regards,\n\nFMV - Pham Minh Duc",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001UZLFuYAP"
+    },
+    {
         "DATE": "2026-12-12T14:28:39+00:00",
         "CC NUMBER": "CC-0082959",
         "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
