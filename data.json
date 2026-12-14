@@ -1,5 +1,32 @@
 [
     {
+        "DATE": "2026-12-14T05:34:36+00:00",
+        "CC NUMBER": "CC-0087086",
+        "Customer": "MERRY & LUXSHARE (VIET NAM) CO.,LTD]",
+        "TOPIC": "Urgent[MERRY & LUXSHARE (VIET NAM) CO.,LTD]_Change History Notification function in Nexim_Neximの変更履歴通知機能[Nexim]",
+        "Communication Content": "Dear Marie Terazawa san.\n\nThank you for your support.\n\nI have asked the factory IT team to check the mail server logs.\n\nWhen the Change History Notification function is set to Yes, no error messages appear when I modify and save the job.\n\nBR,\n\nFMV-DUC",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001TUc8IYAT"
+    },
+    {
+        "DATE": "2026-12-14T05:21:12+00:00",
+        "CC NUMBER": "NEW:CC-0087495",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_Regarding during Job Transmission for each module_個別Job伝送時の動作に関して[NXTR-S]",
+        "Communication Content": "To: Call Center\n\nV2.DBe has been updated to support downloading jobs for each module.\n\nHowever, I am unsure what the correct behavior should be.\n\nI have recorded videos and captured traces, so please verify what the correct behavior is.\n\nVideo 1: M2 Automatic Switch.mov\n\nTrace capture time: Around 15:37\n\nVideo 2: M3 Automatic Switch.mov\n\nTrace capture time: Around 15:44\n\nVideo 3: M2 Does Not Switch Automatically.mov\n\nTrace capture time: Around 15:59\n\nVideo 1\n\nLane 1 on M2 is set to “TestJob,” while the other M1, M2, and M3 lanes are set to “BypassJob.”\n\nWhen the system starts, Lane 1 on M2 automatically switches to “BypassJob.”\n\nVideo 2\n\nLane 1 on M1 and M3 is set to “TestJob,” while the other M1, M2, and M3 lanes are set to “BypassJob.”\n\nWhen the system starts, Lane 1 on M3 automatically switches to “BypassJob.”\n\nVideo 3\n\nLane 1 on M1 and M2 is set to “TestJob,” while the other lanes on M1, M2, and M3 are set to “BypassJob.”\n\nLane 1 on M3 does not automatically switch to “TestJob.”\n\nLooking at the situations in Videos 1 and 2, it appears that the system automatically switches to the job on the preceding module, but in Video 3, Lane 1 on M3 does not switch.\n\nAlso, in Video 2, Lane 1 of M3 switches automatically, but since Lanes 1 of M1 and M2 also differ between “Test” and “Bypass,” it’s puzzling that M2 doesn’t switch to TestJob.\n\nIf the system is automatically switching jobs based on the previous process to prevent boards from getting stuck or falling off as they move to the next process, I can understand that—but based on the behavior described above, I don’t know what the correct behavior should be.",
+        "FMV PIC": "Takatsu Toyotaka",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Uj8MLYAZ"
+    },
+    {
+        "DATE": "2026-12-14T05:20:32+00:00",
+        "CC NUMBER": "CC-0084026",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_\"Is Push Sequence\" function error_[NXTR-S]",
+        "Communication Content": "Dear Hamamoto san,\n\nThank you for your information.\n\nPlease help me create a new version of 2.4Ea that includes all the changes implemented in version V2.DMn.\n\nBR,\n\nFMV-DUC",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001JXMo0YAH"
+    },
+    {
         "DATE": "2026-12-14T02:53:44+00:00",
         "CC NUMBER": "CC-0087436",
         "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
