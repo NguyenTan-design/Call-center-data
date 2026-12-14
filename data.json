@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-14T02:53:44+00:00",
+        "CC NUMBER": "CC-0087436",
+        "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
+        "TOPIC": "Urgent[LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]_Issue panel delay unclamp about 3sec after mounting is completed_[NXTR-S]",
+        "Communication Content": "Dear Hoang Minh san,\n\nThank you for sending the trace data.\n\nBut Could you please acquire the trace data for M1 and M2 at the same time?\n\nPlease acquire the trace data while the PCB is unclamped and waiting to be transported.\n\nKonda,",
+        "FMV PIC": "Hoang Minh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001UVAivYAH"
+    },
+    {
         "DATE": "2026-12-13T04:38:22+00:00",
         "CC NUMBER": "NEW:CC-0087446",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
