@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-14T06:01:20+00:00",
+        "CC NUMBER": "CC-0087436",
+        "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
+        "TOPIC": "Urgent[LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]_Issue panel delay unclamp about 3sec after mounting is completed_[NXTR-S]",
+        "Communication Content": "Dear Hoang Minh san,\n\nAccording to trace data, it waited 2.66 seconds between the end of placement and the PCB being flowed.\n\nThe breakdown is as follows:\n\nMaintenance information updates, which occur once an hour, and\n\nnegative pressure diagnostics, which occur once every 24 hours,\n\nmake up the vast majority of the time.\n\nThe last production run was approximately 24.6 hours ago.\n\nIf this occurs during continuous production, can you flow the PCBs through continuously and stop the machine at the unload to trigger a forced trace (by pressing and holding the cycle stop button for 10 seconds)?\n\nKonda,",
+        "FMV PIC": "Hoang Minh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001UVAivYAH"
+    },
+    {
         "DATE": "2026-12-14T05:49:53+00:00",
         "CC NUMBER": "CC-0084793",
         "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
