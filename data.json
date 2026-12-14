@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-14T19:25:55+00:00",
+        "CC NUMBER": "CC-0085407",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_the NXTR machine screen displays the status \"Producing\", but in reality the two robots have stopped and are not moving._[NXTR-S]",
+        "Communication Content": "Dear Mr. Konda-san,\n\nWe encountered the same issue again on line S25, module 3R, at Lite-On HPG1, between approximately 22:05 and 22:15 on December 14, 2026 (UTC+7).\n\nThere are some differences compared to the previous occurrences, as follows:\n\n1. The issue occurred during a single-module job, whereas the previous occurrences were during paired-module jobs.\n\n2. The machine software has already been updated to the latest version, V2.DBf.\n\n3. Before this issue occurred, the module had encountered error 89910000 00EB0:008 - Application error, and the machine power had been restarted.\n\n4. Although we restarted the machine, the issue was still not resolved. We had to manually remove the PCB from the machine before we could resume production.\n\nWe understand that version V2.DBf does not yet include an improvement to address this issue. However, I have continued collecting additional trace data, event logs, and video recordings, which are attached for your reference and further analysis.\n\nWe hope this additional information will help you continue investigating the issue and find a solution for us.\n\nThank you very much for your continued support and for always taking the time to listen to our concerns and assist us.\n\nThanks & Best Regards!\n\nCong (Mr.)",
+        "FMV PIC": "Tran Cong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001OGgcwYAD"
+    },
+    {
         "DATE": "2026-12-14T13:55:03+00:00",
         "CC NUMBER": "CC-0084975",
         "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
