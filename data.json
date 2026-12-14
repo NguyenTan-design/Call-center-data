@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-14T07:29:14+00:00",
+        "CC NUMBER": "CC-0082644",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Device Check for parts on the Stacked Tray using a PDA: After pressing the Complete button on the Stacked Tray, the machine did not respond._PDAを使用した積み重ねトレイ上の部品確認：積み重ねトレイの「完了」ボタンを押しても、機械が反応しません...",
+        "Communication Content": "Dear Marie Terazawa san,\n\nPlease close this case.\n\nThanks.\n\nFMV-Chien",
+        "FMV PIC": "Bui Chien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001FpuocYAB"
+    },
+    {
+        "DATE": "2026-12-14T07:24:00+00:00",
+        "CC NUMBER": "CC-0082813",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Machine Hang-Up During Fiducial Mark Recognition_[NXTR-S]",
+        "Communication Content": "Dear Konda  san\n\nThank you for your support.\n\nPlease close this case. We have been monitoring the issue for a long time, and it has not recurred.\n\nThanks!\n\nFMV-Chien",
+        "FMV PIC": "Bui Chien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GHU03YAH"
+    },
+    {
         "DATE": "2026-12-14T06:01:20+00:00",
         "CC NUMBER": "CC-0087436",
         "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
