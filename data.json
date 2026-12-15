@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-15T04:29:58+00:00",
+        "CC NUMBER": "CC-0087436",
+        "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
+        "TOPIC": "Urgent[LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]_Issue panel delay unclamp about 3sec after mounting is completed_[NXTR-S]",
+        "Communication Content": "Dear Konda-san,\n\nToday I already acquire trace follow your advise:\n\nTrace name: \"trace data_20261215.zip\"\n\n* 1st time: On the first panel. I pressing and holding the cycle stop button for 10 seconds for module M1 and M2\n\nM1: at 2026-12-15 09:18'14\"\n\nM2: at 2026-12-15 09:19'35\"\n\n* 2nd time: During continuous production. I pressing and holding the cycle stop button for 10 seconds for module M1 and M2\n\nM1: at 2026-12-15 09:55'03\"\n\nM2: at 2026-12-15 09:57'36\"\n\nBased on my observations today, this phenomenon did occur on the first panel, but it did not happen again from the second panel onward.\n\nHowever, I would still like to send you the trace data as requested, please review it.\n\nThank you for your continued support.\n\nBest regards,\n\nFMV - Minh",
+        "FMV PIC": "Hoang Minh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001UVAivYAH"
+    },
+    {
         "DATE": "2026-12-15T02:57:42+00:00",
         "CC NUMBER": "CC-0085924",
         "Customer": "MERRY & LUXSHARE (VIET NAM) CO.,LTD]",
