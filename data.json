@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-15T02:28:02+00:00",
+        "CC NUMBER": "NEW:CC-0087550",
+        "Customer": "TONLY ELECTRONICS TECHNOLOGY VIETNAM CO.,LTD]",
+        "TOPIC": "Urgent[TONLY ELECTRONICS TECHNOLOGY VIETNAM CO.,LTD]_Abnormal noise during production on X-axis_[NXTR-S]",
+        "Communication Content": "Dear Call Center,\n\nA problem has arisen at the Tonly customer site.\n\nLine G02-Module 2-Left is exhibiting abnormal noise during production (please see the attached video file; the actual sound is clearly audible and louder than in the video).\n\nAfter inspection, we found that this noise occurs when the X-axis moves, and compared with other robots, the noise is also distinctly different.\n\nWe have carried out maintenance and greasing but have not been able to improve this situation. We also checked the covers around the X-axis and found no contact with the covers.\n\nCurrently, the module is still in normal production; however, this abnormal noise makes the customer feel concerned about the machine's condition after long-term operation in this state. I have also attached the video and collected Trace data and Production data, and hope that the Call Center can support us in analyzing and finding a solution to address this issue. Thank you.\n\nFMV-The",
+        "FMV PIC": "Tran The",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001UtzttYAB"
+    },
+    {
         "DATE": "2026-12-15T01:09:48+00:00",
         "CC NUMBER": "CC-0084793",
         "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
