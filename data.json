@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-15T09:13:54+00:00",
+        "CC NUMBER": "CC-0086212",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_CFX line3: Service Fuji CFX interface auto turn off_CFX Line 3：FUJI CFX Interfaceサービスが自動的に停止する[NXTR-S]",
+        "Communication Content": "Dear Dung san\n\nSorry for keep you waiting.\n\nThis issue was identified as a problem with the CFX Interface (CFX IF).\n\ncheduled for the end of January 2027.\n\n*Symptom:\n\nThe service stops due to an Oracle error when sending a MaterialIsInstalled message.\n\n*Root Cause:\n\nThe FUJI CFX Interface retrieves information from MaterialDB when it receives a PCB checkout event (PCBCHECKOUTIIV) from CentralServer.\n\nWhen multiple machines unload PCBs simultaneously, the interface accesses MaterialDB concurrently.\n\nHowever, database connection handling was not properly implemented, resulting in an Oracle error and causing the service to stop.\n\n*Corrective Action:\n\nImprove database connection handling.\n\nFUJI Toyama",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Qkac7YAB"
+    },
+    {
+        "DATE": "2026-12-15T09:13:35+00:00",
+        "CC NUMBER": "CC-0087436",
+        "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
+        "TOPIC": "Urgent[LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]_Issue panel delay unclamp about 3sec after mounting is completed_[NXTR-S]",
+        "Communication Content": "Dear Konda-san,\n\nThank you for your analysis and clarification.\n\nI understand that this is normal processing time according to the specifications and only occurs during the first PCB after a period of inactivity.\n\nI will share your analysis results with the customer.\n\nSo please help me close this ticket.\n\nThank you for your strong support.\n\nBest regards,\n\nFMV - Minh",
+        "FMV PIC": "Hoang Minh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001UVAivYAH"
+    },
+    {
         "DATE": "2026-12-15T08:58:34+00:00",
         "CC NUMBER": "CC-0087436",
         "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
