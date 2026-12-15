@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-15T10:11:46+00:00",
+        "CC NUMBER": "CC-0083008",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Feeder W08T auto reverse pitch while change over_[NXTR-S]",
+        "Communication Content": "Dear Chi san,\n\nI check all kitting stand, the same procedure was perform. after kitting, feeder was put into the machine, If feeder have phenomenon auto reverse, OP move feeder out and setting reel again, and put to the machine. at this time, not happen auto reverse.\n\nAlthough setting new reel to feeder by kitting stand at kitting room, Feeder do not remember the position. Only put to the machine, feeder will reverse to last it's position. Do I think it is correct?\n\nThank you\n\nTung-FMV",
+        "FMV PIC": "Tran The",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GrDmzYAF"
+    },
+    {
         "DATE": "2026-12-15T09:56:03+00:00",
         "CC NUMBER": "CC-0086291",
         "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
