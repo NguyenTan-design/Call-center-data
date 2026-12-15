@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-15T14:58:07+00:00",
+        "CC NUMBER": "NEW:CC-0087604",
+        "Customer": "LIANYUE VIETNAM COMPANY LIMITED(TP-LINK Vietnam)]",
+        "TOPIC": "Urgent[LIANYUE VIETNAM COMPANY LIMITED(TP-LINK Vietnam)]_The Cycle time increase abnormal and Display image missing virtual components (error D0701_[NXTR-S]",
+        "Communication Content": "Dear Call Center team,\n\nWe have met a case with customer Lianyue (TP-Link).\n\nPhenomenon:\n\n1. Line FUJI26 happens phenomenon cycle time increase abnormal (10-20%) at module M2-Left.\n\n2. And phenomenon shows virtual error D0701. We have checked the image on fujiweb then many error image D0701 (no pickup component).\n\nBut when we checked on the \"Part usage\" then there is no quantity at No pick collum and in fact also no drop component inside machine.\n\n- Note: This phenomenon only occurs at line 26 module M2-L.\n\nAction taken:\n\n1. We have changed other head RH28 but still happen this phenomenon.\n\n2. We have used some other Job to run production at line 26 but phenomenon still happen at module M2-L\n\n3. We have used this Job to run at other lines (Line 23 & 27) but these line no happen similar phenomenon.\n\n4. We have tried to update again the system layout, machine config and restart machine but problem is not improving.\n\nWe don't know exactly its root cause, so we have taken trace data.\n\nPls help us to review and investigate this phenomenon.\n\nEnvironment:\n\nNexim v3.2.100,\n\nNXTR V2.35.2 (Update from 8-Nov-2026)\n\nWindows Server 2022 Standard\n\nSQL Server 2019 Enterprise.\n\nThank you and best Regards!",
+        "FMV PIC": "Dinh Duong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001V0WaGYAV"
+    },
+    {
         "DATE": "2026-12-15T12:53:06+00:00",
         "CC NUMBER": "CC-0083559",
         "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
