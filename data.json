@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-15T08:58:34+00:00",
+        "CC NUMBER": "CC-0087436",
+        "Customer": "LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]",
+        "TOPIC": "Urgent[LUXSHARE-ICT(VAN TRUNG) COMPANY LIMITED]_Issue panel delay unclamp about 3sec after mounting is completed_[NXTR-S]",
+        "Communication Content": "Dear Hoang Minh san,\n\nWe were able to confirm from the trace data that this occurs only during the first production run (1st PCB) after a period of inactivity.\n\nThis is the processing time required to acquire the information, which is in accordance with specifications.\n\n(Conveyors and other equipment are not operating while information such as unit details is being retrieved.)\n\nThis will not occur for the second pcb in a continuous production run.\n\nKonda,",
+        "FMV PIC": "Hoang Minh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001UVAivYAH"
+    },
+    {
         "DATE": "2026-12-15T08:34:05+00:00",
         "CC NUMBER": "CC-0083179",
         "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
