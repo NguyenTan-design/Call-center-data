@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-15T08:34:05+00:00",
+        "CC NUMBER": "CC-0083179",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_Board can not move to module 1_[None]",
+        "Communication Content": "Dear Toyam san\n\nThank you for your support.\n\nAt Mitac, two types of conveyors from different manufacturers are in use. Mitac has requested the conveyor manufacturers investigate this issue. However, both manufacturers claim that their equipment is functioning correctly. They state that when the error occurs, the PCB can not go to Module 1 because the signal X17 of NXT-R machine does not send a signal to the conveyor to request the board. I have attached image when they check by PLC, please check.\n\nFMV Dung",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001HC0JoYAL"
+    },
+    {
         "DATE": "2026-12-15T06:15:58+00:00",
         "CC NUMBER": "CC-0083179",
         "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
