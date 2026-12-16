@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-16T05:26:02+00:00",
+        "CC NUMBER": "CC-0083008",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Feeder W08T auto reverse pitch while change over_[NXTR-S]",
+        "Communication Content": "Dear Tung san,\n\n1. As soon as the feeder is installed on the machine, it reverses to the previous position. Is this normal behavior?\n\nNo, this is abnormal behavior.\n\nAs mentioned earlier, the feeder is designed to store the position where the tape was advanced to during the initial tape feeding operation on the kitting stand when the feeder power is turned OFF.\n\nWhen the feeder is installed on the machine, it should start feeding from the stored position and then perform the pickup operation.\n\nTherefore, we suspect that the feeder may have failed to properly save its position information when the power was turned OFF.\n\n2. Run production with the affected feeder on the NXTR machine. After some time, remove and reinstall the feeder, or restart the machine, and check whether the feeder performs the reverse movement.\n\nPlease also perform this check.\n\nSimilar to the operation on the kitting stand, the feeder stores its position information when the power is turned OFF on the machine and returns to the stored position when the power is turned ON again.\n\nWe would like to determine whether the issue is related to the feeder itself or the kitting stand by checking whether the same phenomenon occurs on the machine.\n\nFor example, one possibility is that the power supply voltage drops too quickly on the kitting stand, preventing the feeder from completing the process of saving its position information before power is lost.\n\n3. We performed the same procedure on all kitting stands. After the kitting operation, when the feeder is installed on the machine, it sometimes automatically reverses (rewinds). In such cases, the operator removes the feeder, reloads the reel, and reinstalls the feeder on the machine. After that, the automatic reverse movement no longer occurs.\n\nYou mentioned that the operator removes the feeder and reloads the reel.\n\nIs our understanding correct that the reel is reloaded on the kitting stand?\n\nBR\n\nChi/Fuji",
+        "FMV PIC": "Tran The",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GrDmzYAF"
+    },
+    {
         "DATE": "2026-12-16T02:53:32+00:00",
         "CC NUMBER": "CC-0083559",
         "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
