@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-16T08:54:33+00:00",
+        "CC NUMBER": "CC-0087604",
+        "Customer": "LIANYUE VIETNAM COMPANY LIMITED(TP-LINK Vietnam)]",
+        "TOPIC": "Urgent[LIANYUE VIETNAM COMPANY LIMITED(TP-LINK Vietnam)]_The Cycle time increase abnormal and Display image missing virtual components (error D701)_[NXTR-S]",
+        "Communication Content": "Dear Sir,\n\nThank you for the detailed report.\n\nTo investigate this issue, could you please do the following next time the phenomenon occurs:\n\n1. When the cycle time increase or D701 error occurs, please press and hold the\n\n   Cycle Stop button to take a trace at that moment.\n\n   Please also report:\n\n   - Which module the phenomenon occurred on\n\n   - The exact time (hour and minute) when it occurred\n\n2. If possible, please also collect the following data and send them to us:\n\n   - Logs from LineServer using the Nexim Log Utility (bulk collection)\n\n   - JOB data (collected separately)\n\n   - Video of the phenomenon\n\nThank you for your cooperation.\n\nBest regards,\n\nMehdi",
+        "FMV PIC": "Dinh Duong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001V0WaGYAV"
+    },
+    {
         "DATE": "2026-12-16T08:26:29+00:00",
         "CC NUMBER": "CC-0083179",
         "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
