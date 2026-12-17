@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-17T04:27:40+00:00",
+        "CC NUMBER": "CC-0085658",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Nozzle information on Accessory web\\Module information is not correct_「アクセサリ Web」の「ノズル情報」および「モジュール情報」が正しくありません[NXTR-S]",
+        "Communication Content": "Dear Hoang san,\n\nSorry for the delayed response.\n\nThe information update timing in Accessory is as follows:\n\nAccessory updates the information when it receives the following events from HostIF (same as NXTR and AIMEXR).\n\nEvents that always trigger an update:　STARTEV_ACK、PGCHANGE (Job transmission)、MCPOWERON (Power ON)、LOADHEAD (Head replacement)\n\nEvents that trigger an update if 120 seconds or more have passed since the previous update: PGDELETE、PRODSTARTED、PRODSTOPPED、PRODCOMPLETED\n\nUnitInfo#1.xml is generated based on the information received from the machine at the above timings.\n\nWe have confirmed that the information in UnitInfo#1.xml matches what is displayed on the Accessory screen.\n\nWe would like to receive information showing the discrepancy between the actual nozzle station positions on the machine and those displayed in Accessory.\n\nThe file \"Error situation 1.JPG\" included in the trace folder shows a comparison between the job information and the Accessory display. However, our understanding is that this is not the discrepancy being reported.\n\nIf so, this would suggest that the data obtained from the machine may be incorrect.\n\nTherefore, to investigate the root cause, please collect the Accessory logs, LCU logs, and machine application logs after transmitting the job.\n\nThank you for your cooperation.\n\nBR,\n\nFUJI Ma",
+        "FMV PIC": "Ngo Hoang",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001P6yp6YAB"
+    },
+    {
         "DATE": "2026-12-17T03:52:28+00:00",
         "CC NUMBER": "CC-0083882",
         "Customer": "MERRY & LUXSHARE (VIET NAM) CO.,LTD]",
