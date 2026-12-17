@@ -1,5 +1,41 @@
 [
     {
+        "DATE": "2026-12-17T06:52:20+00:00",
+        "CC NUMBER": "CC-0086828",
+        "Customer": "JABIL VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[JABIL VIETNAM CO., LTD.]_The conveyance direction does not match that for lines in the system._[NXTII]",
+        "Communication Content": "Dear Son san\n\nSorry for keep you waiting.\n\nWe are investigating the data at designer team.\n\nAt least, they found that the the data inside the JOB was different between before and after syncronize.\n\nSo we are thinking that this could be the issue but we still don't know why this data was changed.\n\nCan I understand that this JOB was able to use until the issue happened?\n\nPlease kindly check and let me know.\n\nFUJI Toyama",
+        "FMV PIC": "Nguyen Son",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SeA9jYAF"
+    },
+    {
+        "DATE": "2026-12-17T06:50:48+00:00",
+        "CC NUMBER": "CC-0085191",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_Module M1 Right cannot read the Skip Mark_[NXTR-S]",
+        "Communication Content": "Dear FMV-Kha san,\n\nWe would like to follow up regarding this case.\n\nThank you.\n\nBest regards,\n\nMehdi",
+        "FMV PIC": "Hoang Kha",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001NhQSwYAN"
+    },
+    {
+        "DATE": "2026-12-17T06:43:16+00:00",
+        "CC NUMBER": "CC-0085993",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_After Module 1 finishes mounting components onto the PCB, the machine stops and does not transfer the board to Module 2_モジュール1がPCBへの部品実装を完了すると、機械は停止し、基板をモジュール2へ搬送しません[NXTR-S]",
+        "Communication Content": "Dear Do Thang san,\n\nSorry for pushing you.\n\nCould you please let me know if the trace has been collected for this case and provide an update?\n\nThank you.\n\nBR,\n\nFUJI Ma",
+        "FMV PIC": "Do Thang",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QE3UnYAL"
+    },
+    {
+        "DATE": "2026-12-17T06:40:27+00:00",
+        "CC NUMBER": "CC-0087495",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_Regarding during Job Transmission for each module_個別Job伝送時の動作に関して[NXTR-S]",
+        "Communication Content": "FMA　髙津さん\n\n設計見解は以下です。髙津さんの認識と、この見解は合っているでしょうか？\n\nーー\n\n各モジュール毎のJobダウンロード機能は次の生産に備えて事前の段取り替えを行うことが目的であるため、生産済みモジュールに対して実施する想定です。\n\n生産を控えているモジュールに対して本機能でジョブを切り替えても生産開始後、前工程のジョブと比較して違う場合は自動で切り替わります。基板の詰まり・落下防止のためです。\n\nただし、前工程のジョブが本機能で切り替えたジョブの場合は違っていても切り替わりません。今の生産を維持するためです。\n\n【動画の挙動】\n\nBypassJob：Neximから伝送されたジョブ\n\nTestJob：本機能有効下で機上で切り替えたジョブ\n\n動画1（M1：Bypass、M2：Test、M3：Test）\n\nM2：前工程M1のジョブは本機能で切り替えたものではないため、比較してBypassJobに切り替わります。\n\nM3：前工程M2のジョブは本機能で切り替えたものなので、比較せずTestJobのままです。\n\n動画2（M1：Test、M2：Bypass、M3：Test）\n\nM2：前工程M1のジョブは本機能で切り替えたものなので、比較せずBypassJobのままです。\n\nM3：前工程M2のジョブは本機能で切り替えたものではないため、比較してBypassJobに切り替わります。\n\n動画3（M1：Test、M2：Test、M3：Bypass）\n\nM2：前工程M1のジョブは本機能で切り替えたものなので、TestJobのままです。\n\nM3：前工程M2のジョブは本機能で切り替えたものなので、比較せずBypassJobのままです。\n\nコールセンター　濱本",
+        "FMV PIC": "Takatsu Toyotaka",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Uj8MLYAZ"
+    },
+    {
         "DATE": "2026-12-17T05:46:19+00:00",
         "CC NUMBER": "CC-0086706",
         "Customer": "Luxvisions Innovation Technology (Yian) Co., Ltd.]",
