@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-17T03:03:52+00:00",
+        "CC NUMBER": "CC-0082249",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_During production, the machine Error 8D390000 The queue used for saving production results is full, 853A0000 Host service communication error_[NXTR-S]",
+        "Communication Content": "Dear Moutawakkil Mehdi-san,\n\nAs I previously shared, since the machine installation and production started, some Lines took nearly two months before the issue occurred.\n\nAfter the issue occurred, we reinstalled the system, but the same issue happened again after more than one month.\n\nTherefore, although it has been one month since we installed the patch on November 16, I am still not sure whether it has fully resolved the issue. For this reason, I would like to continue monitoring the situation for a longer period before confirming the result.\n\nThank you for your support.\n\nFMV-Chien",
+        "FMV PIC": "Bui Chien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001EngDdYAJ"
+    },
+    {
         "DATE": "2026-12-17T02:38:11+00:00",
         "CC NUMBER": "CC-0086828",
         "Customer": "JABIL VIETNAM CO., LTD.]",
