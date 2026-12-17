@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-17T08:58:22+00:00",
+        "CC NUMBER": "CC-0083008",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Feeder W08T auto reverse pitch while change over_[NXTR-S]",
+        "Communication Content": "Dear Chi san,\n\n1-2: I try to do your comment that during production, remove feeder and insert feeder again, it just rewind 1 pitch and pitch forward again.  Please see the video I attach \"remove and insert feeder again\"\n\nTherefore, I also  think that that the feeder may have failed to properly save its position information when the power was turned OFF.\n\n3.\n\nQ: We performed the same procedure on all kitting stands. After the kitting operation, when the feeder is installed on the machine, it sometimes automatically reverses (rewinds). In such cases, the operator removes the feeder, reloads the reel, and reinstalls the feeder on the machine. After that, the automatic reverse movement no longer occurs.\n\nYou mentioned that the operator removes the feeder and reloads the reel.\n\nIs our understanding correct that the reel is reloaded on the kitting stand?\n\nA: ===> The reel was reload on the feeder stand at the line production. kitting stand is setup at kitting room, if bring inside the kitting stand, downtime too much.\n\nI will keep monitor the kitting stand.\n\nThank you\n\nTung-FMV",
+        "FMV PIC": "Tran The",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001GrDmzYAF"
+    },
+    {
         "DATE": "2026-12-17T07:44:08+00:00",
         "CC NUMBER": "CC-0086828",
         "Customer": "JABIL VIETNAM CO., LTD.]",
