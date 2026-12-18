@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-18T07:03:44+00:00",
+        "CC NUMBER": "CC-0085567",
+        "Customer": "GOERTEK TECHNOLOGY VINA CO.,LTD]",
+        "TOPIC": "Urgent[GOERTEK TECHNOLOGY VINA CO.,LTD]_Nexim Optimize completes successfully without detecting a missing Part Number in an AVL group_AVLグループ内に不足しているPart Numberが存在するにもかかわらず、Nexim Optimizeがそれを検出せず正常完了する[NXTR-S]",
+        "Communication Content": "Dear FMV - Minh-san,\n\nSorry for the delay of reply.\n\nAt first, it seems that below LCU patch are not require for the LCU V2.40 which release with Nexim V3.3.0.\n\nPatch 1: 0874_LCUPatch_V2.30orV2.31_SP22\n\nPatch 2: 1005_LCUPatch_NXTR_OnMcEdit_SaveDialogInoperable_forV2.31\n\nAlthough, for the machine version side, we are not sure which function is used at customer and released.\n\nNXTR V2.3Ps.\n\nNXTR V2.3Pz1\n\nAs far as we understand, support for the Board ID Check function has already been implemented and provided.\n\nHowever, this feature is officially supported starting from V2.50, so it will not be included as a standard feature in V2.40.\n\nSo if using this function, the special version is required.\n\nOr for the NXTR, it could be work if LCU is latest so there is choice to upgrade LCU only and continue to use the NXTR at current version.\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Hoang Minh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Olq4zYAB"
+    },
+    {
         "DATE": "2026-12-18T06:41:05+00:00",
         "CC NUMBER": "CC-0086282",
         "Customer": "Amkor Technology Vietnam Limited Liability Company]",
