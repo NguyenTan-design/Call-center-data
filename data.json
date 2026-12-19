@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-19T03:37:17+00:00",
+        "CC NUMBER": "NEW:CC-0087830",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_Machine hangup during calibration_[NXTR-S]",
+        "Communication Content": "Dear Call center\n\nI have met the issue. At machine NXTR2B-2, about 10h20 am, when OP verify feeder and insert at slot 44. after that they push Start, but machine hangup, only display calibration. I have to reset machine and take trace data.\n\n I attach video and trace data. Please help us analyst it.\n\nThank you\n\nTung-FMV",
+        "FMV PIC": "Vu Tung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001VcgrxYAB"
+    },
+    {
         "DATE": "2026-12-19T03:13:47+00:00",
         "CC NUMBER": "CC-0085567",
         "Customer": "GOERTEK TECHNOLOGY VINA CO.,LTD]",
