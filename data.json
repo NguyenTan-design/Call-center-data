@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-19T03:13:47+00:00",
+        "CC NUMBER": "CC-0085567",
+        "Customer": "GOERTEK TECHNOLOGY VINA CO.,LTD]",
+        "TOPIC": "Urgent[GOERTEK TECHNOLOGY VINA CO.,LTD]_Nexim Optimize completes successfully without detecting a missing Part Number in an AVL group_AVLグループ内に不足しているPart Numberが存在するにもかかわらず、Nexim Optimizeがそれを検出せず正常完了する[NXTR-S]",
+        "Communication Content": "Dear Marie-san,\n\nThank you for your explanation.\n\nBefore proceeding with the upgrade, I would like to clarify a few points:\n\n1. NXTR compatibility: Can NXTR V2.3Ps and V2.3Pz1 both work properly with Nexim V3.3.0 and LCU V2.40 without upgrading the NXTR software?\n\n2. Board ID Check: If we keep the current NXTR versions and only upgrade LCU to V2.40, will the existing Board ID Check function continue to work normally? Or is a special NXTR version required?\n\n3. LCU patches: Could you please confirm whether the issues addressed by the two patches at A2-4F have already been fixed in LCU V2.40?\n\nOur goal is to standardize the software versions across all Goertek factories in Vietnam while minimizing the risk of affecting existing production functions.\n\nYour confirmation on the above points would be greatly appreciated.\n\nThank you for your continued support.\n\nBest regards,\n\nFMV - Minh",
+        "FMV PIC": "Hoang Minh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Olq4zYAB"
+    },
+    {
         "DATE": "2026-12-19T02:48:16+00:00",
         "CC NUMBER": "CC-0083179",
         "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
