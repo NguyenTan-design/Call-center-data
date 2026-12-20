@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-20T00:01:50+00:00",
+        "CC NUMBER": "NEW:CC-0087840",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_RH28 – Mechanical Valve Blew Up After Error 1988 (Retainer Not Loose)_[NXTR-S]",
+        "Communication Content": "Dear Call Center,\n\nWe are reporting an issue with LiteOn HPG1-S25 M1-L RH28 head, serial HF1021 0003179, which occurred around 5:30 AM on 2026-12-20. The mechanical valve blew up even though the mechanical valve retainer was not loose. The head had been working normally since the day shift.\n\nAccording to the LiteOn technician, the machine alarmed with code 8CC41988 00000000 (\"An error occurred during preparation for automatic operation\") after using the Nozzle exchange command. After pulling out the module and checking, the technician found the mechanical valve bent.\n\nPlease review the trace file and image in the attachment and help us investigate this issue.\n\nBest regards,\n\nManh Cuong",
+        "FMV PIC": "Nguyen Manh Cuong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001VgchgYAB"
+    },
+    {
         "DATE": "2026-12-19T03:56:09+00:00",
         "CC NUMBER": "CC-0086613",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
