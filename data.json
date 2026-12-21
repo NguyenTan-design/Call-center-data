@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-21T03:17:04+00:00",
+        "CC NUMBER": "CC-0087604",
+        "Customer": "LIANYUE VIETNAM COMPANY LIMITED(TP-LINK Vietnam)]",
+        "TOPIC": "Urgent[LIANYUE VIETNAM COMPANY LIMITED(TP-LINK Vietnam)]_The Cycle time increase abnormal and Display image missing virtual components (error D701)_[NXTR-S]",
+        "Communication Content": "Dear Mehdi san and CC team,\n\nApologies, as today is the earliest we could come to visit the customer and gather trace data one more time to additional follow your requirement.\n\nPls help me check the trace data at Zip name \"Second_Trace cycletime high\"\n\nIt is contain: Job name, Trace data and some information relative production data\n\nTime trace data: from 9:00 ~ 9:35 am, 21-Dec-2026.\n\n1. This problem is happen every time, any Job also happen.\n\n- Module happen of Line FUJI26 : module M2-Left\n\n- Time happen : every time\n\n- Job happen: All Job.\n\n2. I have take full Trace and Video from first time :\n\n- Pls check the video's file name : \"IMG-1240\"\n\nThank you so your support!\n\nDuong,\n\nFMV",
+        "FMV PIC": "Dinh Duong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001V0WaGYAV"
+    },
+    {
         "DATE": "2026-12-21T00:59:27+00:00",
         "CC NUMBER": "CC-0085567",
         "Customer": "GOERTEK TECHNOLOGY VINA CO.,LTD]",
