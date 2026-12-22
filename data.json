@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-22T09:57:36+00:00",
+        "CC NUMBER": "NEW:CC-0087978",
+        "Customer": "YASKAWA Vietnam Mechatronics system Co., Ltd.]",
+        "TOPIC": "Urgent[YASKAWA Vietnam Mechatronics system Co., Ltd.]_Error 80006909 occurs Repeatedly during normal Machine Operation_[NXTR]",
+        "Communication Content": "Dear Call Center Team,\n\nWe are experiencing repeated :Error 80006909 (Feeder Indexing Start Timeout) at Yaskawa while the machine is operating normally.\n\nActions taken:\n\n- Replaced the MFU cart and feeder → NG.\n\n- Cleaned the feeder connectors on the MFU → NG.\n\n- Checked the related case on Salesforce (CC-0061489), checked the part size → Normal\n\n- Restarted the machine → Error cleared.\n\nThe error has occurred multiple times. Could you please investigate the possible root cause and advise on how to resolve this issue?\n\nPlease check the attached trace data file.\n\nBest regards,\n\nFMV-Duy",
+        "FMV PIC": "Nguyen Duｙ",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001W6uW5YAJ"
+    },
+    {
         "DATE": "2026-12-22T09:39:59+00:00",
         "CC NUMBER": "CC-0086830",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
