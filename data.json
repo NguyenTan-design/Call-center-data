@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-22T06:05:51+00:00",
+        "CC NUMBER": "CC-0075394",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_The duration of WorkStageStarted to WorkStageCompleted is not proportional to the state transition duration_WorkStageStarted から WorkStageCompleted までの期間は、状態遷移の所要時間に比例していない。[NXT]",
+        "Communication Content": "Dear Marie Terazawa-san,\n\nI apologize for the delay in getting back to you.\n\nYesterday, we held an in-person meeting with the customer to review the CFX interface issues.\n\nWe provided a detailed explanation of the statuses, in line with your previous analysis.\n\nHowever, the client remains unsatisfied with our explanation.\n\nThey do not accept the explanation that the board was simply being transferred without any components being placed.\n\nFrom the customer's perspective, the status should have changed to 2202 or 2000, rather than remaining at 1000.\n\nThanks\n\nFMV-DO",
+        "FMV PIC": "Do Do",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00000vCNsrYAG"
+    },
+    {
         "DATE": "2026-12-22T04:59:15+00:00",
         "CC NUMBER": "CC-0086691",
         "Customer": "Luxvisions Innovation Technology (Yian) Co., Ltd.]",
