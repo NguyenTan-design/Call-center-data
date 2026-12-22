@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-22T04:59:15+00:00",
+        "CC NUMBER": "CC-0086691",
+        "Customer": "Luxvisions Innovation Technology (Yian) Co., Ltd.]",
+        "TOPIC": "Urgent[Luxvisions Innovation Technology (Yian) Co., Ltd.]_SECS/GEM LoadComponent Issue_[NXTR-S]",
+        "Communication Content": "Dear Viet-san,\n\nThank you for the update.\n\nAlthough, Toyama-san had already replied as below.\n\n=====================\n\nAs a countermeasure, remote commands other than RESPONSELOAD (including GET_JOBDATA) should be avoided during job transfer until RESPONSELOAD processing has been completed for all modules.\n\n=====================\n\nSo customer system should not be sent the RESPONSELOAD once Job transmit.\n\nFor example, in case of below, when \"LoadComponent\" in ④/⑥ is reported by Nexim,\n\n\"RESPONSELOAD\" for ⑤/⑦must be processed immediately.\n\nTherefore, when transferring a job to the machine, please avoid using remote commands other than \"RESPONSELOAD\" like ⑧ as much as possible until \"RESPONSELOAD\" has been sent in response to \"LoadComponent\" for all modules.\n\nAlso, once the \"GET_JOBDATA\" execute, it will affect the process in Nexim.\n\nSo is it possible to execute when there is no Job transmit will not be done surely?\n\n================\n\nBelow is the actual processing at 14:32 on 27.Nov.\n\n①14:31:55.382 - The host sent remote command \"GET_JOBDATA\".\n\n②14:31:55.382 - The host sent another \"GET_JOBDATA\" remote command.\n\n③14:31:55.383 - Execution of the first \"GET_JOBDATA\" started.\n\n④14:31:56.377 - The Profiler reported \"PcbLoadComp\" to the host.\n\n⑤14:31:56.428 - The host sent \"RESPONSELOAD\" as a response to step 4.\n\n⑥14:31:56.816 - The Profiler reported another \"PcbLoadComp\" event to the host.\n\n⑦14:31:56.870 - The host sent \"RESPONSELOAD\" as a response to step 6.\n\n⑧14:32:26.447 - Execution of the first \"GET_JOBDATA\" completed, and execution of the second \"GET_JOBDATA\" started.\n\n⑨14:32:26.440 - The PcbLoadComp reported in step 4 timed out.\n\n⑩14:32:26.820 - The PcbLoadComp reported in step 6 timed out.\n\n================\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Tran Viet",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001S4MJ6YAN"
+    },
+    {
         "DATE": "2026-12-22T02:28:53+00:00",
         "CC NUMBER": "CC-0081535",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
