@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-22T09:39:59+00:00",
+        "CC NUMBER": "CC-0086830",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_Retrieve backup PCB support pins to stocker when not in use._[NXTR-S]",
+        "Communication Content": "Dear Toyama San\n\nApologies for interjecting. Yesterday, we demonstrated the retrieval mechanism for the backup pins to the customer; however, they still insist that any unused backup pins be returned to the stocker. The customer explained that leaving unused backup pins in their standby positions poses a potential risk—specifically, the risk of damaging components located on the underside of the board. They are also aware that this process will significantly extend the time required for changeovers. Could you please accommodate this request from the customer?\n\nBest regards,\n\nZhong Miao",
+        "FMV PIC": "Vu Thien",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001SelsPYAR"
+    },
+    {
         "DATE": "2026-12-22T08:57:59+00:00",
         "CC NUMBER": "NEW:CC-0087970",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
