@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-22T08:57:59+00:00",
+        "CC NUMBER": "NEW:CC-0087970",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Not Urgent[LITE-ON VIETNAM CO., LTD.]_After enabling the \"PreventRejectPartDropMode\" feature, the duration shown in the optimized report has increased, and the actual production time has also become longer._[NXTR-S]",
+        "Communication Content": "Dear Call Center,\n\nLiteon customers have observed that when the \"PreventRejectPartDropMode\" function is enabled—both during job optimization and actual production—the processing time is longer compared to when the function is disabled. Could you please explain the reasons for this difference?\n\nI have attached some data for your reference. Thank you for your support.\n\nBest regards,\n\nZhong Miao",
+        "FMV PIC": "Li Miao",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001W6LV6YAN"
+    },
+    {
         "DATE": "2026-12-22T08:42:16+00:00",
         "CC NUMBER": "NEW:CC-0087969",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
