@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-22T21:26:38+00:00",
+        "CC NUMBER": "CC-0079012",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_8D062C01 Nozzle Station Mark Read Error_8D062C01 ノズルステーションのマーク読み取りエラー[NXTIII]",
+        "Communication Content": "FMV 高津さん\n\n質問事項は設計へ確認中です。\n\n設計回答になります。\n\nノズルステーションのマーク部を清掃しても改善しないのであれば、金属部が酸化してくすんでしまっていることも考えられます。\n\nその場合は酸化部分を除去しなければ改善を見込めないです。\n\n一番暗く映るステーションを送付していただければ、社内で酸化によるくすみの確認および研磨で改善するかを確認することはできます。\n\n現地で早急な改善を望まれるのであれば、非公式にはなりますが\n\n現地で目の細かいサンドペーパーなどで研磨して改善するか確認していただくことは可能でしょうか。\n\nKonda,",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK000015codAYAQ"
+    },
+    {
         "DATE": "2026-12-22T19:55:41+00:00",
         "CC NUMBER": "NEW:CC-0087982",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
