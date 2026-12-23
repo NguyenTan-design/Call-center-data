@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-23T08:15:35+00:00",
+        "CC NUMBER": "CC-0085567",
+        "Customer": "GOERTEK TECHNOLOGY VINA CO.,LTD]",
+        "TOPIC": "Urgent[GOERTEK TECHNOLOGY VINA CO.,LTD]_Nexim Optimize completes successfully without detecting a missing Part Number in an AVL group_AVLグループ内に不足しているPart Numberが存在するにもかかわらず、Nexim Optimizeがそれを検出せず正常完了する[NXTR-S]",
+        "Communication Content": "Dear Marie Terazawa-san,\n\nSorry for the late reply.\n\nI will confirm the upgrade plan with the customer.\n\nIn the meantime, could you please provide me with the download links for Nexim V3.3.0 and NXTR V2.4?\n\nThank you very much for your support.\n\nBr,\n\nFMV - Minh",
+        "FMV PIC": "Hoang Minh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001Olq4zYAB"
+    },
+    {
+        "DATE": "2026-12-23T08:03:47+00:00",
+        "CC NUMBER": "CC-0088013",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_3502-Pitch Tolerance exceeded._[NXTR-S]",
+        "Communication Content": "Dear Tung-san\n\nDoes this situation occur with a specific job (i.e., one involving the operation of a paired module)?\n\nIf that is the case, could you please send me the job file?\n\nAlso, would it be possible to provide a photograph showing the shape of the PCB?\n\nIf a photograph is not possible, could you describe its shape instead?\n\n(*e.g., dimensions, presence of gaps or cutouts on the PCB, whether it is transported via a pallet, etc.)\n\nFor the purpose of comparison, would it be possible to re-acquire the traces as shown below?\n\n1　Cycle stops after the mark is read at M1.　（*M1 is a module with no issues.）\n\n2　Long-press the cycle stop button, then specify a time to capture a trace.　（Trace1-M1）\n\n3　Cycle stops after the mark is read at M2.　（*M2 is a module with issues.）\n\n4　Long-press the cycle stop button, then specify a time to capture a trace.　（Trace2-M2）\n\nThank you\n\nRegards\n\nHamamoto",
+        "FMV PIC": "Vu Tung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WBo3SYAT"
+    },
+    {
         "DATE": "2026-12-23T05:09:19+00:00",
         "CC NUMBER": "CC-0084783",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
