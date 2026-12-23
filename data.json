@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-23T09:54:47+00:00",
+        "CC NUMBER": "CC-0088013",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_3502-Pitch Tolerance exceeded._[NXTR-S]",
+        "Communication Content": "Dear Hamamoto-san\n\nToday yesterday line no production, so I take data for other line. Line S11 have config M1-4 is 2R, 5-6 is 1R. At this line module 4 have error 3502 frequency.  I would like to update the data you advice as below.\n\nAt 16:22 PM, error 3502 happen at Module 4 lane 1.\n\nWe remove this panel and cleaning solder paste.\n\nProduction again this panel from module 1. and take trace data at Module 2,3 immediately 2 head read mark. Module 2 take trace at 16:37 pm, Module 3 take trace at 16:38 pm.\n\nI attach trace data, job file and panel image. please help us investigate this case.\n\nThank you\n\nTung-FMV",
+        "FMV PIC": "Vu Tung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WBo3SYAT"
+    },
+    {
         "DATE": "2026-12-23T09:19:35+00:00",
         "CC NUMBER": "CC-0085567",
         "Customer": "GOERTEK TECHNOLOGY VINA CO.,LTD]",
