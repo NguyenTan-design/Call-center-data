@@ -1,5 +1,68 @@
 [
     {
+        "DATE": "2026-12-23T05:09:19+00:00",
+        "CC NUMBER": "CC-0084783",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Urgent[Luxshare Precision (Yi'an) Co.,Ltd]_Lagging/freezing issue when editing the job on the machine.‐2_機上編集関係なく 装置側で画面操作を受け付けなくなっている[NXTR-S]",
+        "Communication Content": "Dear Ha Son-san,\n\nThere is no update from 2026-12-01 and almost 1month past.\n\nIs there any update for this case?\n\nIf there is no update until January 1st, we would like to close the case automatically.\n\n=======================\n\nRegarding CC-0084026, Ver. 2.DNc has now been provided, which already includes Ver. 2.DMk. Therefore, we will upgrade to Ver. 2.DNc and proceed with testing.\n\n=======================\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Ha Son",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001MP7UFYA1"
+    },
+    {
+        "DATE": "2026-12-23T02:53:02+00:00",
+        "CC NUMBER": "CC-0087840",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_RH28 – Mechanical Valve Blew Up After Error 1988 (Retainer Not Loose)_[NXTR-S]",
+        "Communication Content": "Dear Nguyen san,\n\nI observed the initial gathering process for the 1930 and 192F units, but I cannot definitively say whether any interference occurred during operation.\n\nLooking at the photograph, the ring is in an open position, which could easily allow the mechanical valve to slip out.\n\nSince the ring would not open during automatic operation, I suspect that it was either left open by mistake during maintenance or was inadvertently disturbed when addressing an error.\n\nBR\n\nChi/Fuji",
+        "FMV PIC": "Nguyen Manh Cuong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001VgchgYAB"
+    },
+    {
+        "DATE": "2026-12-23T02:53:01+00:00",
+        "CC NUMBER": "NEW:CC-0088013",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_3502-Pitch Tolerance exceeded._[NXTR-S]",
+        "Communication Content": "Dear Call center,\n\nI have met the phenomenon when NXTR-S module 2R production with pair robot production. Phenomenon as below:\n\nLine config have 4 module ( 2*2R+2*1R), but there is only module 2L (module 2R) happen error 3502-Pitch Tolerance exceeded. We increaser the pitch tolerance setting from 0.2 to 0.5, sometimes still NG. We already clean sensor, reset sensor conveyor, calib motor and reset Machine but same issue happen.  with same panel, production at other module 1,3,4 is normal.\n\nNow temporary we set 0.6 for production.\n\nI take trace data at about 6:20 pm. please help us analyst this case.\n\nAs I worry table clamp of this module have problem when pair production, but we do not know how to check it.\n\nBeside this line, have 1-2 module of other line have same phenomenon.\n\nThank you\n\nTung-FMV",
+        "FMV PIC": "Vu Tung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WBo3SYAT"
+    },
+    {
+        "DATE": "2026-12-23T02:52:43+00:00",
+        "CC NUMBER": "CC-0087284",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_W08T Feeder Main Control Board Damage and Request for Improvement_W08Tフィーダー制御基板の損傷および改善要望[NXTR-S]",
+        "Communication Content": "Dear Manh Cuong san,\n\nWarranty claims are handled by a separate team, not the CS team.\n\nThe decision will be made by the Warranty Processing Team.\n\nThank you for your understanding.\n\nBR,\n\nFUJI Ma",
+        "FMV PIC": "Nguyen Manh Cuong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001TzM8wYAF"
+    },
+    {
+        "DATE": "2026-12-23T02:40:25+00:00",
+        "CC NUMBER": "NEW:CC-0088011",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Error 89910000 Application error (Purple screen) During production_[NXTR-S]",
+        "Communication Content": "Dear Call center,\n\nRegarding to Hana Micron customer, yesterday night shift during production machine module 6 at new line 19 (installation date: 13-Oct-2026) happen error 89910000 Application error (Purple screen), customer must restart machine 5 times to solve error  event restart Server PC, LCU PC.\n\nThis error happen at module 6 not use Tray component, so it is not relate CC-0083094\n\nI would like to send you Trace data that I collected  around the time which problem occurred 22:30-23:30 on 22-Dec-2026\n\nPlease support us analysis to find out the root cause\n\nThank you!\n\nFMV Hoang",
+        "FMV PIC": "Ngo Hoang",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WBZqpYAH"
+    },
+    {
+        "DATE": "2026-12-23T01:46:37+00:00",
+        "CC NUMBER": "CC-0087284",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Normal[LITE-ON VIETNAM CO., LTD.]_W08T Feeder Main Control Board Damage and Request for Improvement_W08Tフィーダー制御基板の損傷および改善要望[NXTR-S]",
+        "Communication Content": "Dear Ma-san,\n\nSorry for the late reply. We will inform the customer.\n\nHowever, may I ask if we can apply the warranty for the customer this time?\n\nThank you very much for your time and support.\n\nBest regards,\n\nManh Cuong",
+        "FMV PIC": "Nguyen Manh Cuong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001TzM8wYAF"
+    },
+    {
+        "DATE": "2026-12-23T00:57:11+00:00",
+        "CC NUMBER": "CC-0087970",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Not Urgent[LITE-ON VIETNAM CO., LTD.]_After enabling the \"PreventRejectPartDropMode\" feature, the duration shown in the optimized report has increased, and the actual production time has also become longer._「PreventRejectPartDropMode」機能を有効に...",
+        "Communication Content": "Dear Miao-san\n\nThe negative impact of the patch on cycle time is already described in the patch report.\n\nThis function affects the cycle time because it changes the machine's operation during placement and part rejection.\n\nIs this explanation sufficient, or do you need more details about how this function affects the cycle time?\n\nBR.\n\nMoriya",
+        "FMV PIC": "Li Miao",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001W6LV6YAN"
+    },
+    {
         "DATE": "2026-12-22T21:26:38+00:00",
         "CC NUMBER": "CC-0079012",
         "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",

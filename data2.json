@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-23T02:53:01+00:00",
+        "CC NUMBER": "NEW:CC-0088013",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_3502-Pitch Tolerance exceeded._[NXTR-S]",
+        "Inquiry type": "09.Other trouble",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WBo3SYAT",
+        "CASE STATUS": ""
+    },
+    {
+        "DATE": "2026-12-23T02:40:25+00:00",
+        "CC NUMBER": "NEW:CC-0088011",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Error 89910000 Application error (Purple screen) During production_[NXTR-S]",
+        "Inquiry type": "02.Application/Servo/Image processing/On-machine editing error",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WBZqpYAH",
+        "CASE STATUS": ""
+    },
+    {
         "DATE": "2026-12-22T19:55:41+00:00",
         "CC NUMBER": "NEW:CC-0087982",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
