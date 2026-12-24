@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-24T02:09:18+00:00",
+        "CC NUMBER": "CC-0085407",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_the NXTR machine screen displays the status \"Producing\", but in reality the two robots have stopped and are not moving._[NXTR-S]",
+        "Communication Content": "Dear Konda-san,\n\nWe have already uploaded the trace data for HPG2-2F-S26 as an attachment. We pressed \"Save Trace\" at 1:28.\n\nIf the trace file does not contain the required data, we will collect it again the next time the issue occurs.\n\nThank you for your time and support.\n\nBest regards,\n\nManh Cuong",
+        "FMV PIC": "Tran Cong",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001OGgcwYAD"
+    },
+    {
         "DATE": "2026-12-24T00:47:55+00:00",
         "CC NUMBER": "CC-0088011",
         "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
