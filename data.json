@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-24T06:31:56+00:00",
+        "CC NUMBER": "CC-0087970",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Not Urgent[LITE-ON VIETNAM CO., LTD.]_After enabling the \"PreventRejectPartDropMode\" feature, the duration shown in the optimized report has increased, and the actual production time has also become longer._「PreventRejectPartDropMode」機能を有効に...",
+        "Communication Content": "Dear Moriya-san\n\n画像処理エラー時の動作が変わるので、そこがサイクルタイムに影響が出るのは理解しているのですが、\n\nこの機能をONにしてオプチするだけで、サイクルタイムが変わります。\n\nこちらで調べてみると2Rのみ先掴み(Do Advance Pickup)が聞いていないようです。\n\n設定自体はAutoにしていますが、実際の生産を見るとマークを読み取ってからピックアップに行く。\n\nPrevent Reject Part Drop ModeをONにすると先掴みなしになるのか、それが仕様か分かりますでしょうか。\n\nFMV 高津",
+        "FMV PIC": "Li Miao",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001W6LV6YAN"
+    },
+    {
         "DATE": "2026-12-24T05:30:35+00:00",
         "CC NUMBER": "CC-0088082",
         "Customer": "BYD Electronics Vietnam Company Limited]",
