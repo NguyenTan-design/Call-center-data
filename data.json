@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-24T03:03:15+00:00",
+        "CC NUMBER": "CC-0088011",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Error 89910000 Application error (Purple screen) During production_[NXTR-S]",
+        "Communication Content": "Dear Hamamoto-san\n\nThank you for your support!\n\nBut Hana Micron is using special version V2.2Ak and combine installed a lot of patch as below:\n\n* Patch LCU:\n\n   1. 0456_LCUPatch_SecsGem_JobDownload_PPSELECTN\n\n   2. 0458_LCUPatch_HostIF_IDReportIDCommitment_forV2.20\n\n   3. 0462_LCUPatch_SecsGem_JobDownload_PPSELECTN_forV2.20\n\n   4. 0468_LCUPatch_V2.20_SP1\n\n   5. 0488_LCUPatch_SecsGem_AlwaysChange_PPSELECTN_forV2.20\n\n   6. 0528_LCUPatch_V2.20_SP6\n\n   7. 0575_LCUPatch_NXTR_OnMcEdit_StackTrayFeeder2_forV2.20\n\n   8. 0785_LCUPatch_V2.20_SP32\n\n   9. 0915_LCUPatchInstaller_HanaMicron_For2.20\n\n  10. 1080_LCUPatch_SecsGem_RestartExceptionFix_forV2.20\n\n* Patch NEXIM:\n\n   1. 4183_V3.1.0_UseStackTrayFeeder_Patch\n\n   2. 0916_PartSupplyUnit_AddRef\n\n   3. 4469_DoPatch_V3.1.0_SP1\n\n   4. 4834_V3.1.0_DataUpdate_Optimizer_Patch\n\n   5. 4963_V3.1.0_Handy_StackTray_SP_Patch\n\nSo, Are there new version V2.35 or later has been include all patchs above or not? and new version can fix issue relate CC-0083094?\n\nPlease help us confirm this\n\nThank you\n\nRegards\n\nFMV Hoang",
+        "FMV PIC": "Ngo Hoang",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WBZqpYAH"
+    },
+    {
+        "DATE": "2026-12-24T02:54:26+00:00",
+        "CC NUMBER": "NEW:CC-0088082",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Not Urgent[BYD Electronics Vietnam Company Limited]_Customer Patch Application Update: 2438_PreventRejectPartDropModeFlag_Patch_[NXT]",
+        "Communication Content": "Dear Call Center,\n\nI just wanted to inform you that the customer has applied the 2438_PreventRejectPartDropModeFlag_Patch to their NXT machines.\n\nThe details are as follows:\n\n- Flexa: V6.28\n\n- NXTIII: V9.81\n\nThank you,\n\nBR,",
+        "FMV PIC": "Nguyen Binh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WOxLlYAL"
+    },
+    {
         "DATE": "2026-12-24T02:31:41+00:00",
         "CC NUMBER": "CC-0070255",
         "Customer": "BYD Electronics Vietnam Company Limited]",
