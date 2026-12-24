@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-24T16:31:46+00:00",
+        "CC NUMBER": "CC-0079012",
+        "Customer": "MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]",
+        "TOPIC": "Urgent[MITAC TECHNOLOGY (VIETNAM) COMPANY LIMITED]_8D062C01 Nozzle Station Mark Read Error_8D062C01 ノズルステーションのマーク読み取りエラー[NXTIII]",
+        "Communication Content": "FMV 高津さん\n\n標準マークカメラは取り付けましたか？設計からの依頼が有ります。\n\n＞1.5インチカメラが取り付いているモジュールに標準カメラを取り付けかのうでしょうか？　単純に部品交換なく入れ替えできますか？\n\n→こちらはメカ設計の担当に確認中です。\n\n＞評価時に輝度など明るさに関係する確認は実施されていますか。標準カメラとの輝度差を教えてください。\n\n→互換があるように調整値を決めており、標準カメラとの輝度差はないようになっています。\n\n　出荷直後での問題ではないことから、経時的な変化は少なからず起きているはずです。\n\n　現地で標準カメラとの差が確認できているのであれば、同じステーションを使用して標準カメラ、1.5inchカメラでの画像を頂けないでしょうか。\n\nKonda,",
+        "FMV PIC": "Bui Dung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK000015codAYAQ"
+    },
+    {
         "DATE": "2026-12-24T09:08:37+00:00",
         "CC NUMBER": "CC-0087978",
         "Customer": "YASKAWA Vietnam Mechatronics system Co., Ltd.]",
