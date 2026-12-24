@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-24T00:47:55+00:00",
+        "CC NUMBER": "CC-0088011",
+        "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
+        "TOPIC": "Urgent[Hana Micron Vina Co., Ltd. (Bac Giang)]_Error 89910000 Application error (Purple screen) During production_[NXTR-S]",
+        "Communication Content": "Dear Hoang-san\n\nThis issue was a known bug in the NXTR application.\n\nIt has been fixed in NXTR V2.35.\n\nThe issue may occur when the reject parts conveyor becomes full, triggering a component recovery process and a subsequent lane change.\n\nI consider this to be a rare case.\n\nThis customer is currently using V2.2Ak.\n\nAre there any plans to upgrade the base version to V2.35 or later in the near future?\n\nThank you\n\nRegards\n\nHamamoto",
+        "FMV PIC": "Ngo Hoang",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WBZqpYAH"
+    },
+    {
         "DATE": "2026-12-24T00:00:50+00:00",
         "CC NUMBER": "CC-0087446",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
