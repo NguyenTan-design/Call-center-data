@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-24T00:00:50+00:00",
+        "CC NUMBER": "CC-0087446",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_Machine checking after performing On-machine edit_[NXTR-S]",
+        "Communication Content": "Dear Duc san,\n\nThis issue occurred when performing on-machine editing during production.\n\nSpecifically, if a module was pulled out and then pushed back in while a PCB was still inside the machine—during a job that utilizes backup pins—an error would occur when the next PCB was loaded.\n\nWhen this sequence of operations was performed, the system would attempt to verify the positioning of the backup pins after loading the PCB; however, since the backup pins were located beneath the PCB, the system would trigger an error and come to a halt.\n\nWe will release an updated version of the application containing a fix for this issue on January 15th.\n\nBR\n\nChi/Fuji",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001UZLFuYAP"
+    },
+    {
         "DATE": "2026-12-23T23:12:03+00:00",
         "CC NUMBER": "CC-0085567",
         "Customer": "GOERTEK TECHNOLOGY VINA CO.,LTD]",
