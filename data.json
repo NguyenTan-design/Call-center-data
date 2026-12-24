@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-24T09:08:37+00:00",
+        "CC NUMBER": "CC-0087978",
+        "Customer": "YASKAWA Vietnam Mechatronics system Co., Ltd.]",
+        "TOPIC": "Urgent[YASKAWA Vietnam Mechatronics system Co., Ltd.]_Error 80006909 occurs Repeatedly during normal Machine Operation_[NXTR]",
+        "Communication Content": "Dear Duy-san\n\nThe next time a 6909 error occurs, could you please follow the steps below to capture a trace?\n\n1: A 6909 error occurs.\n\n2: Stop the cycle temporarily.\n\n3: Press and hold the Cycle Stop button.\n\n4: Use the line console to specify a time range and capture the trace.\n\nーー\n\nI have a few questions.\n\n・Does the error occur only on the W08F feeder?\n\nAlso, does it occur only on a specific feeder?\n\nOr does it occur randomly on multiple feeders?\n\nThank you\n\nRegards\n\nHamamoto",
+        "FMV PIC": "Nguyen Duｙ",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001W6uW5YAJ"
+    },
+    {
         "DATE": "2026-12-24T08:11:28+00:00",
         "CC NUMBER": "CC-0084818",
         "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
