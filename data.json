@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-24T04:30:08+00:00",
+        "CC NUMBER": "CC-0080867",
+        "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
+        "TOPIC": "Normal[Luxshare Precision (Yi'an) Co.,Ltd]_Customer request a \"Lane pitch setting\" when create nexim job_お客様より、NeximでJOBを作成する際に「Lane Pitch設定」機能を追加してほしいとの要望がありました。[NXTR]",
+        "Communication Content": "Dear FMV-DUC-san,\n\nThank you for the update.\n\nWe found that the error occurred at RH01 Ref CB1.\n\nIt is mechanically not possible to produce but Optimization seems to be not error.\n\nWe are now under confirmation at the optimize application.\n\nFor further investigation, could you acquire the Version.txt from customer PC and share with us?\n\nThank you and Best Regards,\n\nMarie Terazawa\n\nCustomer Service Dept.\n\nCustomer Support sec.\n\nCallcenter FUJI CORPORATION",
+        "FMV PIC": "Nguyen Tan",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001AvDbnYAF"
+    },
+    {
         "DATE": "2026-12-24T03:25:45+00:00",
         "CC NUMBER": "CC-0085658",
         "Customer": "Hana Micron Vina Co., Ltd. (Bac Giang)]",
