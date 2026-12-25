@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-25T06:29:50+00:00",
+        "CC NUMBER": "CC-0087982",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_Panel cannot transfer on lane 1 between modules_[NXTR-S]",
+        "Communication Content": "Dear Duc san,\n\nWe were unable to determine the cause of the issue, as the available trace data did not provide the necessary information to identify the root cause.\n\nCould you please provide a trace for the following time period?\n\n2026/12/22 09:00 – 11:30\n\nBR\n\nChi/Fuji",
+        "FMV PIC": "Pham Duc",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001W88gcYAB"
+    },
+    {
         "DATE": "2026-12-25T06:00:56+00:00",
         "CC NUMBER": "CC-0085566",
         "Customer": "LUXSHARE TECHNOLOGIES (VIETNAM) CO., LTD]",
