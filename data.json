@@ -1,5 +1,32 @@
 [
     {
+        "DATE": "2026-12-25T05:40:21+00:00",
+        "CC NUMBER": "CC-0087550",
+        "Customer": "TONLY ELECTRONICS TECHNOLOGY VIETNAM CO.,LTD]",
+        "TOPIC": "Urgent[TONLY ELECTRONICS TECHNOLOGY VIETNAM CO.,LTD]_Abnormal noise during production on X-axis_[NXTR-S]",
+        "Communication Content": "Dear FMV-The san,\n\nPlease consider replacing the ball screw.\n\nBR\n\nChi/Fuji",
+        "FMV PIC": "Tran The",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001UtzttYAB"
+    },
+    {
+        "DATE": "2026-12-25T05:39:02+00:00",
+        "CC NUMBER": "CC-0079513",
+        "Customer": "BYD Electronics Vietnam Company Limited]",
+        "TOPIC": "Urgent[BYD Electronics Vietnam Company Limited]_Request for Investigation: NXTR Error 8F5A and Nozzle Allocation Issue._調査依頼：NXTRエラー8F5Aおよびノズル割り当ての問題。[NXTR-S]",
+        "Communication Content": "FMV Nguyen Anh san\n\nMore than two weeks have passed since our last reply.\n\nCould you please let us know the current status of this issue?\n\nFUJI Hirabayashi",
+        "FMV PIC": "Nguyen Anh",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK000016rGHGYA2"
+    },
+    {
+        "DATE": "2026-12-25T05:35:54+00:00",
+        "CC NUMBER": "CC-0086287",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_Module hangup during produciton_生産中にモジュールのハングアップ[NXTR-S]",
+        "Communication Content": "FMV Tung san\n\nI apologize for the delay in my response.\n\nIt was caused by a bug in the machine application that occurs when running paired-robot production on both lanes.\n\nThe release of the corrected application is scheduled for January 15.\n\nFUJI Hirabayashi",
+        "FMV PIC": "Vu Tung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001R0vJBYAZ"
+    },
+    {
         "DATE": "2026-12-25T04:15:30+00:00",
         "CC NUMBER": "CC-0087978",
         "Customer": "YASKAWA Vietnam Mechatronics system Co., Ltd.]",
