@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-25T08:03:47+00:00",
+        "CC NUMBER": "CC-0087978",
+        "Customer": "YASKAWA Vietnam Mechatronics system Co., Ltd.]",
+        "TOPIC": "Urgent[YASKAWA Vietnam Mechatronics system Co., Ltd.]_Error 80006909 occurs Repeatedly during normal Machine Operation_[NXTR]",
+        "Communication Content": "Dear Duy-san\n\nFor this M4 module, are you using the Tray Unit M and removing it?\n\nOr are you using the Tray Feeder-L and removing it?\n\nI'm asking because this might be relevant to the current situation.\n\nThank you\n\nRegards\n\nHamamoto",
+        "FMV PIC": "Nguyen Duｙ",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001W6uW5YAJ"
+    },
+    {
         "DATE": "2026-12-25T07:32:59+00:00",
         "CC NUMBER": "CC-0080867",
         "Customer": "Luxshare Precision (Yi'an) Co.,Ltd]",
