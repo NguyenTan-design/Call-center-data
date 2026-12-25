@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-25T04:15:30+00:00",
+        "CC NUMBER": "CC-0087978",
+        "Customer": "YASKAWA Vietnam Mechatronics system Co., Ltd.]",
+        "TOPIC": "Urgent[YASKAWA Vietnam Mechatronics system Co., Ltd.]_Error 80006909 occurs Repeatedly during normal Machine Operation_[NXTR]",
+        "Communication Content": "Dear Hamamoto-san,\n\nYesterday at 11:09 AM, Error 6909 occurred again.\n\nThe error has only occurred on Module 4 and only with the 8F feeder.\n\nPlease check the attached trace data and help investigate the root cause\n\nBest regards,\n\nFMV-Duy",
+        "FMV PIC": "Nguyen Duｙ",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001W6uW5YAJ"
+    },
+    {
+        "DATE": "2026-12-25T04:06:07+00:00",
+        "CC NUMBER": "CC-0077114",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_can't clear the 8F15 error._8F15エラーが解除出来ない。[NXTR-S]",
+        "Communication Content": "コールセンター御中\n\nV2.DBeで対応済みの為Closeお願いいたします。\n\nFMV 高津",
+        "FMV PIC": "Takatsu Toyotaka",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK000010CqFJYA0"
+    },
+    {
         "DATE": "2026-12-25T03:48:36+00:00",
         "CC NUMBER": "CC-0086207",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
