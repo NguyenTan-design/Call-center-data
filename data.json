@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-25T06:54:37+00:00",
+        "CC NUMBER": "CC-0088013",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_3502-Pitch Tolerance exceeded._NXTRのペアモジュール運用にて、特定のモジュールで3502エラー（ピッチ許容値オーバー）になる[NXTR-S]",
+        "Communication Content": "Dear Tung-san\n\nIt has been determined that this issue is caused by a bug in the NXTR application.\n\nWhen producing paired modules, there is a function that mutually compensates for the positions of the robot on the left side and the robot on the right side.\n\nThe correction was enabled during production, but it was disabled when the mark was read.\n\nWe plan to make corrections. We plan to release a version to LITE-ON VIETNAM that includes these and other corrections.\n\nThe next update is scheduled for January 22, 2027.\n\nThank you\n\nRegards\n\nHamamoto",
+        "FMV PIC": "Vu Tung",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WBo3SYAT"
+    },
+    {
         "DATE": "2026-12-25T06:29:50+00:00",
         "CC NUMBER": "CC-0087982",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
