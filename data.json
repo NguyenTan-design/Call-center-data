@@ -1,5 +1,32 @@
 [
     {
+        "DATE": "2026-12-25T02:23:09+00:00",
+        "CC NUMBER": "NEW:CC-0088133",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_If pickup errors occur frequently, a 1204 error occur._吸着ミスが多発すると1204エラーとなる。[NXTR-S]",
+        "Communication Content": "To: Call Center\n\nThere is an issue where, when pickup errors occur frequently, error code 1204 (vacuum pump malfunction) is generated instead of a pickup error such as D701.\n\nWhen this error occurs, the mechanical valve must be raised each time, which is time-consuming. Additionally, I believe the machine should normally stop due to a pickup error.\n\n[Details]\n\nAt the start of production, for example, tape may reach the feeder’s pickup position, but if there are no parts on the reel, a pickup error occurs, and the operator may feed the tape from the feeder. However, in this instance, instead of a pickup error, a 1204 error occurs in such situations.\n\nIn fact, the negative pressure has risen to around -50, and the mechanical valve has lowered. Since the mechanical valve was not raised after pickup and remained lowered, does the negative pressure rise, causing the error?\n\nI will save a video showing the status of the mechanical valve when the machine stops due to a negative pressure error.\n\nPlease check the trace data to determine why the mechanical valve remains lowered when a pickup error occurs.",
+        "FMV PIC": "Takatsu Toyotaka",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WZkUsYAL"
+    },
+    {
+        "DATE": "2026-12-25T02:17:00+00:00",
+        "CC NUMBER": "CC-0086153",
+        "Customer": "LUXSHARE - ICT (NGHE AN) LIMITED]",
+        "TOPIC": "Urgent[LUXSHARE - ICT (NGHE AN) LIMITED]_Machine Still Requests Tray Material After Changing the Supply Method from Tray to Feeder_給紙方法を「トレイ」から「フィーダー」に変更した後も、マシンがトレイの用紙を要求し続ける[NXTR-S]",
+        "Communication Content": "Dear Hoang Kha-san,\n\nI sincerely apologize for the delayed response.\n\nCould you please confirm whether you have already received V2.DMn and whether the issue has been resolved?\n\nIf there are no further issues, shall we close this ticket?\n\nThank you for your understanding and cooperation.\n\nBest regards,\n\nFUJI Ma",
+        "FMV PIC": "Hoang Kha",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001QboRNYAZ"
+    },
+    {
+        "DATE": "2026-12-25T02:08:25+00:00",
+        "CC NUMBER": "CC-0084193",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_We have encountered an issue related to Warning 80005CFD in Nexim and would like to request your support in investigating this matter._[NXTR-S]",
+        "Communication Content": "Dear PHAM HIEU san,\n\nI sincerely apologize for the delayed response.\n\nCould you please confirm whether you have already received V2.DBf and whether the issue has been resolved?\n\nThank you for your understanding and cooperation.\n\nBR,\n\nFUJI Ma",
+        "FMV PIC": "Pham Hieu",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001KlpRGYAZ"
+    },
+    {
         "DATE": "2026-12-25T02:03:06+00:00",
         "CC NUMBER": "CC-0085603",
         "Customer": "QISDA VIETNAM CO., LTD]",
