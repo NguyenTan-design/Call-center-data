@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-25T09:15:01+00:00",
+        "CC NUMBER": "CC-0087978",
+        "Customer": "YASKAWA Vietnam Mechatronics system Co., Ltd.]",
+        "TOPIC": "Urgent[YASKAWA Vietnam Mechatronics system Co., Ltd.]_Error 80006909 occurs Repeatedly during normal Machine Operation_[NXTR]",
+        "Communication Content": "Dear Hamamoto-san,\n\nModule M4 uses the Tray Unit M. However, at the time Error 6909 occurred, MFU 52 was installed instead.\n\nBest regards,\n\nNguyen Duc Duy\n\nRegards\n\nHamamoto",
+        "FMV PIC": "Nguyen Duｙ",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001W6uW5YAJ"
+    },
+    {
         "DATE": "2026-12-25T08:03:47+00:00",
         "CC NUMBER": "CC-0087978",
         "Customer": "YASKAWA Vietnam Mechatronics system Co., Ltd.]",
