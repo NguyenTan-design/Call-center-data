@@ -1,5 +1,14 @@
 [
     {
+        "DATE": "2026-12-25T23:52:45+00:00",
+        "CC NUMBER": "CC-0088133",
+        "Customer": "LITE-ON VIETNAM CO., LTD.]",
+        "TOPIC": "Urgent[LITE-ON VIETNAM CO., LTD.]_If pickup errors occur frequently, a 1204 error occur._吸着ミスが多発すると1204エラーとなる。[NXTR-S]",
+        "Communication Content": "Dear Call Center Team,\n\nDuring the night shift on December 25, 2026 at module 1L (Left robot) Line S06, error 80001204 occurred repeatedly, causing production interruptions.\n\nI collected the trace data during the time the error occurred (3:00–3:15 AM on December 26, 2026, UTC+7) and attached it to the uploaded files.\n\nCould you please check and analyze the trace data to help us investigate this issue?\n\nThank you very much for your continued support\n\nThanks & Best Regards!\n\nCong (Mr.)",
+        "FMV PIC": "Takatsu Toyotaka",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001WZkUsYAL"
+    },
+    {
         "DATE": "2026-12-25T17:18:22+00:00",
         "CC NUMBER": "CC-0086153",
         "Customer": "LUXSHARE - ICT (NGHE AN) LIMITED]",
