@@ -1,5 +1,23 @@
 [
     {
+        "DATE": "2026-12-28T04:24:15+00:00",
+        "CC NUMBER": "CC-0083812",
+        "Customer": "Fuji Machine Vietnam Co., Ltd.]",
+        "TOPIC": "Normal[Fuji Machine Vietnam Co., Ltd.]__機外コンベアのスタート等のボタンが点灯しない。[NXTR-A]",
+        "Communication Content": "Dear Call Center\n\nThe conveyor has been repaired, so please close this.\n\nFMV takatsu",
+        "FMV PIC": "Takatsu Toyotaka",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK00001J2uKSYAZ"
+    },
+    {
+        "DATE": "2026-12-28T04:15:02+00:00",
+        "CC NUMBER": "CC-0078717",
+        "Customer": "GOERTEK ELECTRONICS VIETNAM COMPANY LIMITED]",
+        "TOPIC": "Urgent[GOERTEK ELECTRONICS VIETNAM COMPANY LIMITED]_Purple color of NXT machine monitor_[NXTR-S]",
+        "Communication Content": "Dear Konda san\n\nPlease close this ticket since there have no issues since the update.\n\nFMV Takatsu",
+        "FMV PIC": "Ninh Long",
+        "GO TO WEB": "https://community.fuji.co.jp/ccrs/500TK000014mm4GYAQ"
+    },
+    {
         "DATE": "2026-12-28T02:54:14+00:00",
         "CC NUMBER": "CC-0087982",
         "Customer": "LITE-ON VIETNAM CO., LTD.]",
